@@ -1,0 +1,1020 @@
+,catchment,cover_type,soil_type,total_hectares
+0,Upper Shannon,Mixed Forest,mineral,3059.551783069149
+1,Upper Shannon,Hedgerows,misc,388.3698663926271
+2,Upper Shannon,Coniferous Forest,peaty_mineral,3447.880348655189
+3,Upper Shannon,Coniferous Forest,mineral,14792.15850612058
+4,Upper Shannon,Broadleaved Forest and Woodland,peat,6267.620589692999
+5,Upper Shannon,Mixed Forest,misc,91.72735782585085
+6,Upper Shannon,Coniferous Forest,peat,8565.737329376743
+7,Upper Shannon,Hedgerows,mineral,17895.506413997282
+8,Upper Shannon,Scrub,peat,4719.578696599036
+9,Upper Shannon,Scrub,peaty_mineral,700.2837643693907
+10,Upper Shannon,Hedgerows,peat,3738.643984440561
+11,Upper Shannon,Coniferous Forest,misc,186.66978803453685
+12,Upper Shannon,Treelines,mineral,7234.7909941429
+13,Upper Shannon,Broadleaved Forest and Woodland,mineral,9765.700678728244
+14,Upper Shannon,Mixed Forest,peaty_mineral,436.90215892509184
+15,Upper Shannon,Mixed Forest,peat,1407.9936206748046
+16,Upper Shannon,Transitional Forest,peaty_mineral,5717.172943651523
+17,Upper Shannon,Treelines,misc,208.91933048223984
+18,Upper Shannon,Transitional Forest,peat,10049.269597959106
+19,Upper Shannon,Transitional Forest,mineral,14479.926345578391
+20,Upper Shannon,Scrub,mineral,3377.8918058173645
+21,Upper Shannon,Broadleaved Forest and Woodland,peaty_mineral,1440.697587158933
+22,Upper Shannon,Treelines,peat,1441.7324571278284
+23,Upper Shannon,Treelines,peaty_mineral,856.373717501211
+24,Upper Shannon,Scrub,misc,198.98505572285995
+25,Upper Shannon,Hedgerows,peaty_mineral,2444.894377163854
+26,Upper Shannon,Transitional Forest,misc,361.03426563006343
+27,Upper Shannon,Broadleaved Forest and Woodland,misc,487.63886245851
+28,"Lee, Cork Harbour and Youghal Bay",Coniferous Forest,misc,45.95301321129875
+29,"Lee, Cork Harbour and Youghal Bay",Treelines,mineral,2131.417937664529
+30,"Lee, Cork Harbour and Youghal Bay",Mixed Forest,mineral,1138.0962347635702
+31,"Lee, Cork Harbour and Youghal Bay",Hedgerows,misc,629.1627999022568
+32,"Lee, Cork Harbour and Youghal Bay",Broadleaved Forest and Woodland,mineral,5994.357505793139
+33,"Lee, Cork Harbour and Youghal Bay",Coniferous Forest,peaty_mineral,1784.7676790775681
+34,"Lee, Cork Harbour and Youghal Bay",Mixed Forest,peaty_mineral,97.57638011684774
+35,"Lee, Cork Harbour and Youghal Bay",Coniferous Forest,mineral,5063.115652871366
+36,"Lee, Cork Harbour and Youghal Bay",Broadleaved Forest and Woodland,peat,38.911319035252376
+37,"Lee, Cork Harbour and Youghal Bay",Mixed Forest,misc,48.71639639865485
+38,"Lee, Cork Harbour and Youghal Bay",Coniferous Forest,peat,197.0286534667492
+39,"Lee, Cork Harbour and Youghal Bay",Hedgerows,mineral,7155.439038950741
+40,"Lee, Cork Harbour and Youghal Bay",Transitional Forest,peaty_mineral,3118.855773967513
+41,"Lee, Cork Harbour and Youghal Bay",Treelines,misc,252.2697144470213
+42,"Lee, Cork Harbour and Youghal Bay",Transitional Forest,peat,565.2073310933794
+43,"Lee, Cork Harbour and Youghal Bay",Transitional Forest,mineral,6580.612877081069
+44,"Lee, Cork Harbour and Youghal Bay",Scrub,mineral,4396.771748855261
+45,"Lee, Cork Harbour and Youghal Bay",Treelines,peat,3.1167607964090105
+46,"Lee, Cork Harbour and Youghal Bay",Broadleaved Forest and Woodland,peaty_mineral,619.5026553924135
+47,"Lee, Cork Harbour and Youghal Bay",Treelines,peaty_mineral,69.99771577724191
+48,"Lee, Cork Harbour and Youghal Bay",Scrub,peat,75.49958509677356
+49,"Lee, Cork Harbour and Youghal Bay",Scrub,misc,180.44801988867684
+50,"Lee, Cork Harbour and Youghal Bay",Hedgerows,peaty_mineral,197.11171813225852
+51,"Lee, Cork Harbour and Youghal Bay",Scrub,peaty_mineral,1104.4676176596618
+52,"Lee, Cork Harbour and Youghal Bay",Hedgerows,peat,11.66885625965115
+53,"Lee, Cork Harbour and Youghal Bay",Transitional Forest,misc,23.200723582813886
+54,"Lee, Cork Harbour and Youghal Bay",Broadleaved Forest and Woodland,misc,553.73309871758
+55,Barrow,Mixed Forest,mineral,1497.5644506754559
+56,Barrow,Hedgerows,misc,108.4234195183258
+57,Barrow,Coniferous Forest,peaty_mineral,1539.000427137188
+58,Barrow,Coniferous Forest,mineral,4209.443478951002
+59,Barrow,Broadleaved Forest and Woodland,peat,3688.10221727816
+60,Barrow,Mixed Forest,misc,36.30649917671641
+61,Barrow,Coniferous Forest,peat,2472.864875810557
+62,Barrow,Hedgerows,mineral,7426.0396624192845
+63,Barrow,Scrub,peat,1354.5100989761659
+64,Barrow,Scrub,peaty_mineral,314.96880514264797
+65,Barrow,Hedgerows,peat,744.0072620581653
+66,Barrow,Coniferous Forest,misc,62.42353427342429
+67,Barrow,Treelines,mineral,3456.5874675142018
+68,Barrow,Broadleaved Forest and Woodland,mineral,6181.945291651778
+69,Barrow,Mixed Forest,peaty_mineral,508.9249524748127
+70,Barrow,Mixed Forest,peat,1260.23685794831
+71,Barrow,Transitional Forest,peaty_mineral,2394.257778849222
+72,Barrow,Treelines,misc,45.3453507373855
+73,Barrow,Transitional Forest,peat,3818.2025722111625
+74,Barrow,Scrub,mineral,1735.8930047274712
+75,Barrow,Transitional Forest,mineral,4958.611980842036
+76,Barrow,Treelines,peat,385.0539218111005
+77,Barrow,Broadleaved Forest and Woodland,peaty_mineral,630.1371587918666
+78,Barrow,Treelines,peaty_mineral,154.14566546332836
+79,Barrow,Scrub,misc,57.00039579690247
+80,Barrow,Hedgerows,peaty_mineral,290.56832330323647
+81,Barrow,Transitional Forest,misc,122.10368867505991
+82,Barrow,Broadleaved Forest and Woodland,misc,174.87220903242238
+83,Suir,Mixed Forest,mineral,2436.199829715608
+84,Suir,Hedgerows,misc,220.55178537554323
+85,Suir,Coniferous Forest,peaty_mineral,3795.734134334693
+86,Suir,Coniferous Forest,mineral,9599.154305961756
+87,Suir,Broadleaved Forest and Woodland,peat,457.6844705298113
+88,Suir,Mixed Forest,misc,12.768489149433865
+89,Suir,Coniferous Forest,peat,667.26164923565
+90,Suir,Hedgerows,mineral,12503.658909830154
+91,Suir,Scrub,peat,456.6746165790232
+92,Suir,Scrub,peaty_mineral,569.1326128436757
+93,Suir,Hedgerows,peat,145.78716375956253
+94,Suir,Coniferous Forest,misc,46.42981591367153
+95,Suir,Treelines,mineral,4479.053511662293
+96,Suir,Broadleaved Forest and Woodland,mineral,6709.6390781724185
+97,Suir,Mixed Forest,peaty_mineral,509.82241720874595
+98,Suir,Mixed Forest,peat,61.215116168085764
+99,Suir,Transitional Forest,peaty_mineral,6060.634582199403
+100,Suir,Treelines,misc,65.82267778323342
+101,Suir,Transitional Forest,peat,1032.783219258611
+102,Suir,Transitional Forest,mineral,13628.58588137781
+103,Suir,Scrub,mineral,2783.1808763173453
+104,Suir,Broadleaved Forest and Woodland,peaty_mineral,558.3894409064093
+105,Suir,Treelines,peat,61.47945661854053
+106,Suir,Treelines,peaty_mineral,47.3123877398706
+107,Suir,Scrub,misc,146.02424449806298
+108,Suir,Hedgerows,peaty_mineral,128.78653901697598
+109,Suir,Broadleaved Forest and Woodland,misc,154.04861158175237
+110,Suir,Transitional Forest,misc,149.14985672182362
+111,Lough Neagh & Lower Bann,Coniferous Forest,misc,0.263031422969672
+112,Lough Neagh & Lower Bann,Treelines,mineral,716.0804196614343
+113,Lough Neagh & Lower Bann,Mixed Forest,mineral,290.48760642227484
+114,Lough Neagh & Lower Bann,Hedgerows,misc,27.387678904093583
+115,Lough Neagh & Lower Bann,Broadleaved Forest and Woodland,mineral,1070.55573175663
+116,Lough Neagh & Lower Bann,Coniferous Forest,peaty_mineral,144.18456896120148
+117,Lough Neagh & Lower Bann,Coniferous Forest,mineral,647.8833306347876
+118,Lough Neagh & Lower Bann,Mixed Forest,peat,23.19083222219121
+119,Lough Neagh & Lower Bann,Broadleaved Forest and Woodland,peat,191.62829554318856
+120,Lough Neagh & Lower Bann,Mixed Forest,misc,1.3856523484240995
+121,Lough Neagh & Lower Bann,Coniferous Forest,peat,127.17675611268795
+122,Lough Neagh & Lower Bann,Hedgerows,mineral,1764.4362280084551
+123,Lough Neagh & Lower Bann,Transitional Forest,peaty_mineral,159.8846659149392
+124,Lough Neagh & Lower Bann,Treelines,misc,14.897784128130832
+125,Lough Neagh & Lower Bann,Transitional Forest,peat,221.70367369955787
+126,Lough Neagh & Lower Bann,Transitional Forest,mineral,1391.522095123551
+127,Lough Neagh & Lower Bann,Scrub,mineral,269.6585912119969
+128,Lough Neagh & Lower Bann,Broadleaved Forest and Woodland,peaty_mineral,21.992474494617404
+129,Lough Neagh & Lower Bann,Treelines,peat,40.22111194408867
+130,Lough Neagh & Lower Bann,Treelines,peaty_mineral,9.049966241403384
+131,Lough Neagh & Lower Bann,Scrub,peat,74.29098521973201
+132,Lough Neagh & Lower Bann,Scrub,misc,10.798530386624297
+133,Lough Neagh & Lower Bann,Hedgerows,peaty_mineral,18.589477908052086
+134,Lough Neagh & Lower Bann,Scrub,peaty_mineral,3.8581240631469003
+135,Lough Neagh & Lower Bann,Hedgerows,peat,107.11981664894802
+136,Lough Neagh & Lower Bann,Transitional Forest,misc,3.985367052493801
+137,Lough Neagh & Lower Bann,Broadleaved Forest and Woodland,misc,70.33900333541543
+138,Dunmanus-Bantry-Kenmare,Mixed Forest,mineral,503.4643371307617
+139,Dunmanus-Bantry-Kenmare,Hedgerows,misc,15.89516383823656
+140,Dunmanus-Bantry-Kenmare,Coniferous Forest,peaty_mineral,3312.2810930530277
+141,Dunmanus-Bantry-Kenmare,Coniferous Forest,mineral,1753.9631062706903
+142,Dunmanus-Bantry-Kenmare,Broadleaved Forest and Woodland,peat,120.79550872112675
+143,Dunmanus-Bantry-Kenmare,Mixed Forest,misc,3.032702333103494
+144,Dunmanus-Bantry-Kenmare,Coniferous Forest,peat,767.2272922004942
+145,Dunmanus-Bantry-Kenmare,Hedgerows,mineral,1664.6107176553899
+146,Dunmanus-Bantry-Kenmare,Scrub,peat,194.39323783953708
+147,Dunmanus-Bantry-Kenmare,Scrub,peaty_mineral,2057.991237067632
+148,Dunmanus-Bantry-Kenmare,Hedgerows,peat,83.50231339452696
+149,Dunmanus-Bantry-Kenmare,Coniferous Forest,misc,72.7988961728377
+150,Dunmanus-Bantry-Kenmare,Treelines,mineral,740.2030500709752
+151,Dunmanus-Bantry-Kenmare,Broadleaved Forest and Woodland,mineral,3371.823604058744
+152,Dunmanus-Bantry-Kenmare,Mixed Forest,peaty_mineral,454.1886133710003
+153,Dunmanus-Bantry-Kenmare,Mixed Forest,peat,33.77388890442873
+154,Dunmanus-Bantry-Kenmare,Transitional Forest,peaty_mineral,6352.70077747
+155,Dunmanus-Bantry-Kenmare,Treelines,misc,7.581717078264062
+156,Dunmanus-Bantry-Kenmare,Transitional Forest,peat,2134.655970233259
+157,Dunmanus-Bantry-Kenmare,Transitional Forest,mineral,3396.707114367037
+158,Dunmanus-Bantry-Kenmare,Scrub,mineral,2268.9077213806145
+159,Dunmanus-Bantry-Kenmare,Treelines,peat,28.41632357904857
+160,Dunmanus-Bantry-Kenmare,Broadleaved Forest and Woodland,peaty_mineral,2034.1846583499107
+161,Dunmanus-Bantry-Kenmare,Treelines,peaty_mineral,250.09176988985993
+162,Dunmanus-Bantry-Kenmare,Scrub,misc,33.45305482077308
+163,Dunmanus-Bantry-Kenmare,Hedgerows,peaty_mineral,593.4715484037021
+164,Dunmanus-Bantry-Kenmare,Broadleaved Forest and Woodland,misc,48.26070668062002
+165,Dunmanus-Bantry-Kenmare,Transitional Forest,misc,48.27999906082059
+166,Nore,Mixed Forest,mineral,1648.179723022054
+167,Nore,Hedgerows,misc,84.19770757563907
+168,Nore,Coniferous Forest,peaty_mineral,1947.6333956220687
+169,Nore,Coniferous Forest,mineral,10688.861575411944
+170,Nore,Broadleaved Forest and Woodland,peat,586.3805319790059
+171,Nore,Mixed Forest,misc,26.565568149926797
+172,Nore,Coniferous Forest,peat,871.6877270189921
+173,Nore,Hedgerows,mineral,7692.237374837709
+174,Nore,Scrub,peat,255.07580043643276
+175,Nore,Scrub,peaty_mineral,132.63057832355065
+176,Nore,Hedgerows,peat,160.60514502759702
+177,Nore,Coniferous Forest,misc,60.0532571986268
+178,Nore,Treelines,mineral,3520.3994215321945
+179,Nore,Broadleaved Forest and Woodland,mineral,6781.792794574829
+180,Nore,Mixed Forest,peaty_mineral,75.29517156660934
+181,Nore,Mixed Forest,peat,213.01332794847946
+182,Nore,Transitional Forest,peaty_mineral,2400.0465972977686
+183,Nore,Treelines,misc,37.49604706407327
+184,Nore,Transitional Forest,peat,1277.9697154137762
+185,Nore,Transitional Forest,mineral,8622.87007563279
+186,Nore,Scrub,mineral,1683.4879637496483
+187,Nore,Broadleaved Forest and Woodland,peaty_mineral,160.22037113030296
+188,Nore,Treelines,peat,85.46475657705714
+189,Nore,Treelines,peaty_mineral,51.90225098756332
+190,Nore,Scrub,misc,37.26186660376551
+191,Nore,Hedgerows,peaty_mineral,100.87079705094412
+192,Nore,Broadleaved Forest and Woodland,misc,125.01315228389129
+193,Nore,Transitional Forest,misc,29.864598687947034
+194,"Newry, Fane, Glyde and Dee",Mixed Forest,mineral,447.15152529532827
+195,"Newry, Fane, Glyde and Dee",Hedgerows,misc,212.34236761604933
+196,"Newry, Fane, Glyde and Dee",Coniferous Forest,peaty_mineral,235.30593305378395
+197,"Newry, Fane, Glyde and Dee",Coniferous Forest,mineral,984.3927637465378
+198,"Newry, Fane, Glyde and Dee",Broadleaved Forest and Woodland,peat,258.9120620095789
+199,"Newry, Fane, Glyde and Dee",Mixed Forest,misc,31.14753372094564
+200,"Newry, Fane, Glyde and Dee",Coniferous Forest,peat,80.22148632520003
+201,"Newry, Fane, Glyde and Dee",Hedgerows,mineral,6067.414279787492
+202,"Newry, Fane, Glyde and Dee",Scrub,peat,172.66264171009774
+203,"Newry, Fane, Glyde and Dee",Scrub,peaty_mineral,75.87806649841183
+204,"Newry, Fane, Glyde and Dee",Hedgerows,peat,318.82199778721224
+205,"Newry, Fane, Glyde and Dee",Coniferous Forest,misc,5.685693393392465
+206,"Newry, Fane, Glyde and Dee",Treelines,mineral,972.3405483295011
+207,"Newry, Fane, Glyde and Dee",Broadleaved Forest and Woodland,mineral,1883.5338726135021
+208,"Newry, Fane, Glyde and Dee",Mixed Forest,peaty_mineral,10.42850062261483
+209,"Newry, Fane, Glyde and Dee",Mixed Forest,peat,97.09085852370814
+210,"Newry, Fane, Glyde and Dee",Transitional Forest,peaty_mineral,437.93767945742854
+211,"Newry, Fane, Glyde and Dee",Treelines,misc,35.15468696134113
+212,"Newry, Fane, Glyde and Dee",Transitional Forest,peat,353.7771611321731
+213,"Newry, Fane, Glyde and Dee",Transitional Forest,mineral,1919.96678194493
+214,"Newry, Fane, Glyde and Dee",Scrub,mineral,1362.078212524401
+215,"Newry, Fane, Glyde and Dee",Broadleaved Forest and Woodland,peaty_mineral,35.56320148758503
+216,"Newry, Fane, Glyde and Dee",Treelines,peat,50.121756482358585
+217,"Newry, Fane, Glyde and Dee",Treelines,peaty_mineral,7.287369893875337
+218,"Newry, Fane, Glyde and Dee",Scrub,misc,104.94413672487472
+219,"Newry, Fane, Glyde and Dee",Hedgerows,peaty_mineral,72.81291113162415
+220,"Newry, Fane, Glyde and Dee",Transitional Forest,misc,59.653399041731774
+221,"Newry, Fane, Glyde and Dee",Broadleaved Forest and Woodland,misc,130.89325478052194
+222,Laune-Maine-Dingle Bay,Mixed Forest,mineral,753.1849216168671
+223,Laune-Maine-Dingle Bay,Hedgerows,misc,85.41417997880512
+224,Laune-Maine-Dingle Bay,Coniferous Forest,peaty_mineral,1422.4297037906185
+225,Laune-Maine-Dingle Bay,Coniferous Forest,mineral,2617.138071398357
+226,Laune-Maine-Dingle Bay,Broadleaved Forest and Woodland,peat,396.4887440608652
+227,Laune-Maine-Dingle Bay,Mixed Forest,misc,4.167472514931142
+228,Laune-Maine-Dingle Bay,Coniferous Forest,peat,1716.74443223608
+229,Laune-Maine-Dingle Bay,Hedgerows,mineral,4736.162885631499
+230,Laune-Maine-Dingle Bay,Scrub,peat,521.8024028782736
+231,Laune-Maine-Dingle Bay,Scrub,peaty_mineral,859.7070614908242
+232,Laune-Maine-Dingle Bay,Hedgerows,peat,377.6887551097718
+233,Laune-Maine-Dingle Bay,Coniferous Forest,misc,31.461814678604398
+234,Laune-Maine-Dingle Bay,Treelines,mineral,935.3329451360726
+235,Laune-Maine-Dingle Bay,Broadleaved Forest and Woodland,mineral,2538.133937243659
+236,Laune-Maine-Dingle Bay,Mixed Forest,peaty_mineral,363.22824676364826
+237,Laune-Maine-Dingle Bay,Mixed Forest,peat,105.98858722923568
+238,Laune-Maine-Dingle Bay,Transitional Forest,peaty_mineral,3316.7151001902403
+239,Laune-Maine-Dingle Bay,Treelines,misc,20.207836941583594
+240,Laune-Maine-Dingle Bay,Transitional Forest,peat,2422.5735104574555
+241,Laune-Maine-Dingle Bay,Transitional Forest,mineral,5550.914790299038
+242,Laune-Maine-Dingle Bay,Scrub,mineral,2099.9353375646438
+243,Laune-Maine-Dingle Bay,Broadleaved Forest and Woodland,peaty_mineral,1039.7283699425238
+244,Laune-Maine-Dingle Bay,Treelines,peat,71.72519714221042
+245,Laune-Maine-Dingle Bay,Treelines,peaty_mineral,71.46356694384514
+246,Laune-Maine-Dingle Bay,Scrub,misc,35.96727124337754
+247,Laune-Maine-Dingle Bay,Hedgerows,peaty_mineral,469.2654094328687
+248,Laune-Maine-Dingle Bay,Broadleaved Forest and Woodland,misc,359.22238184747465
+249,Laune-Maine-Dingle Bay,Transitional Forest,misc,119.47250926906722
+250,Boyne,Mixed Forest,mineral,1177.931168939946
+251,Boyne,Hedgerows,misc,428.54238141848816
+252,Boyne,Coniferous Forest,peaty_mineral,268.5748908717627
+253,Boyne,Coniferous Forest,mineral,1535.9563494434592
+254,Boyne,Broadleaved Forest and Woodland,peat,2138.0725498279226
+255,Boyne,Mixed Forest,misc,97.04340138747935
+256,Boyne,Coniferous Forest,peat,1554.8274493192412
+257,Boyne,Hedgerows,mineral,8818.58216501261
+258,Boyne,Scrub,peat,1071.6381363165558
+259,Boyne,Scrub,peaty_mineral,123.50176145086604
+260,Boyne,Hedgerows,peat,856.8928194833229
+261,Boyne,Coniferous Forest,misc,147.25554228146947
+262,Boyne,Treelines,mineral,4103.10733508902
+263,Boyne,Broadleaved Forest and Woodland,mineral,4434.64489276506
+264,Boyne,Mixed Forest,peaty_mineral,171.2973710886655
+265,Boyne,Mixed Forest,peat,625.4156367288363
+266,Boyne,Transitional Forest,peaty_mineral,851.7524981758056
+267,Boyne,Treelines,misc,176.70502278722915
+268,Boyne,Transitional Forest,peat,2579.69982470784
+269,Boyne,Transitional Forest,mineral,2875.2780087166907
+270,Boyne,Scrub,mineral,2001.762542765342
+271,Boyne,Treelines,peat,417.23357546942736
+272,Boyne,Broadleaved Forest and Woodland,peaty_mineral,372.63355039824387
+273,Boyne,Treelines,peaty_mineral,130.27586277135794
+274,Boyne,Scrub,misc,138.56290229733332
+275,Boyne,Hedgerows,peaty_mineral,265.1614610676469
+276,Boyne,Transitional Forest,misc,254.98413958863597
+277,Boyne,Broadleaved Forest and Woodland,misc,307.98799730585665
+278,Tralee Bay-Feale,Mixed Forest,mineral,461.5543924230625
+279,Tralee Bay-Feale,Hedgerows,misc,140.95046927760686
+280,Tralee Bay-Feale,Coniferous Forest,peaty_mineral,3730.8834784888763
+281,Tralee Bay-Feale,Coniferous Forest,mineral,3804.705117237841
+282,Tralee Bay-Feale,Broadleaved Forest and Woodland,peat,536.6610925839207
+283,Tralee Bay-Feale,Mixed Forest,misc,0.134888484011271
+284,Tralee Bay-Feale,Coniferous Forest,peat,2420.6779103235185
+285,Tralee Bay-Feale,Hedgerows,mineral,4686.26122763235
+286,Tralee Bay-Feale,Scrub,peat,357.13778396424374
+287,Tralee Bay-Feale,Scrub,peaty_mineral,251.5409554933222
+288,Tralee Bay-Feale,Hedgerows,peat,445.4854401498047
+289,Tralee Bay-Feale,Coniferous Forest,misc,6.576163191782669
+290,Tralee Bay-Feale,Treelines,mineral,893.548980382406
+291,Tralee Bay-Feale,Broadleaved Forest and Woodland,mineral,1700.4657139082108
+292,Tralee Bay-Feale,Mixed Forest,peaty_mineral,147.7702916696019
+293,Tralee Bay-Feale,Mixed Forest,peat,116.65497838906101
+294,Tralee Bay-Feale,Transitional Forest,peaty_mineral,8284.412858171821
+295,Tralee Bay-Feale,Treelines,misc,20.42553180259869
+296,Tralee Bay-Feale,Transitional Forest,peat,2549.509037680685
+297,Tralee Bay-Feale,Scrub,mineral,856.3721029336423
+298,Tralee Bay-Feale,Transitional Forest,mineral,8272.780403472056
+299,Tralee Bay-Feale,Treelines,peat,71.24329910722501
+300,Tralee Bay-Feale,Broadleaved Forest and Woodland,peaty_mineral,444.2099538526841
+301,Tralee Bay-Feale,Treelines,peaty_mineral,174.59285822441825
+302,Tralee Bay-Feale,Scrub,misc,25.609512906775734
+303,Tralee Bay-Feale,Hedgerows,peaty_mineral,978.3003210265535
+304,Tralee Bay-Feale,Broadleaved Forest and Woodland,misc,28.10555173063805
+305,Tralee Bay-Feale,Transitional Forest,misc,72.59000945292519
+306,Ballyteigue-Bannow,Coniferous Forest,misc,10.782724286504676
+307,Ballyteigue-Bannow,Mixed Forest,mineral,228.18228759139652
+308,Ballyteigue-Bannow,Treelines,mineral,762.7930015690189
+309,Ballyteigue-Bannow,Hedgerows,misc,70.43862715756944
+310,Ballyteigue-Bannow,Broadleaved Forest and Woodland,mineral,1216.2641673173014
+311,Ballyteigue-Bannow,Coniferous Forest,peaty_mineral,137.69534719671879
+312,Ballyteigue-Bannow,Mixed Forest,peaty_mineral,13.222525790790097
+313,Ballyteigue-Bannow,Coniferous Forest,mineral,1240.6625076204186
+314,Ballyteigue-Bannow,Broadleaved Forest and Woodland,peat,5.479041314898363
+315,Ballyteigue-Bannow,Coniferous Forest,peat,2.190658109749522
+316,Ballyteigue-Bannow,Mixed Forest,misc,14.747952528121305
+317,Ballyteigue-Bannow,Hedgerows,mineral,3327.5783787161827
+318,Ballyteigue-Bannow,Transitional Forest,peaty_mineral,152.03552516815327
+319,Ballyteigue-Bannow,Treelines,misc,3.3763114525478186
+320,Ballyteigue-Bannow,Transitional Forest,peat,5.135872255969307
+321,Ballyteigue-Bannow,Transitional Forest,mineral,1306.1635288460327
+322,Ballyteigue-Bannow,Scrub,mineral,957.4028500331231
+323,Ballyteigue-Bannow,Treelines,peat,0.691506363414624
+324,Ballyteigue-Bannow,Broadleaved Forest and Woodland,peaty_mineral,20.609613243362297
+325,Ballyteigue-Bannow,Treelines,peaty_mineral,5.519341360153911
+326,Ballyteigue-Bannow,Scrub,peat,10.378412111532345
+327,Ballyteigue-Bannow,Hedgerows,peaty_mineral,25.65750127316891
+328,Ballyteigue-Bannow,Scrub,misc,58.960149967553356
+329,Ballyteigue-Bannow,Scrub,peaty_mineral,46.73678421360058
+330,Ballyteigue-Bannow,Hedgerows,peat,3.4779464744468718
+331,Ballyteigue-Bannow,Transitional Forest,misc,48.70630206920564
+332,Ballyteigue-Bannow,Broadleaved Forest and Woodland,misc,27.01933523991858
+333,Owenavorragh,Coniferous Forest,misc,98.10076694293836
+334,Owenavorragh,Mixed Forest,mineral,243.09449591885812
+335,Owenavorragh,Treelines,mineral,437.3096465238576
+336,Owenavorragh,Hedgerows,misc,39.53652395997533
+337,Owenavorragh,Broadleaved Forest and Woodland,mineral,946.6912623493207
+338,Owenavorragh,Coniferous Forest,peaty_mineral,5.23821656368374
+339,Owenavorragh,Mixed Forest,peaty_mineral,1.8702106751783667
+340,Owenavorragh,Coniferous Forest,mineral,325.63265782358184
+341,Owenavorragh,Mixed Forest,misc,8.563186733960618
+342,Owenavorragh,Hedgerows,mineral,1861.4540054794584
+343,Owenavorragh,Transitional Forest,peaty_mineral,13.502925381623147
+344,Owenavorragh,Treelines,misc,7.21183607736735
+345,Owenavorragh,Transitional Forest,mineral,591.090826696792
+346,Owenavorragh,Scrub,mineral,739.5304009974831
+347,Owenavorragh,Treelines,peat,0.0766436266285802
+348,Owenavorragh,Broadleaved Forest and Woodland,peaty_mineral,0.624648129320002
+349,Owenavorragh,Treelines,peaty_mineral,1.7111275745385042
+350,Owenavorragh,Hedgerows,peaty_mineral,5.604439405763339
+351,Owenavorragh,Scrub,misc,73.08510371934142
+352,Owenavorragh,Scrub,peaty_mineral,6.27006130135342
+353,Owenavorragh,Hedgerows,peat,0.572966789514784
+354,Owenavorragh,Transitional Forest,misc,13.985496130764123
+355,Owenavorragh,Broadleaved Forest and Woodland,misc,51.2829979467782
+356,Liffey and Dublin Bay,Mixed Forest,mineral,559.5402607427699
+357,Liffey and Dublin Bay,Hedgerows,misc,967.4711710208492
+358,Liffey and Dublin Bay,Coniferous Forest,peaty_mineral,2175.8133863282956
+359,Liffey and Dublin Bay,Coniferous Forest,mineral,1080.3092466219798
+360,Liffey and Dublin Bay,Broadleaved Forest and Woodland,peat,152.59583724719735
+361,Liffey and Dublin Bay,Mixed Forest,misc,70.11834074422586
+362,Liffey and Dublin Bay,Coniferous Forest,peat,130.59114991866008
+363,Liffey and Dublin Bay,Hedgerows,mineral,4724.230152393769
+364,Liffey and Dublin Bay,Scrub,peat,83.1674568118669
+365,Liffey and Dublin Bay,Scrub,peaty_mineral,424.32289067768636
+366,Liffey and Dublin Bay,Hedgerows,peat,52.2583260722741
+367,Liffey and Dublin Bay,Coniferous Forest,misc,82.88025427810744
+368,Liffey and Dublin Bay,Treelines,mineral,1055.0828153270122
+369,Liffey and Dublin Bay,Broadleaved Forest and Woodland,mineral,2379.522877378305
+370,Liffey and Dublin Bay,Mixed Forest,peaty_mineral,174.23702506230677
+371,Liffey and Dublin Bay,Mixed Forest,peat,14.867948182459335
+372,Liffey and Dublin Bay,Transitional Forest,peaty_mineral,3278.552535325883
+373,Liffey and Dublin Bay,Treelines,misc,235.07840094923571
+374,Liffey and Dublin Bay,Transitional Forest,peat,130.82277822652011
+375,Liffey and Dublin Bay,Transitional Forest,mineral,2127.276838848854
+376,Liffey and Dublin Bay,Scrub,mineral,2361.1215514877185
+377,Liffey and Dublin Bay,Treelines,peat,26.399463699628377
+378,Liffey and Dublin Bay,Broadleaved Forest and Woodland,peaty_mineral,97.34231626557713
+379,Liffey and Dublin Bay,Treelines,peaty_mineral,17.01883349970508
+380,Liffey and Dublin Bay,Hedgerows,peaty_mineral,69.44912565345723
+381,Liffey and Dublin Bay,Scrub,misc,319.1649354115263
+382,Liffey and Dublin Bay,Transitional Forest,misc,101.23925119395213
+383,Liffey and Dublin Bay,Broadleaved Forest and Woodland,misc,361.4073299622964
+384,Foyle,Mixed Forest,mineral,269.935665160143
+385,Foyle,Hedgerows,misc,16.97135448059091
+386,Foyle,Coniferous Forest,peaty_mineral,1359.792950306483
+387,Foyle,Coniferous Forest,mineral,1891.1439194365903
+388,Foyle,Broadleaved Forest and Woodland,peat,67.04150901374437
+389,Foyle,Mixed Forest,misc,1.318505881097374
+390,Foyle,Coniferous Forest,peat,2264.2994947394336
+391,Foyle,Hedgerows,mineral,1652.5021970620926
+392,Foyle,Scrub,peat,116.23395007138477
+393,Foyle,Scrub,peaty_mineral,97.57218773168411
+394,Foyle,Hedgerows,peat,54.029798925449484
+395,Foyle,Coniferous Forest,misc,354.83679538457164
+396,Foyle,Treelines,mineral,473.8796288620704
+397,Foyle,Broadleaved Forest and Woodland,mineral,942.8632912917526
+398,Foyle,Mixed Forest,peaty_mineral,66.841007807628
+399,Foyle,Mixed Forest,peat,15.809173261339366
+400,Foyle,Transitional Forest,peaty_mineral,4269.201881024429
+401,Foyle,Treelines,misc,12.53537136475215
+402,Foyle,Transitional Forest,peat,3133.371212841355
+403,Foyle,Transitional Forest,mineral,3507.7748568620846
+404,Foyle,Scrub,mineral,206.76851493312108
+405,Foyle,Treelines,peat,20.895287416180008
+406,Foyle,Broadleaved Forest and Woodland,peaty_mineral,42.771813463164605
+407,Foyle,Treelines,peaty_mineral,11.921982052788382
+408,Foyle,Scrub,misc,13.923049374229963
+409,Foyle,Hedgerows,peaty_mineral,67.35132810484993
+410,Foyle,Broadleaved Forest and Woodland,misc,26.959793174299033
+411,Foyle,Transitional Forest,misc,233.7657091432818
+412,Ovoca-Vartry,Mixed Forest,mineral,2966.152613613411
+413,Ovoca-Vartry,Hedgerows,misc,168.6541176105521
+414,Ovoca-Vartry,Coniferous Forest,peaty_mineral,3406.367298427487
+415,Ovoca-Vartry,Coniferous Forest,mineral,5278.386904330035
+416,Ovoca-Vartry,Broadleaved Forest and Woodland,peat,15.460622790526484
+417,Ovoca-Vartry,Mixed Forest,misc,101.73834582683371
+418,Ovoca-Vartry,Coniferous Forest,peat,274.5158134679289
+419,Ovoca-Vartry,Hedgerows,mineral,2129.0471326794714
+420,Ovoca-Vartry,Scrub,peat,91.763810256483
+421,Ovoca-Vartry,Scrub,peaty_mineral,1167.4070334751602
+422,Ovoca-Vartry,Hedgerows,peat,10.248087609416947
+423,Ovoca-Vartry,Coniferous Forest,misc,116.58951574457545
+424,Ovoca-Vartry,Treelines,mineral,906.8981336189748
+425,Ovoca-Vartry,Broadleaved Forest and Woodland,mineral,4219.769863090454
+426,Ovoca-Vartry,Mixed Forest,peaty_mineral,919.4432715701234
+427,Ovoca-Vartry,Mixed Forest,peat,68.15536114814381
+428,Ovoca-Vartry,Transitional Forest,peaty_mineral,4908.659523732641
+429,Ovoca-Vartry,Treelines,misc,65.92732303779373
+430,Ovoca-Vartry,Transitional Forest,peat,275.8760132586879
+431,Ovoca-Vartry,Transitional Forest,mineral,5577.426675484896
+432,Ovoca-Vartry,Scrub,mineral,3076.587225053095
+433,Ovoca-Vartry,Treelines,peat,2.593569915068606
+434,Ovoca-Vartry,Broadleaved Forest and Woodland,peaty_mineral,440.22120814267646
+435,Ovoca-Vartry,Treelines,peaty_mineral,20.97755135290089
+436,Ovoca-Vartry,Hedgerows,peaty_mineral,60.54652963954612
+437,Ovoca-Vartry,Scrub,misc,194.90517449600813
+438,Ovoca-Vartry,Transitional Forest,misc,212.70518657576127
+439,Ovoca-Vartry,Broadleaved Forest and Woodland,misc,173.63566029157792
+440,Bandon-Ilen,Mixed Forest,mineral,916.5506541257307
+441,Bandon-Ilen,Hedgerows,misc,101.3131365606658
+442,Bandon-Ilen,Coniferous Forest,peaty_mineral,1570.8015961009057
+443,Bandon-Ilen,Coniferous Forest,mineral,1844.4711799838126
+444,Bandon-Ilen,Broadleaved Forest and Woodland,peat,43.16731529556763
+445,Bandon-Ilen,Mixed Forest,misc,4.700812450775235
+446,Bandon-Ilen,Coniferous Forest,peat,148.3351871074523
+447,Bandon-Ilen,Hedgerows,mineral,6172.45591181071
+448,Bandon-Ilen,Scrub,peat,113.59951392092655
+449,Bandon-Ilen,Scrub,peaty_mineral,1576.3639483476068
+450,Bandon-Ilen,Hedgerows,peat,29.3629423383446
+451,Bandon-Ilen,Coniferous Forest,misc,11.816715872570523
+452,Bandon-Ilen,Treelines,mineral,1337.8106541430134
+453,Bandon-Ilen,Broadleaved Forest and Woodland,mineral,3680.6160054631
+454,Bandon-Ilen,Mixed Forest,peaty_mineral,242.06820265649267
+455,Bandon-Ilen,Mixed Forest,peat,9.696261947555053
+456,Bandon-Ilen,Transitional Forest,peaty_mineral,4030.71380853461
+457,Bandon-Ilen,Treelines,misc,35.66423292438893
+458,Bandon-Ilen,Transitional Forest,peat,222.61154029959337
+459,Bandon-Ilen,Transitional Forest,mineral,4391.966899729532
+460,Bandon-Ilen,Scrub,mineral,4994.72555564142
+461,Bandon-Ilen,Treelines,peat,5.997067053302354
+462,Bandon-Ilen,Broadleaved Forest and Woodland,peaty_mineral,730.057823622506
+463,Bandon-Ilen,Treelines,peaty_mineral,122.53951840340784
+464,Bandon-Ilen,Scrub,misc,75.83923657437923
+465,Bandon-Ilen,Hedgerows,peaty_mineral,595.6150885859852
+466,Bandon-Ilen,Transitional Forest,misc,3.159227336949044
+467,Bandon-Ilen,Broadleaved Forest and Woodland,misc,116.31680190564214
+468,Nanny-Delvin,Coniferous Forest,misc,2.836996916361052
+469,Nanny-Delvin,Treelines,mineral,579.6536952166498
+470,Nanny-Delvin,Mixed Forest,mineral,105.84523912893307
+471,Nanny-Delvin,Hedgerows,misc,114.686410239701
+472,Nanny-Delvin,Broadleaved Forest and Woodland,mineral,804.762180708647
+473,Nanny-Delvin,Coniferous Forest,mineral,35.730908284132965
+474,Nanny-Delvin,Broadleaved Forest and Woodland,peat,3.6331016699049807
+475,Nanny-Delvin,Mixed Forest,misc,0.2330735352741832
+476,Nanny-Delvin,Hedgerows,mineral,2852.249283980182
+477,Nanny-Delvin,Transitional Forest,peaty_mineral,2.887648341528946
+478,Nanny-Delvin,Treelines,misc,24.459898751611547
+479,Nanny-Delvin,Transitional Forest,mineral,286.21351505035614
+480,Nanny-Delvin,Scrub,mineral,648.5765158721256
+481,Nanny-Delvin,Broadleaved Forest and Woodland,peaty_mineral,1.613841673637066
+482,Nanny-Delvin,Treelines,peat,0.8079305136697039
+483,Nanny-Delvin,Treelines,peaty_mineral,0.2654622941473521
+484,Nanny-Delvin,Hedgerows,peaty_mineral,2.1833144024636377
+485,Nanny-Delvin,Scrub,peat,1.6975509667617945
+486,Nanny-Delvin,Scrub,misc,75.464702651911
+487,Nanny-Delvin,Scrub,peaty_mineral,0.3137875816809314
+488,Nanny-Delvin,Hedgerows,peat,2.3750587323382124
+489,Nanny-Delvin,Transitional Forest,misc,4.355643412778662
+490,Nanny-Delvin,Broadleaved Forest and Woodland,misc,57.13034261781255
+491,Lower Shannon,Mixed Forest,mineral,2939.8073495002504
+492,Lower Shannon,Hedgerows,misc,486.41206818332387
+493,Lower Shannon,Coniferous Forest,peaty_mineral,6510.627670740097
+494,Lower Shannon,Coniferous Forest,mineral,13689.884147377204
+495,Lower Shannon,Broadleaved Forest and Woodland,peat,3795.978366731413
+496,Lower Shannon,Mixed Forest,misc,141.2768354811857
+497,Lower Shannon,Coniferous Forest,peat,4906.560908435612
+498,Lower Shannon,Hedgerows,mineral,14107.151947453272
+499,Lower Shannon,Scrub,peat,4031.7175451720873
+500,Lower Shannon,Scrub,peaty_mineral,666.4470580271835
+501,Lower Shannon,Hedgerows,peat,1001.6689335893107
+502,Lower Shannon,Coniferous Forest,misc,435.29952956116045
+503,Lower Shannon,Treelines,mineral,6208.866098232197
+504,Lower Shannon,Broadleaved Forest and Woodland,mineral,9921.942766998976
+505,Lower Shannon,Mixed Forest,peaty_mineral,460.19741354055054
+506,Lower Shannon,Mixed Forest,peat,920.7343979141626
+507,Lower Shannon,Transitional Forest,peaty_mineral,13143.26467327148
+508,Lower Shannon,Treelines,misc,262.1489532322057
+509,Lower Shannon,Transitional Forest,peat,5434.161785136984
+510,Lower Shannon,Transitional Forest,mineral,17088.76243555126
+511,Lower Shannon,Scrub,mineral,4179.938207782797
+512,Lower Shannon,Treelines,peat,551.4785489433096
+513,Lower Shannon,Broadleaved Forest and Woodland,peaty_mineral,1354.367819649565
+514,Lower Shannon,Treelines,peaty_mineral,260.7451393011296
+515,Lower Shannon,Scrub,misc,517.1765098988557
+516,Lower Shannon,Hedgerows,peaty_mineral,682.8580744158191
+517,Lower Shannon,Transitional Forest,misc,526.0214910320477
+518,Lower Shannon,Broadleaved Forest and Woodland,misc,819.1389832216026
+519,Shannon Estuary South,Mixed Forest,mineral,1162.5685946566407
+520,Shannon Estuary South,Hedgerows,misc,229.4523706385268
+521,Shannon Estuary South,Coniferous Forest,peaty_mineral,701.0951026508297
+522,Shannon Estuary South,Coniferous Forest,mineral,2590.417878868845
+523,Shannon Estuary South,Broadleaved Forest and Woodland,peat,110.15811514082037
+524,Shannon Estuary South,Mixed Forest,misc,60.49538554258355
+525,Shannon Estuary South,Coniferous Forest,peat,446.83554383087613
+526,Shannon Estuary South,Hedgerows,mineral,8508.228401480103
+527,Shannon Estuary South,Scrub,peat,91.75125719055325
+528,Shannon Estuary South,Scrub,peaty_mineral,104.41418907815469
+529,Shannon Estuary South,Hedgerows,peat,113.8688407611989
+530,Shannon Estuary South,Coniferous Forest,misc,24.736246045296895
+531,Shannon Estuary South,Treelines,mineral,2769.138369191272
+532,Shannon Estuary South,Broadleaved Forest and Woodland,mineral,3531.721398056222
+533,Shannon Estuary South,Mixed Forest,peaty_mineral,11.412084463934491
+534,Shannon Estuary South,Mixed Forest,peat,43.451953204339354
+535,Shannon Estuary South,Transitional Forest,peaty_mineral,1196.3052678104464
+536,Shannon Estuary South,Treelines,misc,99.1429255511376
+537,Shannon Estuary South,Transitional Forest,peat,509.23507047377774
+538,Shannon Estuary South,Transitional Forest,mineral,4992.069679712866
+539,Shannon Estuary South,Scrub,mineral,1643.1744224749868
+540,Shannon Estuary South,Treelines,peat,43.065960324397
+541,Shannon Estuary South,Broadleaved Forest and Woodland,peaty_mineral,66.40804042861377
+542,Shannon Estuary South,Treelines,peaty_mineral,18.989790302273565
+543,Shannon Estuary South,Hedgerows,peaty_mineral,169.1760048786714
+544,Shannon Estuary South,Scrub,misc,99.78409025435774
+545,Shannon Estuary South,Transitional Forest,misc,92.48075456237092
+546,Shannon Estuary South,Broadleaved Forest and Woodland,misc,195.71341143944707
+547,Blackwater (Munster),Mixed Forest,mineral,2299.492155487372
+548,Blackwater (Munster),Hedgerows,misc,146.81990907350277
+549,Blackwater (Munster),Coniferous Forest,peaty_mineral,5306.396118412478
+550,Blackwater (Munster),Coniferous Forest,mineral,13333.280008742859
+551,Blackwater (Munster),Broadleaved Forest and Woodland,peat,146.4516527809587
+552,Blackwater (Munster),Mixed Forest,misc,28.01868457062557
+553,Blackwater (Munster),Coniferous Forest,peat,1026.0156073140417
+554,Blackwater (Munster),Hedgerows,mineral,11069.93532910681
+555,Blackwater (Munster),Scrub,peat,138.7905860577912
+556,Blackwater (Munster),Scrub,peaty_mineral,448.2805808043254
+557,Blackwater (Munster),Hedgerows,peat,293.2485379250782
+558,Blackwater (Munster),Coniferous Forest,misc,20.125986852267182
+559,Blackwater (Munster),Treelines,mineral,4101.794398673891
+560,Blackwater (Munster),Broadleaved Forest and Woodland,mineral,7124.763423323927
+561,Blackwater (Munster),Mixed Forest,peaty_mineral,329.4325218667173
+562,Blackwater (Munster),Mixed Forest,peat,77.93401583750584
+563,Blackwater (Munster),Transitional Forest,peaty_mineral,6098.2539366467545
+564,Blackwater (Munster),Treelines,misc,72.61651506213151
+565,Blackwater (Munster),Transitional Forest,peat,1120.794160741242
+566,Blackwater (Munster),Transitional Forest,mineral,19520.492039483684
+567,Blackwater (Munster),Scrub,mineral,3246.3660172266896
+568,Blackwater (Munster),Treelines,peat,63.379579096724704
+569,Blackwater (Munster),Broadleaved Forest and Woodland,peaty_mineral,659.0693375978801
+570,Blackwater (Munster),Treelines,peaty_mineral,46.11036976729433
+571,Blackwater (Munster),Scrub,misc,35.72732934930461
+572,Blackwater (Munster),Hedgerows,peaty_mineral,220.61827939242463
+573,Blackwater (Munster),Transitional Forest,misc,39.54544478667827
+574,Blackwater (Munster),Broadleaved Forest and Woodland,misc,132.04183449168508
+575,Colligan-Mahon,Mixed Forest,mineral,407.7404041244183
+576,Colligan-Mahon,Hedgerows,misc,37.88763493392614
+577,Colligan-Mahon,Coniferous Forest,peaty_mineral,1100.5617277508327
+578,Colligan-Mahon,Coniferous Forest,mineral,1224.148844187126
+579,Colligan-Mahon,Broadleaved Forest and Woodland,peat,18.34679350384048
+580,Colligan-Mahon,Mixed Forest,misc,2.819150583572932
+581,Colligan-Mahon,Coniferous Forest,peat,45.05779690242135
+582,Colligan-Mahon,Hedgerows,mineral,2553.8464431264047
+583,Colligan-Mahon,Scrub,peat,53.31920392338052
+584,Colligan-Mahon,Scrub,peaty_mineral,166.4623551582541
+585,Colligan-Mahon,Hedgerows,peat,9.876625224508999
+586,Colligan-Mahon,Coniferous Forest,misc,7.414651258777207
+587,Colligan-Mahon,Treelines,mineral,281.33694874581715
+588,Colligan-Mahon,Broadleaved Forest and Woodland,mineral,835.8181372595917
+589,Colligan-Mahon,Mixed Forest,peaty_mineral,82.29132416156143
+590,Colligan-Mahon,Mixed Forest,peat,16.26617702851205
+591,Colligan-Mahon,Transitional Forest,peaty_mineral,1142.4218998860365
+592,Colligan-Mahon,Treelines,misc,3.9748128224589183
+593,Colligan-Mahon,Transitional Forest,peat,58.128053349367626
+594,Colligan-Mahon,Transitional Forest,mineral,1769.3356419197635
+595,Colligan-Mahon,Scrub,mineral,1426.725304657415
+596,Colligan-Mahon,Treelines,peat,1.404373348019476
+597,Colligan-Mahon,Broadleaved Forest and Woodland,peaty_mineral,61.79231452132077
+598,Colligan-Mahon,Treelines,peaty_mineral,7.6511969587785265
+599,Colligan-Mahon,Scrub,misc,41.07608772540029
+600,Colligan-Mahon,Hedgerows,peaty_mineral,60.52705178715758
+601,Colligan-Mahon,Transitional Forest,misc,29.946717067595564
+602,Colligan-Mahon,Broadleaved Forest and Woodland,misc,22.921632477884042
+603,Slaney & Wexford Harbour,Mixed Forest,mineral,1940.5184889184757
+604,Slaney & Wexford Harbour,Hedgerows,misc,70.14657169648873
+605,Slaney & Wexford Harbour,Coniferous Forest,peaty_mineral,1782.0475357025987
+606,Slaney & Wexford Harbour,Coniferous Forest,mineral,4431.111075865362
+607,Slaney & Wexford Harbour,Broadleaved Forest and Woodland,peat,28.05456532914422
+608,Slaney & Wexford Harbour,Mixed Forest,misc,64.87190500619573
+609,Slaney & Wexford Harbour,Coniferous Forest,peat,62.62448216178346
+610,Slaney & Wexford Harbour,Hedgerows,mineral,6519.066525583671
+611,Slaney & Wexford Harbour,Scrub,peat,65.91994973455857
+612,Slaney & Wexford Harbour,Scrub,peaty_mineral,626.7468318126234
+613,Slaney & Wexford Harbour,Hedgerows,peat,10.31222467302651
+614,Slaney & Wexford Harbour,Coniferous Forest,misc,240.53156242774523
+615,Slaney & Wexford Harbour,Treelines,mineral,2304.1647980466228
+616,Slaney & Wexford Harbour,Broadleaved Forest and Woodland,mineral,5009.005609947545
+617,Slaney & Wexford Harbour,Mixed Forest,peaty_mineral,162.20665383629057
+618,Slaney & Wexford Harbour,Mixed Forest,peat,34.04495512685802
+619,Slaney & Wexford Harbour,Transitional Forest,peaty_mineral,2752.2847688246425
+620,Slaney & Wexford Harbour,Treelines,misc,19.665739690257166
+621,Slaney & Wexford Harbour,Transitional Forest,peat,87.83874585834896
+622,Slaney & Wexford Harbour,Transitional Forest,mineral,5881.392703000801
+623,Slaney & Wexford Harbour,Scrub,mineral,2862.886255591097
+624,Slaney & Wexford Harbour,Treelines,peat,4.12828232736962
+625,Slaney & Wexford Harbour,Broadleaved Forest and Woodland,peaty_mineral,220.69353918009654
+626,Slaney & Wexford Harbour,Treelines,peaty_mineral,32.34578587144226
+627,Slaney & Wexford Harbour,Scrub,misc,182.66120751101462
+628,Slaney & Wexford Harbour,Hedgerows,peaty_mineral,118.96406013457906
+629,Slaney & Wexford Harbour,Transitional Forest,misc,132.56058823778844
+630,Slaney & Wexford Harbour,Broadleaved Forest and Woodland,misc,138.64458721213083
+631,Erriff-Clew Bay,Mixed Forest,mineral,161.18922101802286
+632,Erriff-Clew Bay,Hedgerows,misc,14.619368045895206
+633,Erriff-Clew Bay,Coniferous Forest,peaty_mineral,2241.872704072018
+634,Erriff-Clew Bay,Coniferous Forest,mineral,1517.3821040015293
+635,Erriff-Clew Bay,Broadleaved Forest and Woodland,peat,153.31950244865567
+636,Erriff-Clew Bay,Mixed Forest,misc,3.761596214410357
+637,Erriff-Clew Bay,Coniferous Forest,peat,1323.5280849826224
+638,Erriff-Clew Bay,Hedgerows,mineral,1046.410574206241
+639,Erriff-Clew Bay,Scrub,peat,649.367822225261
+640,Erriff-Clew Bay,Scrub,peaty_mineral,1941.9421020942045
+641,Erriff-Clew Bay,Hedgerows,peat,166.20595346551627
+642,Erriff-Clew Bay,Coniferous Forest,misc,77.27826804539558
+643,Erriff-Clew Bay,Treelines,mineral,336.6738833219756
+644,Erriff-Clew Bay,Broadleaved Forest and Woodland,mineral,1678.2571714123653
+645,Erriff-Clew Bay,Mixed Forest,peaty_mineral,36.67898105163256
+646,Erriff-Clew Bay,Mixed Forest,peat,16.057773530852486
+647,Erriff-Clew Bay,Transitional Forest,peaty_mineral,4199.16762254401
+648,Erriff-Clew Bay,Treelines,misc,10.22928096351332
+649,Erriff-Clew Bay,Transitional Forest,peat,1776.8972796833202
+650,Erriff-Clew Bay,Transitional Forest,mineral,3031.545798605572
+651,Erriff-Clew Bay,Scrub,mineral,2771.2869540443917
+652,Erriff-Clew Bay,Broadleaved Forest and Woodland,peaty_mineral,241.99001873299733
+653,Erriff-Clew Bay,Treelines,peat,43.93477321605934
+654,Erriff-Clew Bay,Treelines,peaty_mineral,23.922742385576576
+655,Erriff-Clew Bay,Scrub,misc,97.87003141431295
+656,Erriff-Clew Bay,Hedgerows,peaty_mineral,125.18869400294656
+657,Erriff-Clew Bay,Transitional Forest,misc,85.97569355335956
+658,Erriff-Clew Bay,Broadleaved Forest and Woodland,misc,54.62329426455107
+659,Lough Swilly,Mixed Forest,mineral,278.89484153618093
+660,Lough Swilly,Hedgerows,misc,54.1154972337996
+661,Lough Swilly,Coniferous Forest,peaty_mineral,758.4233233839989
+662,Lough Swilly,Coniferous Forest,mineral,1451.0807839755805
+663,Lough Swilly,Broadleaved Forest and Woodland,peat,182.88176230397764
+664,Lough Swilly,Mixed Forest,misc,3.150416269703746
+665,Lough Swilly,Coniferous Forest,peat,752.7073144238454
+666,Lough Swilly,Hedgerows,mineral,1823.6821562780824
+667,Lough Swilly,Scrub,peat,210.8220322211838
+668,Lough Swilly,Scrub,peaty_mineral,340.3460005710676
+669,Lough Swilly,Hedgerows,peat,153.9238431813821
+670,Lough Swilly,Coniferous Forest,misc,12.010379759627066
+671,Lough Swilly,Treelines,mineral,601.6255789955395
+672,Lough Swilly,Broadleaved Forest and Woodland,mineral,2426.708464191484
+673,Lough Swilly,Mixed Forest,peaty_mineral,78.15771712359785
+674,Lough Swilly,Mixed Forest,peat,11.226956881678822
+675,Lough Swilly,Transitional Forest,peaty_mineral,2272.3616016408655
+676,Lough Swilly,Treelines,misc,23.432702666619136
+677,Lough Swilly,Transitional Forest,peat,1769.1489975057352
+678,Lough Swilly,Transitional Forest,mineral,3493.6945782686475
+679,Lough Swilly,Scrub,mineral,1396.8372629135235
+680,Lough Swilly,Treelines,peat,45.39600080930449
+681,Lough Swilly,Broadleaved Forest and Woodland,peaty_mineral,300.0089132235209
+682,Lough Swilly,Treelines,peaty_mineral,29.925976269750116
+683,Lough Swilly,Scrub,misc,31.148616209318593
+684,Lough Swilly,Hedgerows,peaty_mineral,154.39575885981745
+685,Lough Swilly,Transitional Forest,misc,5.512008540841708
+686,Lough Swilly,Broadleaved Forest and Woodland,misc,63.39497313995928
+687,Galway Bay North,Mixed Forest,mineral,27.817183052811856
+688,Galway Bay North,Hedgerows,misc,40.061054894853356
+689,Galway Bay North,Coniferous Forest,peaty_mineral,1356.6922748430327
+690,Galway Bay North,Coniferous Forest,mineral,100.89540614799911
+691,Galway Bay North,Broadleaved Forest and Woodland,peat,67.8678431711098
+692,Galway Bay North,Mixed Forest,misc,6.289007025628369
+693,Galway Bay North,Coniferous Forest,peat,1077.57038115991
+694,Galway Bay North,Hedgerows,mineral,321.73131263435147
+695,Galway Bay North,Scrub,peat,417.7897750209363
+696,Galway Bay North,Scrub,peaty_mineral,1618.0751300136467
+697,Galway Bay North,Hedgerows,peat,56.81225770187324
+698,Galway Bay North,Coniferous Forest,misc,989.1191620099949
+699,Galway Bay North,Treelines,mineral,31.504367162624412
+700,Galway Bay North,Broadleaved Forest and Woodland,mineral,246.19468126745394
+701,Galway Bay North,Mixed Forest,peaty_mineral,28.35374720119156
+702,Galway Bay North,Mixed Forest,peat,10.708709797057935
+703,Galway Bay North,Transitional Forest,peaty_mineral,2651.880691390764
+704,Galway Bay North,Treelines,misc,16.313735847946297
+705,Galway Bay North,Transitional Forest,peat,716.0357688159368
+706,Galway Bay North,Transitional Forest,mineral,339.3189637317349
+707,Galway Bay North,Scrub,mineral,683.9308976115773
+708,Galway Bay North,Treelines,peat,7.9823311921352476
+709,Galway Bay North,Broadleaved Forest and Woodland,peaty_mineral,164.12274691666963
+710,Galway Bay North,Treelines,peaty_mineral,27.352718976063052
+711,Galway Bay North,Hedgerows,peaty_mineral,181.18122959166558
+712,Galway Bay North,Scrub,misc,196.82643921451069
+713,Galway Bay North,Transitional Forest,misc,2177.677311629077
+714,Galway Bay North,Broadleaved Forest and Woodland,misc,77.8923078422521
+715,Galway Bay South East,Mixed Forest,mineral,807.9389241291284
+716,Galway Bay South East,Hedgerows,misc,97.04303284260506
+717,Galway Bay South East,Coniferous Forest,peaty_mineral,1457.9460977664953
+718,Galway Bay South East,Coniferous Forest,mineral,2182.7085997106765
+719,Galway Bay South East,Broadleaved Forest and Woodland,peat,190.19739176573913
+720,Galway Bay South East,Mixed Forest,misc,16.684586735363304
+721,Galway Bay South East,Coniferous Forest,peat,1821.9160226777567
+722,Galway Bay South East,Hedgerows,mineral,4026.0159249964086
+723,Galway Bay South East,Scrub,peat,447.4258007067604
+724,Galway Bay South East,Scrub,peaty_mineral,553.7878348627717
+725,Galway Bay South East,Hedgerows,peat,217.07597266913865
+726,Galway Bay South East,Coniferous Forest,misc,23.820846722988886
+727,Galway Bay South East,Treelines,mineral,1107.297522474187
+728,Galway Bay South East,Broadleaved Forest and Woodland,mineral,2851.300936645593
+729,Galway Bay South East,Mixed Forest,peaty_mineral,122.29782463533793
+730,Galway Bay South East,Mixed Forest,peat,35.54236502732432
+731,Galway Bay South East,Transitional Forest,peaty_mineral,3432.209670473777
+732,Galway Bay South East,Treelines,misc,34.57685647415661
+733,Galway Bay South East,Transitional Forest,peat,1608.166291341348
+734,Galway Bay South East,Transitional Forest,mineral,3779.4814393279207
+735,Galway Bay South East,Scrub,mineral,5593.663214533996
+736,Galway Bay South East,Treelines,peat,47.50959200562452
+737,Galway Bay South East,Broadleaved Forest and Woodland,peaty_mineral,258.3934655330823
+738,Galway Bay South East,Treelines,peaty_mineral,70.67819925532349
+739,Galway Bay South East,Hedgerows,peaty_mineral,203.85301362702495
+740,Galway Bay South East,Scrub,misc,153.73729300163174
+741,Galway Bay South East,Transitional Forest,misc,33.89155190845085
+742,Galway Bay South East,Broadleaved Forest and Woodland,misc,71.63116125517791
+743,Gweebarra-Sheephaven,Mixed Forest,mineral,526.0630934374663
+744,Gweebarra-Sheephaven,Hedgerows,misc,13.649044245844678
+745,Gweebarra-Sheephaven,Coniferous Forest,peaty_mineral,1038.7505844774662
+746,Gweebarra-Sheephaven,Coniferous Forest,mineral,421.7964105641461
+747,Gweebarra-Sheephaven,Broadleaved Forest and Woodland,peat,162.0642247165224
+748,Gweebarra-Sheephaven,Mixed Forest,misc,4.70242646769768
+749,Gweebarra-Sheephaven,Coniferous Forest,peat,788.9802123559559
+750,Gweebarra-Sheephaven,Hedgerows,mineral,383.7979849673481
+751,Gweebarra-Sheephaven,Scrub,peat,854.2403473206948
+752,Gweebarra-Sheephaven,Scrub,peaty_mineral,1499.5752109355972
+753,Gweebarra-Sheephaven,Hedgerows,peat,141.57569143313862
+754,Gweebarra-Sheephaven,Coniferous Forest,misc,41.874026274967434
+755,Gweebarra-Sheephaven,Treelines,mineral,216.1376077981626
+756,Gweebarra-Sheephaven,Broadleaved Forest and Woodland,mineral,1756.7427389881789
+757,Gweebarra-Sheephaven,Mixed Forest,peaty_mineral,32.71121942681643
+758,Gweebarra-Sheephaven,Mixed Forest,peat,70.30720736587453
+759,Gweebarra-Sheephaven,Transitional Forest,peaty_mineral,3394.2890227077846
+760,Gweebarra-Sheephaven,Treelines,misc,5.330131388968985
+761,Gweebarra-Sheephaven,Transitional Forest,peat,1334.184462832131
+762,Gweebarra-Sheephaven,Transitional Forest,mineral,789.5025884364102
+763,Gweebarra-Sheephaven,Scrub,mineral,2218.660365653371
+764,Gweebarra-Sheephaven,Treelines,peat,48.57384978143793
+765,Gweebarra-Sheephaven,Broadleaved Forest and Woodland,peaty_mineral,416.7450020278045
+766,Gweebarra-Sheephaven,Treelines,peaty_mineral,55.29708302081252
+767,Gweebarra-Sheephaven,Scrub,misc,143.74917824325834
+768,Gweebarra-Sheephaven,Hedgerows,peaty_mineral,95.44677593002217
+769,Gweebarra-Sheephaven,Transitional Forest,misc,291.6565214742369
+770,Gweebarra-Sheephaven,Broadleaved Forest and Woodland,misc,31.944046246004206
+771,Mal Bay,Mixed Forest,mineral,198.91817410726867
+772,Mal Bay,Hedgerows,misc,8.602848824808879
+773,Mal Bay,Coniferous Forest,peaty_mineral,1689.73080122901
+774,Mal Bay,Coniferous Forest,mineral,2884.020268886993
+775,Mal Bay,Broadleaved Forest and Woodland,peat,78.71317253725464
+776,Mal Bay,Mixed Forest,misc,3.183480772960656
+777,Mal Bay,Coniferous Forest,peat,1210.8748600125066
+778,Mal Bay,Hedgerows,mineral,1635.40697459586
+779,Mal Bay,Scrub,peat,395.6340292826386
+780,Mal Bay,Scrub,peaty_mineral,220.79876946372843
+781,Mal Bay,Hedgerows,peat,353.28160180837364
+782,Mal Bay,Coniferous Forest,misc,10.64786579952277
+783,Mal Bay,Treelines,mineral,80.8645081013688
+784,Mal Bay,Broadleaved Forest and Woodland,mineral,197.81306154135135
+785,Mal Bay,Mixed Forest,peaty_mineral,67.90919765006646
+786,Mal Bay,Mixed Forest,peat,64.02257049578913
+787,Mal Bay,Transitional Forest,peaty_mineral,2909.033549187379
+788,Mal Bay,Treelines,misc,1.3967669672027978
+789,Mal Bay,Transitional Forest,peat,1693.735428300367
+790,Mal Bay,Transitional Forest,mineral,3251.100385744486
+791,Mal Bay,Scrub,mineral,1580.2523309845603
+792,Mal Bay,Treelines,peat,23.581629471734352
+793,Mal Bay,Broadleaved Forest and Woodland,peaty_mineral,23.524259559442463
+794,Mal Bay,Treelines,peaty_mineral,7.983493347800386
+795,Mal Bay,Scrub,misc,22.54139745293265
+796,Mal Bay,Hedgerows,peaty_mineral,201.9246138269966
+797,Mal Bay,Broadleaved Forest and Woodland,misc,0.3876837018058297
+798,Mal Bay,Transitional Forest,misc,14.40381637977401
+799,Donagh-Moville,Treelines,mineral,114.43884513038661
+800,Donagh-Moville,Mixed Forest,mineral,91.99137113219022
+801,Donagh-Moville,Hedgerows,misc,9.003344401697964
+802,Donagh-Moville,Broadleaved Forest and Woodland,mineral,614.6174013057141
+803,Donagh-Moville,Coniferous Forest,peaty_mineral,223.38544231266954
+804,Donagh-Moville,Mixed Forest,peaty_mineral,6.547804887307755
+805,Donagh-Moville,Coniferous Forest,mineral,387.23549763368646
+806,Donagh-Moville,Mixed Forest,peat,2.360684334076983
+807,Donagh-Moville,Broadleaved Forest and Woodland,peat,52.91284321278419
+808,Donagh-Moville,Coniferous Forest,peat,257.08007689598924
+809,Donagh-Moville,Hedgerows,mineral,409.73069865823453
+810,Donagh-Moville,Transitional Forest,peaty_mineral,513.7482763940237
+811,Donagh-Moville,Treelines,misc,4.88113912303116
+812,Donagh-Moville,Transitional Forest,peat,426.06403857109024
+813,Donagh-Moville,Transitional Forest,mineral,705.6813014056555
+814,Donagh-Moville,Scrub,mineral,1354.43681095345
+815,Donagh-Moville,Treelines,peat,9.761164834228452
+816,Donagh-Moville,Broadleaved Forest and Woodland,peaty_mineral,13.69079291520182
+817,Donagh-Moville,Treelines,peaty_mineral,4.809089687031271
+818,Donagh-Moville,Scrub,misc,17.8735981228532
+819,Donagh-Moville,Scrub,peat,271.05579570359373
+820,Donagh-Moville,Hedgerows,peaty_mineral,17.056323474544556
+821,Donagh-Moville,Scrub,peaty_mineral,157.97566604359864
+822,Donagh-Moville,Hedgerows,peat,46.94524661257018
+823,Donagh-Moville,Broadleaved Forest and Woodland,misc,10.045600480763193
+824,Sligo Bay,Mixed Forest,mineral,1028.5315236960164
+825,Sligo Bay,Hedgerows,misc,100.38208317716433
+826,Sligo Bay,Coniferous Forest,peaty_mineral,1010.5761650816327
+827,Sligo Bay,Coniferous Forest,mineral,4324.663064932944
+828,Sligo Bay,Broadleaved Forest and Woodland,peat,512.1083323258428
+829,Sligo Bay,Mixed Forest,misc,17.072054096264672
+830,Sligo Bay,Coniferous Forest,peat,2100.7002750800852
+831,Sligo Bay,Hedgerows,mineral,4456.401550482369
+832,Sligo Bay,Scrub,peat,486.0152896258831
+833,Sligo Bay,Scrub,peaty_mineral,295.5929381094488
+834,Sligo Bay,Hedgerows,peat,669.8558920300844
+835,Sligo Bay,Coniferous Forest,misc,66.54658578729463
+836,Sligo Bay,Treelines,mineral,954.9400066304456
+837,Sligo Bay,Broadleaved Forest and Woodland,mineral,2549.8611986284586
+838,Sligo Bay,Mixed Forest,peaty_mineral,80.5044441351138
+839,Sligo Bay,Mixed Forest,peat,163.6647248265299
+840,Sligo Bay,Transitional Forest,peaty_mineral,4279.708797969734
+841,Sligo Bay,Treelines,misc,29.449034037431126
+842,Sligo Bay,Transitional Forest,peat,2441.5292035666716
+843,Sligo Bay,Transitional Forest,mineral,5582.025884495383
+844,Sligo Bay,Scrub,mineral,1429.8242050223869
+845,Sligo Bay,Treelines,peat,124.70898917625901
+846,Sligo Bay,Broadleaved Forest and Woodland,peaty_mineral,230.39090757927517
+847,Sligo Bay,Treelines,peaty_mineral,49.550022986644926
+848,Sligo Bay,Scrub,misc,55.112324840358205
+849,Sligo Bay,Hedgerows,peaty_mineral,244.18797817776283
+850,Sligo Bay,Broadleaved Forest and Woodland,misc,110.70166823312464
+851,Sligo Bay,Transitional Forest,misc,221.3995900956572
+852,Erne,Mixed Forest,mineral,1772.1141300905242
+853,Erne,Hedgerows,misc,153.28739758761037
+854,Erne,Coniferous Forest,peaty_mineral,1589.9198980538722
+855,Erne,Coniferous Forest,mineral,7578.940005436824
+856,Erne,Broadleaved Forest and Woodland,peat,1776.6841874886784
+857,Erne,Mixed Forest,misc,109.34119409894375
+858,Erne,Coniferous Forest,peat,1807.1839535924858
+859,Erne,Hedgerows,mineral,11076.340841003192
+860,Erne,Scrub,peat,719.7480110229095
+861,Erne,Scrub,peaty_mineral,170.83752720043438
+862,Erne,Hedgerows,peat,1247.6841236212492
+863,Erne,Coniferous Forest,misc,256.5906912830404
+864,Erne,Treelines,mineral,4713.2112562991015
+865,Erne,Broadleaved Forest and Woodland,mineral,6736.733203294791
+866,Erne,Mixed Forest,peaty_mineral,121.67183616998082
+867,Erne,Mixed Forest,peat,316.5711643390496
+868,Erne,Transitional Forest,peaty_mineral,3120.8924724149624
+869,Erne,Treelines,misc,85.62139681278319
+870,Erne,Transitional Forest,peat,2740.1747456665116
+871,Erne,Transitional Forest,mineral,8698.10395673166
+872,Erne,Scrub,mineral,2213.8416441274817
+873,Erne,Broadleaved Forest and Woodland,peaty_mineral,311.666384234669
+874,Erne,Treelines,peat,578.6119678681455
+875,Erne,Treelines,peaty_mineral,100.48478483365632
+876,Erne,Scrub,misc,124.48562090403776
+877,Erne,Hedgerows,peaty_mineral,344.91352428133956
+878,Erne,Transitional Forest,misc,307.67231626619883
+879,Erne,Broadleaved Forest and Woodland,misc,567.354622654693
+880,Donegal Bay North,Mixed Forest,mineral,305.11548167431306
+881,Donegal Bay North,Hedgerows,misc,24.26358788704005
+882,Donegal Bay North,Coniferous Forest,peaty_mineral,745.6296962923824
+883,Donegal Bay North,Coniferous Forest,mineral,1415.4467234359347
+884,Donegal Bay North,Broadleaved Forest and Woodland,peat,183.0935961621675
+885,Donegal Bay North,Mixed Forest,misc,9.864296532826492
+886,Donegal Bay North,Coniferous Forest,peat,1133.1283561211364
+887,Donegal Bay North,Hedgerows,mineral,904.2159466708054
+888,Donegal Bay North,Scrub,peat,213.2174991463627
+889,Donegal Bay North,Scrub,peaty_mineral,295.4259762392849
+890,Donegal Bay North,Hedgerows,peat,213.94438523984522
+891,Donegal Bay North,Coniferous Forest,misc,99.6681948487112
+892,Donegal Bay North,Treelines,mineral,464.3464503019436
+893,Donegal Bay North,Broadleaved Forest and Woodland,mineral,1801.8499273421453
+894,Donegal Bay North,Mixed Forest,peaty_mineral,47.14719681267859
+895,Donegal Bay North,Mixed Forest,peat,16.8511994608245
+896,Donegal Bay North,Transitional Forest,peaty_mineral,2954.6874031223833
+897,Donegal Bay North,Treelines,misc,10.175610570229459
+898,Donegal Bay North,Transitional Forest,peat,1960.1699892542886
+899,Donegal Bay North,Transitional Forest,mineral,1443.3000435277895
+900,Donegal Bay North,Scrub,mineral,833.9678739075858
+901,Donegal Bay North,Treelines,peat,71.44196914841659
+902,Donegal Bay North,Broadleaved Forest and Woodland,peaty_mineral,216.58750168582904
+903,Donegal Bay North,Treelines,peaty_mineral,61.84554124903504
+904,Donegal Bay North,Scrub,misc,26.58836559907542
+905,Donegal Bay North,Hedgerows,peaty_mineral,172.52489803843562
+906,Donegal Bay North,Broadleaved Forest and Woodland,misc,33.34859091730104
+907,Donegal Bay North,Transitional Forest,misc,141.44659266936458
+908,Corrib,Mixed Forest,mineral,1180.5097647666314
+909,Corrib,Hedgerows,misc,172.70862459130547
+910,Corrib,Coniferous Forest,peaty_mineral,1610.365122585487
+911,Corrib,Coniferous Forest,mineral,2365.101534273143
+912,Corrib,Broadleaved Forest and Woodland,peat,797.6768710298944
+913,Corrib,Mixed Forest,misc,94.28196014278119
+914,Corrib,Coniferous Forest,peat,2233.590044368173
+915,Corrib,Hedgerows,mineral,7779.8386472213615
+916,Corrib,Scrub,peat,1958.9528516704258
+917,Corrib,Scrub,peaty_mineral,545.8464710313016
+918,Corrib,Hedgerows,peat,1108.4085460242177
+919,Corrib,Coniferous Forest,misc,224.7814695774679
+920,Corrib,Treelines,mineral,1656.7839325583018
+921,Corrib,Broadleaved Forest and Woodland,mineral,5141.023604446583
+922,Corrib,Mixed Forest,peaty_mineral,116.37740224843118
+923,Corrib,Mixed Forest,peat,229.39317185180343
+924,Corrib,Transitional Forest,peaty_mineral,2236.696377837188
+925,Corrib,Treelines,misc,50.85419727717606
+926,Corrib,Transitional Forest,peat,3222.336814962343
+927,Corrib,Transitional Forest,mineral,4429.930068122216
+928,Corrib,Scrub,mineral,2624.1264459882073
+929,Corrib,Treelines,peat,197.78244442077897
+930,Corrib,Broadleaved Forest and Woodland,peaty_mineral,651.4113795632502
+931,Corrib,Treelines,peaty_mineral,160.13322109493348
+932,Corrib,Scrub,misc,148.7050945007289
+933,Corrib,Hedgerows,peaty_mineral,574.5653565034651
+934,Corrib,Transitional Forest,misc,747.2052563401063
+935,Corrib,Broadleaved Forest and Woodland,misc,281.39458116378694
+936,Moy & Killala Bay,Mixed Forest,mineral,724.8416918889257
+937,Moy & Killala Bay,Hedgerows,misc,77.8081854987482
+938,Moy & Killala Bay,Coniferous Forest,peaty_mineral,1415.3752600790663
+939,Moy & Killala Bay,Coniferous Forest,mineral,4848.290857042935
+940,Moy & Killala Bay,Broadleaved Forest and Woodland,peat,729.456343723682
+941,Moy & Killala Bay,Mixed Forest,misc,6.194486923409565
+942,Moy & Killala Bay,Coniferous Forest,peat,3190.1019155137183
+943,Moy & Killala Bay,Hedgerows,mineral,7515.826456100612
+944,Moy & Killala Bay,Scrub,peat,1323.3489632270428
+945,Moy & Killala Bay,Scrub,peaty_mineral,387.2836836029713
+946,Moy & Killala Bay,Hedgerows,peat,1362.5155053837605
+947,Moy & Killala Bay,Coniferous Forest,misc,172.9088493245799
+948,Moy & Killala Bay,Treelines,mineral,1362.9309537710956
+949,Moy & Killala Bay,Broadleaved Forest and Woodland,mineral,3431.6123548188793
+950,Moy & Killala Bay,Mixed Forest,peaty_mineral,101.20907579594466
+951,Moy & Killala Bay,Mixed Forest,peat,237.87500851723038
+952,Moy & Killala Bay,Transitional Forest,peaty_mineral,3374.185372720862
+953,Moy & Killala Bay,Treelines,misc,32.17019075058872
+954,Moy & Killala Bay,Transitional Forest,peat,3783.3212922327302
+955,Moy & Killala Bay,Transitional Forest,mineral,6744.973496772484
+956,Moy & Killala Bay,Scrub,mineral,2266.487768480901
+957,Moy & Killala Bay,Treelines,peat,181.87109167939835
+958,Moy & Killala Bay,Broadleaved Forest and Woodland,peaty_mineral,275.61743014629525
+959,Moy & Killala Bay,Treelines,peaty_mineral,82.68170431986417
+960,Moy & Killala Bay,Scrub,misc,54.07958061213824
+961,Moy & Killala Bay,Hedgerows,peaty_mineral,625.127300886157
+962,Moy & Killala Bay,Broadleaved Forest and Woodland,misc,141.64481251172376
+963,Moy & Killala Bay,Transitional Forest,misc,191.8629710175963
+964,Blacksod-Broadhaven,Coniferous Forest,misc,179.41542467044206
+965,Blacksod-Broadhaven,Treelines,mineral,23.77778578015048
+966,Blacksod-Broadhaven,Mixed Forest,mineral,6.27590708997378
+967,Blacksod-Broadhaven,Hedgerows,misc,5.186477026148419
+968,Blacksod-Broadhaven,Broadleaved Forest and Woodland,mineral,55.03598962905901
+969,Blacksod-Broadhaven,Coniferous Forest,peaty_mineral,1431.0081653490026
+970,Blacksod-Broadhaven,Mixed Forest,peaty_mineral,0.253100869647015
+971,Blacksod-Broadhaven,Coniferous Forest,mineral,1109.160934141209
+972,Blacksod-Broadhaven,Mixed Forest,peat,11.036327865727092
+973,Blacksod-Broadhaven,Broadleaved Forest and Woodland,peat,141.64718622343614
+974,Blacksod-Broadhaven,Coniferous Forest,peat,3245.668770638297
+975,Blacksod-Broadhaven,Hedgerows,mineral,429.4925529292378
+976,Blacksod-Broadhaven,Transitional Forest,peaty_mineral,3190.7454344730522
+977,Blacksod-Broadhaven,Treelines,misc,0.7246820592128494
+978,Blacksod-Broadhaven,Transitional Forest,peat,4468.825619791182
+979,Blacksod-Broadhaven,Transitional Forest,mineral,2937.0396406617374
+980,Blacksod-Broadhaven,Scrub,mineral,313.53209504215596
+981,Blacksod-Broadhaven,Treelines,peat,21.64506365826546
+982,Blacksod-Broadhaven,Broadleaved Forest and Woodland,peaty_mineral,23.763413544661276
+983,Blacksod-Broadhaven,Treelines,peaty_mineral,4.1514871760670395
+984,Blacksod-Broadhaven,Scrub,misc,11.146092151329649
+985,Blacksod-Broadhaven,Scrub,peat,341.78292752236325
+986,Blacksod-Broadhaven,Hedgerows,peaty_mineral,35.46795921018522
+987,Blacksod-Broadhaven,Scrub,peaty_mineral,269.13525088492287
+988,Blacksod-Broadhaven,Hedgerows,peat,182.2318818634435
+989,Blacksod-Broadhaven,Broadleaved Forest and Woodland,misc,1.919894830389487
+990,Blacksod-Broadhaven,Transitional Forest,misc,441.70174275416247
+991,Shannon Estuary North,Mixed Forest,mineral,1036.4579255933008
+992,Shannon Estuary North,Hedgerows,misc,181.74752349443517
+993,Shannon Estuary North,Coniferous Forest,peaty_mineral,1691.4084333734668
+994,Shannon Estuary North,Coniferous Forest,mineral,3929.244883972882
+995,Shannon Estuary North,Broadleaved Forest and Woodland,peat,464.5177194615561
+996,Shannon Estuary North,Mixed Forest,misc,30.043640913041337
+997,Shannon Estuary North,Coniferous Forest,peat,1204.293827319628
+998,Shannon Estuary North,Hedgerows,mineral,5005.645587331774
+999,Shannon Estuary North,Scrub,peat,728.4808874318534
+1000,Shannon Estuary North,Scrub,peaty_mineral,594.5592134817326
+1001,Shannon Estuary North,Hedgerows,peat,493.85324706610123
+1002,Shannon Estuary North,Coniferous Forest,misc,98.90764157553318
+1003,Shannon Estuary North,Treelines,mineral,1102.0349308569089
+1004,Shannon Estuary North,Broadleaved Forest and Woodland,mineral,4422.975029650487
+1005,Shannon Estuary North,Mixed Forest,peaty_mineral,128.3236930025434
+1006,Shannon Estuary North,Mixed Forest,peat,139.33581271591558
+1007,Shannon Estuary North,Transitional Forest,peaty_mineral,3230.6193312038235
+1008,Shannon Estuary North,Treelines,misc,75.85013012360025
+1009,Shannon Estuary North,Transitional Forest,peat,1443.0869576678795
+1010,Shannon Estuary North,Scrub,mineral,7200.359425200287
+1011,Shannon Estuary North,Transitional Forest,mineral,4883.352556471239
+1012,Shannon Estuary North,Treelines,peat,118.06100605024116
+1013,Shannon Estuary North,Broadleaved Forest and Woodland,peaty_mineral,451.5858216568029
+1014,Shannon Estuary North,Treelines,peaty_mineral,90.70021325341948
+1015,Shannon Estuary North,Scrub,misc,312.72199843267794
+1016,Shannon Estuary North,Hedgerows,peaty_mineral,417.17618369026127
+1017,Shannon Estuary North,Transitional Forest,misc,134.09188409086693
+1018,Shannon Estuary North,Broadleaved Forest and Woodland,misc,261.1686256951679

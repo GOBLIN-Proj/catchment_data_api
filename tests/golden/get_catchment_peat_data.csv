@@ -1,0 +1,486 @@
+,catchment,cover_type,soil_type,total_hectares
+0,Upper Shannon,Bare Peat,peat,11552.862198839737
+1,Upper Shannon,Blanket Bog,peat,962.9970335495454
+2,Upper Shannon,Fens,peaty_mineral,197.2507535095938
+3,Upper Shannon,Fens,misc,94.96036897058158
+4,Upper Shannon,Bare Peat,mineral,868.0574096939159
+5,Upper Shannon,Raised Bog,peat,19041.284180776383
+6,Upper Shannon,Blanket Bog,peaty_mineral,4133.495393246813
+7,Upper Shannon,Blanket Bog,misc,40.415786048776106
+8,Upper Shannon,Bare Peat,misc,362.26248008686247
+9,Upper Shannon,Fens,peat,287.2944188615145
+10,Upper Shannon,Blanket Bog,mineral,104.20898197926749
+11,Upper Shannon,Cutover Bog,peat,14918.930728238436
+12,Upper Shannon,Cutover Bog,misc,355.9485918205347
+13,Upper Shannon,Bare Peat,peaty_mineral,908.9526306327207
+14,Upper Shannon,Raised Bog,peaty_mineral,547.8449327566293
+15,Upper Shannon,Cutover Bog,peaty_mineral,1010.4760457437268
+16,Upper Shannon,Raised Bog,mineral,936.0261884599929
+17,Upper Shannon,Fens,mineral,210.18671981235397
+18,Upper Shannon,Cutover Bog,mineral,1581.9215583381383
+19,Upper Shannon,Raised Bog,misc,176.47237472341098
+20,"Lee, Cork Harbour and Youghal Bay",Bare Peat,peat,9.66877519738861
+21,"Lee, Cork Harbour and Youghal Bay",Blanket Bog,peat,173.31134923541305
+22,"Lee, Cork Harbour and Youghal Bay",Bare Peat,peaty_mineral,1.121513154145977
+23,"Lee, Cork Harbour and Youghal Bay",Cutover Bog,peaty_mineral,187.29659475038306
+24,"Lee, Cork Harbour and Youghal Bay",Bare Peat,mineral,0.441518555859952
+25,"Lee, Cork Harbour and Youghal Bay",Blanket Bog,peaty_mineral,1032.5904172083963
+26,"Lee, Cork Harbour and Youghal Bay",Fens,peat,1.873546016524943
+27,"Lee, Cork Harbour and Youghal Bay",Fens,mineral,9.90636073841859
+28,"Lee, Cork Harbour and Youghal Bay",Blanket Bog,mineral,73.46880272951636
+29,"Lee, Cork Harbour and Youghal Bay",Cutover Bog,mineral,23.37918271660524
+30,"Lee, Cork Harbour and Youghal Bay",Cutover Bog,peat,8.2167356115985
+31,Barrow,Bare Peat,peat,6459.501136697106
+32,Barrow,Blanket Bog,peat,118.52095315645471
+33,Barrow,Bare Peat,mineral,1879.6768294769372
+34,Barrow,Raised Bog,peat,1382.4885828780853
+35,Barrow,Blanket Bog,peaty_mineral,565.8136794885546
+36,Barrow,Bare Peat,misc,0.1749130472775136
+37,Barrow,Fens,peat,12.91872571100709
+38,Barrow,Blanket Bog,mineral,3.567505656018682
+39,Barrow,Cutover Bog,peat,5053.88660037957
+40,Barrow,Cutover Bog,misc,340.0710356345054
+41,Barrow,Bare Peat,peaty_mineral,90.4147959224142
+42,Barrow,Cutover Bog,peaty_mineral,206.87492103661262
+43,Barrow,Raised Bog,peaty_mineral,226.59011400842815
+44,Barrow,Raised Bog,mineral,33.52846882473449
+45,Barrow,Cutover Bog,mineral,492.74040460567886
+46,Suir,Bare Peat,peat,2322.7649819861817
+47,Suir,Blanket Bog,peat,155.19505304217407
+48,Suir,Bare Peat,mineral,197.9960320599499
+49,Suir,Raised Bog,peat,617.7395702500686
+50,Suir,Blanket Bog,peaty_mineral,1666.7136910514575
+51,Suir,Bare Peat,misc,0.294420465121638
+52,Suir,Blanket Bog,misc,13.759804200056728
+53,Suir,Fens,peat,1.427939621351301
+54,Suir,Blanket Bog,mineral,156.15534305371875
+55,Suir,Cutover Bog,peat,888.1676482124627
+56,Suir,Cutover Bog,misc,0.0998865548526166
+57,Suir,Bare Peat,peaty_mineral,5.3602251758894965
+58,Suir,Cutover Bog,peaty_mineral,242.86411503064593
+59,Suir,Raised Bog,mineral,10.104165121894408
+60,Suir,Fens,mineral,7.243946105467857
+61,Suir,Cutover Bog,mineral,96.92010802018453
+62,Lough Neagh & Lower Bann,Bare Peat,peat,1.648535690071577
+63,Lough Neagh & Lower Bann,Blanket Bog,peat,33.62191086929012
+64,Lough Neagh & Lower Bann,Cutover Bog,peaty_mineral,133.59417879106826
+65,Lough Neagh & Lower Bann,Raised Bog,mineral,0.433546911813578
+66,Lough Neagh & Lower Bann,Fens,misc,0.438861728501161
+67,Lough Neagh & Lower Bann,Raised Bog,peat,15.16252028278859
+68,Lough Neagh & Lower Bann,Blanket Bog,peaty_mineral,174.32657640358522
+69,Lough Neagh & Lower Bann,Fens,peat,10.975258446749185
+70,Lough Neagh & Lower Bann,Fens,mineral,23.478003799315257
+71,Lough Neagh & Lower Bann,Cutover Bog,mineral,17.20720673926874
+72,Lough Neagh & Lower Bann,Blanket Bog,mineral,15.7295012848384
+73,Lough Neagh & Lower Bann,Cutover Bog,peat,109.44702746622212
+74,Dunmanus-Bantry-Kenmare,Bare Peat,peat,49.55942885651451
+75,Dunmanus-Bantry-Kenmare,Blanket Bog,peat,2828.177390105864
+76,Dunmanus-Bantry-Kenmare,Fens,peaty_mineral,3.56892673676133
+77,Dunmanus-Bantry-Kenmare,Fens,misc,10.538638360653565
+78,Dunmanus-Bantry-Kenmare,Bare Peat,mineral,0.286477621390563
+79,Dunmanus-Bantry-Kenmare,Blanket Bog,peaty_mineral,9488.12485904869
+80,Dunmanus-Bantry-Kenmare,Fens,peat,0.580057302661822
+81,Dunmanus-Bantry-Kenmare,Blanket Bog,misc,144.58932713833403
+82,Dunmanus-Bantry-Kenmare,Blanket Bog,mineral,1866.405963685217
+83,Dunmanus-Bantry-Kenmare,Cutover Bog,peat,246.1720454956688
+84,Dunmanus-Bantry-Kenmare,Bare Peat,peaty_mineral,22.06639304209585
+85,Dunmanus-Bantry-Kenmare,Cutover Bog,peaty_mineral,340.172246164167
+86,Dunmanus-Bantry-Kenmare,Cutover Bog,mineral,161.9175134543387
+87,Nore,Bare Peat,peat,829.3187092004376
+88,Nore,Blanket Bog,peat,58.941233016087246
+89,Nore,Bare Peat,mineral,188.02471297514916
+90,Nore,Raised Bog,peat,733.8525024488956
+91,Nore,Blanket Bog,peaty_mineral,1157.0583939834262
+92,Nore,Bare Peat,misc,0.4480818329121432
+93,Nore,Blanket Bog,mineral,39.489170118163
+94,Nore,Cutover Bog,peat,639.9596634569144
+95,Nore,Cutover Bog,misc,0.301486063193657
+96,Nore,Bare Peat,peaty_mineral,339.6748980477999
+97,Nore,Raised Bog,peaty_mineral,0.6051520366922059
+98,Nore,Cutover Bog,peaty_mineral,4.611151947430585
+99,Nore,Raised Bog,mineral,13.358889852747405
+100,Nore,Cutover Bog,mineral,71.63635595788772
+101,Nore,Raised Bog,misc,5.22768557001644
+102,"Newry, Fane, Glyde and Dee",Cutover Bog,peaty_mineral,10.22044186563137
+103,"Newry, Fane, Glyde and Dee",Fens,peaty_mineral,15.19541969116702
+104,"Newry, Fane, Glyde and Dee",Fens,misc,1.330982297795542
+105,"Newry, Fane, Glyde and Dee",Raised Bog,peat,0.5763649701861419
+106,"Newry, Fane, Glyde and Dee",Fens,peat,11.324010288887266
+107,"Newry, Fane, Glyde and Dee",Fens,mineral,25.17091860619677
+108,"Newry, Fane, Glyde and Dee",Cutover Bog,mineral,0.238782065565746
+109,"Newry, Fane, Glyde and Dee",Cutover Bog,peat,66.95986059907213
+110,"Newry, Fane, Glyde and Dee",Cutover Bog,misc,21.11932606676643
+111,"Newry, Fane, Glyde and Dee",Bare Peat,peat,3.58325260454568
+112,Laune-Maine-Dingle Bay,Bare Peat,peat,181.38915488899332
+113,Laune-Maine-Dingle Bay,Blanket Bog,peat,4172.870878840351
+114,Laune-Maine-Dingle Bay,Bare Peat,mineral,6.659839967480279
+115,Laune-Maine-Dingle Bay,Raised Bog,peat,555.6028812349946
+116,Laune-Maine-Dingle Bay,Blanket Bog,peaty_mineral,6765.085184235462
+117,Laune-Maine-Dingle Bay,Blanket Bog,misc,119.27841057339174
+118,Laune-Maine-Dingle Bay,Bare Peat,misc,0.686570288865071
+119,Laune-Maine-Dingle Bay,Blanket Bog,mineral,1362.5757373750762
+120,Laune-Maine-Dingle Bay,Cutover Bog,peat,1723.7378670305807
+121,Laune-Maine-Dingle Bay,Bare Peat,peaty_mineral,33.225743640098884
+122,Laune-Maine-Dingle Bay,Raised Bog,peaty_mineral,14.9048037264245
+123,Laune-Maine-Dingle Bay,Cutover Bog,peaty_mineral,1142.6857910535573
+124,Laune-Maine-Dingle Bay,Raised Bog,mineral,101.03925751998014
+125,Laune-Maine-Dingle Bay,Cutover Bog,mineral,475.57580833231054
+126,Boyne,Bare Peat,mineral,16.74771998243583
+127,Boyne,Raised Bog,peat,1686.1151173229664
+128,Boyne,Fens,peat,1.260082155821651
+129,Boyne,Cutover Bog,peat,2988.11563873899
+130,Boyne,Cutover Bog,misc,25.43070744799012
+131,Boyne,Bare Peat,peaty_mineral,52.64588570527535
+132,Boyne,Raised Bog,peaty_mineral,106.56005426721828
+133,Boyne,Cutover Bog,peaty_mineral,1371.7821154368264
+134,Boyne,Raised Bog,mineral,26.1067015623817
+135,Boyne,Fens,mineral,9.48782357182467
+136,Boyne,Cutover Bog,mineral,82.0809937750761
+137,Boyne,Bare Peat,peat,3598.3242695955323
+138,Tralee Bay-Feale,Bare Peat,peat,187.5904315583031
+139,Tralee Bay-Feale,Blanket Bog,peat,898.846714262139
+140,Tralee Bay-Feale,Bare Peat,mineral,15.535250419414703
+141,Tralee Bay-Feale,Raised Bog,peat,550.8241403282897
+142,Tralee Bay-Feale,Blanket Bog,peaty_mineral,3306.7716177993098
+143,Tralee Bay-Feale,Blanket Bog,misc,193.4683985028703
+144,Tralee Bay-Feale,Bare Peat,misc,4.363083054965271
+145,Tralee Bay-Feale,Cutover Bog,peat,1962.8437554491468
+146,Tralee Bay-Feale,Blanket Bog,mineral,846.3121509402501
+147,Tralee Bay-Feale,Cutover Bog,misc,2.6750378860061947
+148,Tralee Bay-Feale,Bare Peat,peaty_mineral,66.91883922099247
+149,Tralee Bay-Feale,Raised Bog,peaty_mineral,20.87825493043748
+150,Tralee Bay-Feale,Cutover Bog,peaty_mineral,366.8394356907613
+151,Tralee Bay-Feale,Raised Bog,mineral,9.447347046492643
+152,Tralee Bay-Feale,Fens,mineral,8.54085518336081
+153,Tralee Bay-Feale,Cutover Bog,mineral,414.3983761225059
+154,Owenavorragh,Blanket Bog,peaty_mineral,0.44834818957782
+155,Liffey and Dublin Bay,Bare Peat,peat,467.33919397471976
+156,Liffey and Dublin Bay,Blanket Bog,peat,1019.3012736124265
+157,Liffey and Dublin Bay,Fens,misc,27.02551076241983
+158,Liffey and Dublin Bay,Raised Bog,peat,315.7531910330942
+159,Liffey and Dublin Bay,Blanket Bog,peaty_mineral,3873.003166321921
+160,Liffey and Dublin Bay,Bare Peat,misc,0.349306756358042
+161,Liffey and Dublin Bay,Blanket Bog,misc,12.926391498834155
+162,Liffey and Dublin Bay,Cutover Bog,peat,270.04120517278255
+163,Liffey and Dublin Bay,Blanket Bog,mineral,104.81751202661036
+164,Liffey and Dublin Bay,Bare Peat,peaty_mineral,86.55428434533319
+165,Liffey and Dublin Bay,Raised Bog,peaty_mineral,17.4118951148447
+166,Liffey and Dublin Bay,Fens,mineral,13.5662717415825
+167,Foyle,Cutover Bog,misc,2.07156502558381
+168,Foyle,Bare Peat,peat,30.562104301885455
+169,Foyle,Blanket Bog,peat,2139.3908428555737
+170,Foyle,Bare Peat,peaty_mineral,38.097420803794826
+171,Foyle,Cutover Bog,peaty_mineral,340.1481677025274
+172,Foyle,Bare Peat,mineral,1.1802262209811591
+173,Foyle,Blanket Bog,peaty_mineral,3506.7926066126993
+174,Foyle,Bare Peat,misc,0.131814630067307
+175,Foyle,Blanket Bog,misc,131.31244259354295
+176,Foyle,Cutover Bog,mineral,157.0718096859066
+177,Foyle,Blanket Bog,mineral,461.6765602639581
+178,Foyle,Cutover Bog,peat,353.68743633010376
+179,Ovoca-Vartry,Bare Peat,peat,130.17996679053454
+180,Ovoca-Vartry,Blanket Bog,peat,1060.0463798897317
+181,Ovoca-Vartry,Fens,peaty_mineral,4.371473048935918
+182,Ovoca-Vartry,Bare Peat,mineral,0.249871120257947
+183,Ovoca-Vartry,Raised Bog,peat,0.185879929893896
+184,Ovoca-Vartry,Blanket Bog,peaty_mineral,3049.898527196332
+185,Ovoca-Vartry,Blanket Bog,misc,57.34919663018461
+186,Ovoca-Vartry,Fens,peat,22.07914397973934
+187,Ovoca-Vartry,Cutover Bog,peat,105.34327048590613
+188,Ovoca-Vartry,Blanket Bog,mineral,168.36356538233383
+189,Ovoca-Vartry,Bare Peat,peaty_mineral,124.80164249477401
+190,Ovoca-Vartry,Raised Bog,mineral,3.47077890755127
+191,Ovoca-Vartry,Fens,mineral,62.891007308237306
+192,Ovoca-Vartry,Cutover Bog,mineral,5.961006226662468
+193,Bandon-Ilen,Blanket Bog,peat,45.70737034500759
+194,Bandon-Ilen,Cutover Bog,peaty_mineral,24.07826993062134
+195,Bandon-Ilen,Fens,peaty_mineral,0.252436051233499
+196,Bandon-Ilen,Fens,misc,3.516697332079356
+197,Bandon-Ilen,Blanket Bog,peaty_mineral,118.3483282220867
+198,Bandon-Ilen,Blanket Bog,misc,0.606924681104469
+199,Bandon-Ilen,Fens,peat,7.846913157166428
+200,Bandon-Ilen,Blanket Bog,mineral,19.660845262996375
+201,Bandon-Ilen,Cutover Bog,peat,8.17262802867903
+202,Nanny-Delvin,Fens,misc,6.890194302366659
+203,Nanny-Delvin,Fens,mineral,8.803254112154974
+204,Lower Shannon,Bare Peat,peat,6657.343265634427
+205,Lower Shannon,Blanket Bog,peat,280.8202788107804
+206,Lower Shannon,Fens,peaty_mineral,1.12947281325814
+207,Lower Shannon,Fens,misc,52.571295090130334
+208,Lower Shannon,Bare Peat,mineral,1591.3217128242668
+209,Lower Shannon,Raised Bog,peat,5895.139513145712
+210,Lower Shannon,Blanket Bog,peaty_mineral,3009.3041525378226
+211,Lower Shannon,Blanket Bog,misc,135.6646566996639
+212,Lower Shannon,Fens,peat,69.5038407068871
+213,Lower Shannon,Bare Peat,misc,9.887740449723974
+214,Lower Shannon,Blanket Bog,mineral,880.7971525433735
+215,Lower Shannon,Cutover Bog,peat,5807.572559957582
+216,Lower Shannon,Cutover Bog,misc,20.617150603858214
+217,Lower Shannon,Bare Peat,peaty_mineral,2367.410028466039
+218,Lower Shannon,Raised Bog,peaty_mineral,45.13999585390798
+219,Lower Shannon,Cutover Bog,peaty_mineral,1635.6227454069847
+220,Lower Shannon,Raised Bog,mineral,46.02718184869224
+221,Lower Shannon,Fens,mineral,202.66431245418346
+222,Lower Shannon,Cutover Bog,mineral,563.3437472689387
+223,Lower Shannon,Raised Bog,misc,183.450761548166
+224,Shannon Estuary South,Bare Peat,peat,2.322431194019766
+225,Shannon Estuary South,Blanket Bog,peat,9.363074493948726
+226,Shannon Estuary South,Bare Peat,mineral,0.14195446955640625
+227,Shannon Estuary South,Raised Bog,peat,152.10341506265294
+228,Shannon Estuary South,Blanket Bog,peaty_mineral,21.67916010893174
+229,Shannon Estuary South,Fens,peat,0.920769530350103
+230,Shannon Estuary South,Bare Peat,misc,0.00076975905017447
+231,Shannon Estuary South,Blanket Bog,mineral,19.633798879749953
+232,Shannon Estuary South,Cutover Bog,peat,181.18318264265736
+233,Shannon Estuary South,Cutover Bog,misc,0.480097275795825
+234,Shannon Estuary South,Bare Peat,peaty_mineral,0.133633263729876
+235,Shannon Estuary South,Cutover Bog,peaty_mineral,3.914494232656006
+236,Shannon Estuary South,Raised Bog,mineral,0.4858708699038802
+237,Shannon Estuary South,Fens,mineral,15.43695248086627
+238,Shannon Estuary South,Cutover Bog,mineral,32.444691707775796
+239,Blackwater (Munster),Bare Peat,peat,0.405237787254473
+240,Blackwater (Munster),Blanket Bog,peat,405.1432601746673
+241,Blackwater (Munster),Raised Bog,peat,189.65769972317065
+242,Blackwater (Munster),Blanket Bog,peaty_mineral,820.0383879112073
+243,Blackwater (Munster),Blanket Bog,misc,9.4762793360789
+244,Blackwater (Munster),Blanket Bog,mineral,319.61586384207504
+245,Blackwater (Munster),Cutover Bog,peat,446.1750546343949
+246,Blackwater (Munster),Cutover Bog,misc,0.23959604616773778
+247,Blackwater (Munster),Bare Peat,peaty_mineral,5.886082619541038
+248,Blackwater (Munster),Raised Bog,peaty_mineral,41.64382058588011
+249,Blackwater (Munster),Cutover Bog,peaty_mineral,656.9268568206603
+250,Blackwater (Munster),Raised Bog,mineral,104.96436962489261
+251,Blackwater (Munster),Cutover Bog,mineral,286.31217473574145
+252,Colligan-Mahon,Bare Peat,peat,2.12435923221986
+253,Colligan-Mahon,Blanket Bog,peat,42.67505189416448
+254,Colligan-Mahon,Blanket Bog,peaty_mineral,649.9623469438544
+255,Colligan-Mahon,Blanket Bog,misc,10.537930331637998
+256,Colligan-Mahon,Bare Peat,peaty_mineral,3.406098142148909
+257,Colligan-Mahon,Blanket Bog,mineral,3.279017044259892
+258,Slaney & Wexford Harbour,Bare Peat,peat,5.803943364062291
+259,Slaney & Wexford Harbour,Blanket Bog,peat,102.3046997726083
+260,Slaney & Wexford Harbour,Bare Peat,mineral,4.882282714527905
+261,Slaney & Wexford Harbour,Raised Bog,peat,13.54370692335693
+262,Slaney & Wexford Harbour,Blanket Bog,peaty_mineral,704.9035481341873
+263,Slaney & Wexford Harbour,Blanket Bog,misc,2.683074641066154
+264,Slaney & Wexford Harbour,Cutover Bog,peat,3.657157032481944
+265,Slaney & Wexford Harbour,Blanket Bog,mineral,32.34450001040594
+266,Slaney & Wexford Harbour,Bare Peat,peaty_mineral,3.492125422651372
+267,Slaney & Wexford Harbour,Cutover Bog,peaty_mineral,5.53048613099634
+268,Slaney & Wexford Harbour,Raised Bog,mineral,5.520174961635157
+269,Slaney & Wexford Harbour,Cutover Bog,mineral,66.50591636230266
+270,Erriff-Clew Bay,Bare Peat,peat,194.69176873654075
+271,Erriff-Clew Bay,Blanket Bog,peat,4603.66349714395
+272,Erriff-Clew Bay,Fens,peaty_mineral,10.6310162015968
+273,Erriff-Clew Bay,Bare Peat,mineral,8.591172790828518
+274,Erriff-Clew Bay,Blanket Bog,peaty_mineral,12337.992748998331
+275,Erriff-Clew Bay,Blanket Bog,misc,2950.904361949092
+276,Erriff-Clew Bay,Bare Peat,misc,19.79804753208946
+277,Erriff-Clew Bay,Cutover Bog,peat,1182.1846319641782
+278,Erriff-Clew Bay,Blanket Bog,mineral,2123.5194657928923
+279,Erriff-Clew Bay,Cutover Bog,misc,234.26827317502665
+280,Erriff-Clew Bay,Bare Peat,peaty_mineral,81.68625367785316
+281,Erriff-Clew Bay,Cutover Bog,peaty_mineral,2034.9240874062039
+282,Erriff-Clew Bay,Fens,mineral,19.29906953686089
+283,Erriff-Clew Bay,Cutover Bog,mineral,1045.5328544793638
+284,Lough Swilly,Bare Peat,peat,62.2891326256249
+285,Lough Swilly,Blanket Bog,peat,1153.7881124006442
+286,Lough Swilly,Bare Peat,mineral,1.8880314199045372
+287,Lough Swilly,Blanket Bog,peaty_mineral,3814.450172669653
+288,Lough Swilly,Bare Peat,misc,0.0515703855716711
+289,Lough Swilly,Blanket Bog,misc,0.6622784676928991
+290,Lough Swilly,Cutover Bog,peat,175.49498502849298
+291,Lough Swilly,Blanket Bog,mineral,508.8624669666662
+292,Lough Swilly,Bare Peat,peaty_mineral,16.9379977891693
+293,Lough Swilly,Cutover Bog,peaty_mineral,504.9494390458171
+294,Lough Swilly,Fens,mineral,4.67534417567352
+295,Lough Swilly,Cutover Bog,mineral,119.47230523817738
+296,Galway Bay North,Bare Peat,peat,479.81525406890773
+297,Galway Bay North,Blanket Bog,peat,2930.702406142774
+298,Galway Bay North,Fens,peaty_mineral,16.46296016505317
+299,Galway Bay North,Bare Peat,mineral,3.888877513152832
+300,Galway Bay North,Raised Bog,peat,27.73016213663016
+301,Galway Bay North,Blanket Bog,peaty_mineral,10889.01459917812
+302,Galway Bay North,Blanket Bog,misc,8272.01967480548
+303,Galway Bay North,Bare Peat,misc,78.09503188948435
+304,Galway Bay North,Blanket Bog,mineral,161.89943240735425
+305,Galway Bay North,Cutover Bog,peat,660.9463316557722
+306,Galway Bay North,Cutover Bog,misc,1342.5863731061816
+307,Galway Bay North,Bare Peat,peaty_mineral,103.9597349749824
+308,Galway Bay North,Cutover Bog,peaty_mineral,1313.9925281121916
+309,Galway Bay North,Fens,mineral,5.55139580312408
+310,Galway Bay North,Cutover Bog,mineral,94.79827589435175
+311,Galway Bay South East,Bare Peat,peat,153.62437088396834
+312,Galway Bay South East,Blanket Bog,peat,14.141025940361555
+313,Galway Bay South East,Fens,peaty_mineral,1.81642496038481
+314,Galway Bay South East,Fens,misc,1.41134390817188
+315,Galway Bay South East,Bare Peat,mineral,17.123356464723688
+316,Galway Bay South East,Raised Bog,peat,791.1015358417005
+317,Galway Bay South East,Blanket Bog,peaty_mineral,660.2691300177075
+318,Galway Bay South East,Blanket Bog,misc,4.243019768388304
+319,Galway Bay South East,Bare Peat,misc,2.4490344421439576
+320,Galway Bay South East,Fens,peat,8.810378621224507
+321,Galway Bay South East,Blanket Bog,mineral,5.8102179701542385
+322,Galway Bay South East,Cutover Bog,peat,1462.0163156096492
+323,Galway Bay South East,Cutover Bog,misc,5.783048203711635
+324,Galway Bay South East,Bare Peat,peaty_mineral,6.852904960547829
+325,Galway Bay South East,Cutover Bog,peaty_mineral,913.1579784475645
+326,Galway Bay South East,Raised Bog,peaty_mineral,21.446541686985785
+327,Galway Bay South East,Raised Bog,mineral,7.34961993182786
+328,Galway Bay South East,Fens,mineral,94.17270123406621
+329,Galway Bay South East,Cutover Bog,mineral,169.39275858278165
+330,Gweebarra-Sheephaven,Bare Peat,peat,651.594735964106
+331,Gweebarra-Sheephaven,Blanket Bog,peat,4047.4140416274586
+332,Gweebarra-Sheephaven,Bare Peat,mineral,7.278733779637762
+333,Gweebarra-Sheephaven,Blanket Bog,peaty_mineral,23012.695284373513
+334,Gweebarra-Sheephaven,Blanket Bog,misc,720.2349186283479
+335,Gweebarra-Sheephaven,Bare Peat,misc,12.754296785105595
+336,Gweebarra-Sheephaven,Blanket Bog,mineral,1369.6207666761754
+337,Gweebarra-Sheephaven,Cutover Bog,peat,2004.0846540875732
+338,Gweebarra-Sheephaven,Cutover Bog,misc,655.6584190763717
+339,Gweebarra-Sheephaven,Bare Peat,peaty_mineral,111.26640650284763
+340,Gweebarra-Sheephaven,Cutover Bog,peaty_mineral,6387.442023590085
+341,Gweebarra-Sheephaven,Fens,mineral,2.173160534661465
+342,Gweebarra-Sheephaven,Cutover Bog,mineral,239.73940120446304
+343,Mal Bay,Bare Peat,peat,5.405073477967406
+344,Mal Bay,Blanket Bog,peat,526.478023493725
+345,Mal Bay,Raised Bog,peat,235.89941165516655
+346,Mal Bay,Blanket Bog,peaty_mineral,449.42768979700594
+347,Mal Bay,Blanket Bog,misc,2.552811474200758
+348,Mal Bay,Blanket Bog,mineral,42.151491449512584
+349,Mal Bay,Cutover Bog,peat,1230.2344421723617
+350,Mal Bay,Cutover Bog,misc,2.497707233141095
+351,Mal Bay,Bare Peat,peaty_mineral,2.904193741836326
+352,Mal Bay,Raised Bog,peaty_mineral,1.25606365348401
+353,Mal Bay,Cutover Bog,peaty_mineral,1507.6947792799197
+354,Mal Bay,Raised Bog,mineral,6.517831432774658
+355,Mal Bay,Fens,mineral,4.68981188023078
+356,Mal Bay,Cutover Bog,mineral,501.1209721934121
+357,Donagh-Moville,Bare Peat,peat,147.00526454752708
+358,Donagh-Moville,Blanket Bog,peat,934.3552359260792
+359,Donagh-Moville,Bare Peat,peaty_mineral,3.595638832151318
+360,Donagh-Moville,Cutover Bog,peaty_mineral,2075.479723223941
+361,Donagh-Moville,Bare Peat,mineral,1.34069692827207
+362,Donagh-Moville,Blanket Bog,peaty_mineral,259.3911913114239
+363,Donagh-Moville,Blanket Bog,mineral,165.29858027679518
+364,Donagh-Moville,Cutover Bog,peat,1064.054918215719
+365,Donagh-Moville,Cutover Bog,mineral,656.1163929126582
+366,Sligo Bay,Bare Peat,peat,339.61411130385756
+367,Sligo Bay,Blanket Bog,peat,2540.448386916821
+368,Sligo Bay,Fens,misc,4.09104647570932
+369,Sligo Bay,Bare Peat,mineral,39.800628929839185
+370,Sligo Bay,Raised Bog,peat,799.0727093010988
+371,Sligo Bay,Blanket Bog,peaty_mineral,6952.46692152987
+372,Sligo Bay,Blanket Bog,misc,1093.658584588653
+373,Sligo Bay,Fens,peat,10.128927542427803
+374,Sligo Bay,Bare Peat,misc,3.510592165082625
+375,Sligo Bay,Blanket Bog,mineral,726.5980393909043
+376,Sligo Bay,Cutover Bog,peat,2022.1845475308257
+377,Sligo Bay,Cutover Bog,misc,677.9027136624065
+378,Sligo Bay,Bare Peat,peaty_mineral,1233.7250790861917
+379,Sligo Bay,Cutover Bog,peaty_mineral,412.3962580170988
+380,Sligo Bay,Raised Bog,peaty_mineral,6.966299755105841
+381,Sligo Bay,Raised Bog,mineral,81.07382921861034
+382,Sligo Bay,Fens,mineral,9.345597707194457
+383,Sligo Bay,Cutover Bog,mineral,364.93827736092635
+384,Sligo Bay,Raised Bog,misc,5.654921050772683
+385,Erne,Bare Peat,peat,93.83950402093572
+386,Erne,Blanket Bog,peat,1335.5865253301442
+387,Erne,Fens,misc,25.64137298202695
+388,Erne,Bare Peat,mineral,19.39933732646171
+389,Erne,Raised Bog,peat,507.25122953606535
+390,Erne,Blanket Bog,peaty_mineral,4690.410411127633
+391,Erne,Blanket Bog,misc,142.7156167532465
+392,Erne,Bare Peat,misc,2.2207587888115206
+393,Erne,Fens,peat,59.617200820260464
+394,Erne,Cutover Bog,peat,1026.7970376045014
+395,Erne,Blanket Bog,mineral,302.30971920687864
+396,Erne,Cutover Bog,misc,68.21986960594823
+397,Erne,Bare Peat,peaty_mineral,1082.4059783697503
+398,Erne,Raised Bog,peaty_mineral,5.061904182539528
+399,Erne,Cutover Bog,peaty_mineral,554.166992940672
+400,Erne,Raised Bog,mineral,46.172536195778854
+401,Erne,Fens,mineral,124.55799272170731
+402,Erne,Cutover Bog,mineral,187.3017976907661
+403,Erne,Raised Bog,misc,2.50351909487344
+404,Donegal Bay North,Cutover Bog,misc,242.30529756501275
+405,Donegal Bay North,Bare Peat,peat,52.22216338458384
+406,Donegal Bay North,Blanket Bog,peat,2101.8881091458156
+407,Donegal Bay North,Bare Peat,peaty_mineral,4.785933918910877
+408,Donegal Bay North,Cutover Bog,peaty_mineral,705.1508376803112
+409,Donegal Bay North,Bare Peat,mineral,0.283183532216595
+410,Donegal Bay North,Blanket Bog,peaty_mineral,4415.097617492054
+411,Donegal Bay North,Bare Peat,misc,0.3427736492688864
+412,Donegal Bay North,Blanket Bog,misc,333.1212003324531
+413,Donegal Bay North,Cutover Bog,mineral,92.68989631555286
+414,Donegal Bay North,Cutover Bog,peat,966.4058584169907
+415,Donegal Bay North,Blanket Bog,mineral,379.68161195037777
+416,Corrib,Bare Peat,peat,1228.5484552038338
+417,Corrib,Blanket Bog,peat,2948.1797029675904
+418,Corrib,Fens,peaty_mineral,4.006515595105276
+419,Corrib,Fens,misc,20.911556278256384
+420,Corrib,Bare Peat,mineral,35.19391657074197
+421,Corrib,Raised Bog,peat,4102.294615550499
+422,Corrib,Blanket Bog,peaty_mineral,5533.559079544934
+423,Corrib,Blanket Bog,misc,208.3136206489851
+424,Corrib,Fens,peat,90.99353413831804
+425,Corrib,Bare Peat,misc,14.52700648203837
+426,Corrib,Blanket Bog,mineral,744.2833475022647
+427,Corrib,Cutover Bog,peat,4572.585967971102
+428,Corrib,Cutover Bog,misc,119.4459622308652
+429,Corrib,Bare Peat,peaty_mineral,64.6155001951439
+430,Corrib,Raised Bog,peaty_mineral,22.39663533831978
+431,Corrib,Cutover Bog,peaty_mineral,494.1588140788534
+432,Corrib,Raised Bog,mineral,86.56951021365326
+433,Corrib,Fens,mineral,217.58158758234532
+434,Corrib,Cutover Bog,mineral,1128.4474555274958
+435,Corrib,Raised Bog,misc,138.71914650982603
+436,Moy & Killala Bay,Bare Peat,peat,957.9659187661645
+437,Moy & Killala Bay,Blanket Bog,peat,2858.123011376514
+438,Moy & Killala Bay,Fens,misc,14.61558122569023
+439,Moy & Killala Bay,Bare Peat,mineral,441.2507980206519
+440,Moy & Killala Bay,Raised Bog,peat,4046.4450787823753
+441,Moy & Killala Bay,Blanket Bog,peaty_mineral,9403.354438580614
+442,Moy & Killala Bay,Blanket Bog,misc,913.952662146798
+443,Moy & Killala Bay,Fens,peat,17.145560265227324
+444,Moy & Killala Bay,Bare Peat,misc,4.466605894069432
+445,Moy & Killala Bay,Cutover Bog,peat,5277.924553092883
+446,Moy & Killala Bay,Blanket Bog,mineral,5164.804596486259
+447,Moy & Killala Bay,Cutover Bog,misc,151.0266926727824
+448,Moy & Killala Bay,Bare Peat,peaty_mineral,174.47254897261047
+449,Moy & Killala Bay,Raised Bog,peaty_mineral,417.29966334063096
+450,Moy & Killala Bay,Cutover Bog,peaty_mineral,834.5981012099805
+451,Moy & Killala Bay,Raised Bog,mineral,808.2844754751624
+452,Moy & Killala Bay,Fens,mineral,86.23070156460068
+453,Moy & Killala Bay,Cutover Bog,mineral,1980.3640658770207
+454,Moy & Killala Bay,Raised Bog,misc,0.0184696542994161
+455,Blacksod-Broadhaven,Bare Peat,peat,2538.7257275334873
+456,Blacksod-Broadhaven,Blanket Bog,peat,7413.800687122856
+457,Blacksod-Broadhaven,Bare Peat,mineral,261.3501473554711
+458,Blacksod-Broadhaven,Raised Bog,peat,3.623083162246221
+459,Blacksod-Broadhaven,Blanket Bog,peaty_mineral,25346.458953411737
+460,Blacksod-Broadhaven,Blanket Bog,misc,9019.264555414888
+461,Blacksod-Broadhaven,Bare Peat,misc,95.4281310931925
+462,Blacksod-Broadhaven,Blanket Bog,mineral,5515.049232067777
+463,Blacksod-Broadhaven,Cutover Bog,peat,4664.570598966078
+464,Blacksod-Broadhaven,Cutover Bog,misc,110.80552572549522
+465,Blacksod-Broadhaven,Bare Peat,peaty_mineral,251.45648035913086
+466,Blacksod-Broadhaven,Cutover Bog,peaty_mineral,1939.8527191873216
+467,Blacksod-Broadhaven,Raised Bog,mineral,2.589532603550351
+468,Blacksod-Broadhaven,Cutover Bog,mineral,3755.3075562918852
+469,Shannon Estuary North,Bare Peat,peat,6.88221371199304
+470,Shannon Estuary North,Blanket Bog,peat,279.76241289762413
+471,Shannon Estuary North,Fens,peaty_mineral,251.3106470233593
+472,Shannon Estuary North,Fens,misc,69.5657264730902
+473,Shannon Estuary North,Raised Bog,peat,260.9266515837538
+474,Shannon Estuary North,Blanket Bog,peaty_mineral,485.58295780719
+475,Shannon Estuary North,Blanket Bog,misc,9.684604492094952
+476,Shannon Estuary North,Fens,peat,94.97693655869116
+477,Shannon Estuary North,Blanket Bog,mineral,296.5310181515629
+478,Shannon Estuary North,Cutover Bog,peat,529.7841346933152
+479,Shannon Estuary North,Cutover Bog,misc,4.251979444271036
+480,Shannon Estuary North,Cutover Bog,peaty_mineral,299.88156253654347
+481,Shannon Estuary North,Raised Bog,peaty_mineral,4.497325534761813
+482,Shannon Estuary North,Raised Bog,mineral,2.872677563263095
+483,Shannon Estuary North,Fens,mineral,353.2119755103851
+484,Shannon Estuary North,Cutover Bog,mineral,108.03656894408395

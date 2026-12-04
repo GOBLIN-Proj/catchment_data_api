@@ -351,10 +351,10 @@ class CatchmentDataAPI:
         for soil_type in soil_types:
             for grassland_type in ['Improved Grassland', 'Wet Grassland', 'Dry Grassland']:
                 if (grassland_type, soil_type) in grouped_data.columns:
-                    grouped_data.drop(columns=(grassland_type, soil_type), inplace=True)
+                    grouped_data = grouped_data.drop(columns=(grassland_type, soil_type))
 
         # Reset index if required
-        grouped_data.reset_index(inplace=True)
+        grouped_data = grouped_data.reset_index()
 
         return grouped_data
 

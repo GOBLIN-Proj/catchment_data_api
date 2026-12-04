@@ -1,0 +1,843 @@
+,catchment,cover_type,soil_type,total_hectares
+0,Upper Shannon,Dry Grassland,mineral,2573.560185644082
+1,Upper Shannon,Wet Grassland,mineral,62281.793629705906
+2,Upper Shannon,Swamp,mineral,37.82172342504339
+3,Upper Shannon,Amenity Grassland,misc,498.89439249610234
+4,Upper Shannon,Swamp,misc,44.441780232583255
+5,Upper Shannon,Wet Grassland,peaty_mineral,15389.256944182545
+6,Upper Shannon,Amenity Grassland,peaty_mineral,580.3133373653341
+7,Upper Shannon,Swamp,peaty_mineral,6.78677226806636
+8,Upper Shannon,Amenity Grassland,peat,348.9735098547937
+9,Upper Shannon,Wet Grassland,misc,2383.421772581729
+10,Upper Shannon,Improved Grassland,mineral,224389.04050978724
+11,Upper Shannon,Swamp,peat,60.70185932601684
+12,Upper Shannon,Improved Grassland,peaty_mineral,27916.887276439884
+13,Upper Shannon,Improved Grassland,peat,29839.772139715114
+14,Upper Shannon,Dry Grassland,peat,890.3126305861184
+15,Upper Shannon,Improved Grassland,misc,4785.404793764948
+16,Upper Shannon,Wet Grassland,peat,27429.402450925052
+17,Upper Shannon,Amenity Grassland,mineral,5235.845787422355
+18,Upper Shannon,Dry Grassland,misc,63.462275588587744
+19,Upper Shannon,Dry Grassland,peaty_mineral,298.68109367069445
+20,"Lee, Cork Harbour and Youghal Bay",Dry Grassland,mineral,1831.451193125192
+21,"Lee, Cork Harbour and Youghal Bay",Wet Grassland,mineral,9420.111540139571
+22,"Lee, Cork Harbour and Youghal Bay",Swamp,mineral,43.655991729183185
+23,"Lee, Cork Harbour and Youghal Bay",Swamp,misc,3.620919837413337
+24,"Lee, Cork Harbour and Youghal Bay",Amenity Grassland,misc,1817.5199010330214
+25,"Lee, Cork Harbour and Youghal Bay",Wet Grassland,peaty_mineral,1964.0257856843152
+26,"Lee, Cork Harbour and Youghal Bay",Amenity Grassland,peaty_mineral,33.22164680940393
+27,"Lee, Cork Harbour and Youghal Bay",Swamp,peaty_mineral,0.491377730392625
+28,"Lee, Cork Harbour and Youghal Bay",Amenity Grassland,peat,0.0549523946000138
+29,"Lee, Cork Harbour and Youghal Bay",Wet Grassland,misc,409.83923767488255
+30,"Lee, Cork Harbour and Youghal Bay",Improved Grassland,mineral,100382.5621556596
+31,"Lee, Cork Harbour and Youghal Bay",Saltmarsh,mineral,16.533622959428225
+32,"Lee, Cork Harbour and Youghal Bay",Improved Grassland,peat,115.24569524975911
+33,"Lee, Cork Harbour and Youghal Bay",Improved Grassland,peaty_mineral,2331.1367928616196
+34,"Lee, Cork Harbour and Youghal Bay",Dry Grassland,peat,3.2333372056606855
+35,"Lee, Cork Harbour and Youghal Bay",Saltmarsh,misc,58.18442576710573
+36,"Lee, Cork Harbour and Youghal Bay",Wet Grassland,peat,124.1539624960831
+37,"Lee, Cork Harbour and Youghal Bay",Improved Grassland,misc,1014.2735796470535
+38,"Lee, Cork Harbour and Youghal Bay",Sand Dunes,misc,21.977402723157248
+39,"Lee, Cork Harbour and Youghal Bay",Sand Dunes,mineral,1.880762380262952
+40,"Lee, Cork Harbour and Youghal Bay",Amenity Grassland,mineral,4227.940442245459
+41,"Lee, Cork Harbour and Youghal Bay",Dry Grassland,misc,91.98520209169416
+42,"Lee, Cork Harbour and Youghal Bay",Dry Grassland,peaty_mineral,55.33072406868237
+43,Barrow,Wet Grassland,mineral,6016.636227457929
+44,Barrow,Dry Grassland,mineral,3194.1639009888618
+45,Barrow,Swamp,mineral,18.408369622204553
+46,Barrow,Swamp,misc,3.034669890734156
+47,Barrow,Amenity Grassland,misc,568.5861365417765
+48,Barrow,Wet Grassland,peaty_mineral,902.2768840678541
+49,Barrow,Amenity Grassland,peaty_mineral,279.48396487372
+50,Barrow,Amenity Grassland,peat,291.3257476492371
+51,Barrow,Wet Grassland,misc,232.260396931424
+52,Barrow,Improved Grassland,mineral,115004.99500820122
+53,Barrow,Saltmarsh,mineral,7.279007513257149
+54,Barrow,Swamp,peat,4.98141722514903
+55,Barrow,Improved Grassland,peaty_mineral,5774.3174302600155
+56,Barrow,Improved Grassland,peat,6289.9492643436915
+57,Barrow,Saltmarsh,misc,6.267517465002892
+58,Barrow,Dry Grassland,peat,111.07141281289992
+59,Barrow,Wet Grassland,peat,2441.86550720342
+60,Barrow,Improved Grassland,misc,1268.8853753744997
+61,Barrow,Amenity Grassland,mineral,5089.138586055691
+62,Barrow,Dry Grassland,misc,68.22703349427938
+63,Barrow,Dry Grassland,peaty_mineral,205.57524840763938
+64,Suir,Dry Grassland,mineral,748.0456974074842
+65,Suir,Wet Grassland,mineral,11414.876734823396
+66,Suir,Swamp,mineral,98.52053461282237
+67,Suir,Swamp,misc,4.14323475442313
+68,Suir,Amenity Grassland,misc,742.9872209281782
+69,Suir,Wet Grassland,peaty_mineral,1102.101545998001
+70,Suir,Amenity Grassland,peaty_mineral,48.771896236478
+71,Suir,Swamp,peaty_mineral,0.73915531965978
+72,Suir,Amenity Grassland,peat,30.405671120765657
+73,Suir,Wet Grassland,misc,216.21211068885145
+74,Suir,Improved Grassland,mineral,194096.537311063
+75,Suir,Saltmarsh,mineral,3.525322167156494
+76,Suir,Swamp,peat,0.753271333938737
+77,Suir,Improved Grassland,peat,1621.3349808552373
+78,Suir,Improved Grassland,peaty_mineral,2119.804499884071
+79,Suir,Saltmarsh,misc,17.483120218667246
+80,Suir,Dry Grassland,peat,36.39978348240922
+81,Suir,Wet Grassland,peat,912.9418467529424
+82,Suir,Improved Grassland,misc,1377.3540004911608
+83,Suir,Amenity Grassland,mineral,5879.599161205615
+84,Suir,Dry Grassland,misc,39.663550112774665
+85,Suir,Dry Grassland,peaty_mineral,947.06934060825
+86,Lough Neagh & Lower Bann,Dry Grassland,mineral,0.0984731173500542
+87,Lough Neagh & Lower Bann,Wet Grassland,mineral,788.4920426911176
+88,Lough Neagh & Lower Bann,Swamp,mineral,4.919717555567007
+89,Lough Neagh & Lower Bann,Amenity Grassland,misc,107.3384934018915
+90,Lough Neagh & Lower Bann,Wet Grassland,peaty_mineral,136.8188220583989
+91,Lough Neagh & Lower Bann,Amenity Grassland,peaty_mineral,3.9328473849575056
+92,Lough Neagh & Lower Bann,Amenity Grassland,peat,24.380013866777716
+93,Lough Neagh & Lower Bann,Wet Grassland,misc,6.366839727664764
+94,Lough Neagh & Lower Bann,Improved Grassland,mineral,23178.22423981276
+95,Lough Neagh & Lower Bann,Swamp,peat,0.172470055605946
+96,Lough Neagh & Lower Bann,Improved Grassland,peaty_mineral,125.76317004470978
+97,Lough Neagh & Lower Bann,Improved Grassland,peat,1214.531531980136
+98,Lough Neagh & Lower Bann,Wet Grassland,peat,212.68601309935113
+99,Lough Neagh & Lower Bann,Improved Grassland,misc,115.41080139963452
+100,Lough Neagh & Lower Bann,Amenity Grassland,mineral,585.5593977670088
+101,Dunmanus-Bantry-Kenmare,Swamp,misc,5.907171056701891
+102,Dunmanus-Bantry-Kenmare,Saltmarsh,peat,6.231786966707822
+103,Dunmanus-Bantry-Kenmare,Amenity Grassland,peaty_mineral,259.04463396256534
+104,Dunmanus-Bantry-Kenmare,Swamp,peaty_mineral,0.433529882816953
+105,Dunmanus-Bantry-Kenmare,Sand Dunes,peat,2.12954164056692
+106,Dunmanus-Bantry-Kenmare,Saltmarsh,peaty_mineral,11.785566913122913
+107,Dunmanus-Bantry-Kenmare,Swamp,peat,0.442674640973869
+108,Dunmanus-Bantry-Kenmare,Saltmarsh,misc,24.103198181723087
+109,Dunmanus-Bantry-Kenmare,Dry Grassland,peat,164.4440478957371
+110,Dunmanus-Bantry-Kenmare,Sand Dunes,misc,8.146300118513878
+111,Dunmanus-Bantry-Kenmare,Amenity Grassland,mineral,932.4202167013157
+112,Dunmanus-Bantry-Kenmare,Dry Grassland,peaty_mineral,1797.1631105286108
+113,Dunmanus-Bantry-Kenmare,Dry Grassland,mineral,809.1568360533829
+114,Dunmanus-Bantry-Kenmare,Wet Grassland,mineral,15111.741907474241
+115,Dunmanus-Bantry-Kenmare,Swamp,mineral,5.617207041557168
+116,Dunmanus-Bantry-Kenmare,Amenity Grassland,misc,108.31223585637288
+117,Dunmanus-Bantry-Kenmare,Wet Grassland,peaty_mineral,13067.559843004787
+118,Dunmanus-Bantry-Kenmare,Amenity Grassland,peat,13.873954428722877
+119,Dunmanus-Bantry-Kenmare,Wet Grassland,misc,139.46337287382462
+120,Dunmanus-Bantry-Kenmare,Improved Grassland,mineral,15834.016690437016
+121,Dunmanus-Bantry-Kenmare,Saltmarsh,mineral,36.70203697202851
+122,Dunmanus-Bantry-Kenmare,Improved Grassland,peat,362.5252777600131
+123,Dunmanus-Bantry-Kenmare,Improved Grassland,peaty_mineral,5050.416771324447
+124,Dunmanus-Bantry-Kenmare,Sand Dunes,peaty_mineral,1.76014016666087
+125,Dunmanus-Bantry-Kenmare,Improved Grassland,misc,69.23839178904818
+126,Dunmanus-Bantry-Kenmare,Wet Grassland,peat,2149.7782098180087
+127,Dunmanus-Bantry-Kenmare,Sand Dunes,mineral,21.7163771426114
+128,Dunmanus-Bantry-Kenmare,Dry Grassland,misc,39.26576868644657
+129,Nore,Dry Grassland,mineral,916.7118230938447
+130,Nore,Wet Grassland,mineral,6198.012847906827
+131,Nore,Swamp,mineral,8.784975997124905
+132,Nore,Amenity Grassland,misc,274.6843226945647
+133,Nore,Wet Grassland,peaty_mineral,734.3469547858425
+134,Nore,Amenity Grassland,peaty_mineral,19.502237335220173
+135,Nore,Amenity Grassland,peat,43.08451100602624
+136,Nore,Wet Grassland,misc,53.384675908691065
+137,Nore,Improved Grassland,mineral,150645.7198422135
+138,Nore,Saltmarsh,mineral,15.305618859965595
+139,Nore,Improved Grassland,peat,1985.8808989917418
+140,Nore,Improved Grassland,peaty_mineral,2209.073458438005
+141,Nore,Saltmarsh,misc,21.28565256145685
+142,Nore,Dry Grassland,peat,10.675862515916481
+143,Nore,Wet Grassland,peat,883.3943841365156
+144,Nore,Improved Grassland,misc,809.8466583944855
+145,Nore,Amenity Grassland,mineral,2985.7604634207114
+146,Nore,Dry Grassland,misc,14.819686069349093
+147,Nore,Dry Grassland,peaty_mineral,13.083262107721168
+148,"Newry, Fane, Glyde and Dee",Dry Grassland,mineral,92.67191652825629
+149,"Newry, Fane, Glyde and Dee",Wet Grassland,mineral,3814.029870894139
+150,"Newry, Fane, Glyde and Dee",Swamp,mineral,1.661194698572921
+151,"Newry, Fane, Glyde and Dee",Amenity Grassland,misc,891.4056403852256
+152,"Newry, Fane, Glyde and Dee",Wet Grassland,peaty_mineral,520.0711768636412
+153,"Newry, Fane, Glyde and Dee",Amenity Grassland,peaty_mineral,33.342806807599985
+154,"Newry, Fane, Glyde and Dee",Amenity Grassland,peat,73.40751827879082
+155,"Newry, Fane, Glyde and Dee",Wet Grassland,misc,364.1947472334591
+156,"Newry, Fane, Glyde and Dee",Improved Grassland,mineral,71994.2223942636
+157,"Newry, Fane, Glyde and Dee",Saltmarsh,mineral,1.301523041264392
+158,"Newry, Fane, Glyde and Dee",Swamp,peat,1.543572513312275
+159,"Newry, Fane, Glyde and Dee",Improved Grassland,peaty_mineral,659.1021854186123
+160,"Newry, Fane, Glyde and Dee",Improved Grassland,peat,2568.2108547732987
+161,"Newry, Fane, Glyde and Dee",Dry Grassland,peat,10.117721665546439
+162,"Newry, Fane, Glyde and Dee",Saltmarsh,misc,154.24035977943544
+163,"Newry, Fane, Glyde and Dee",Wet Grassland,peat,602.2815140972582
+164,"Newry, Fane, Glyde and Dee",Improved Grassland,misc,1969.2796995140477
+165,"Newry, Fane, Glyde and Dee",Sand Dunes,misc,9.72695475395602
+166,"Newry, Fane, Glyde and Dee",Amenity Grassland,mineral,3302.2840124118275
+167,"Newry, Fane, Glyde and Dee",Dry Grassland,misc,12.271544442934866
+168,"Newry, Fane, Glyde and Dee",Dry Grassland,peaty_mineral,0.590928304866764
+169,Laune-Maine-Dingle Bay,Dry Grassland,peaty_mineral,4001.8816746277885
+170,Laune-Maine-Dingle Bay,Dry Grassland,mineral,2522.6383602014057
+171,Laune-Maine-Dingle Bay,Wet Grassland,mineral,15742.53434609316
+172,Laune-Maine-Dingle Bay,Swamp,mineral,12.785054069008815
+173,Laune-Maine-Dingle Bay,Saltmarsh,peat,18.04610128312265
+174,Laune-Maine-Dingle Bay,Swamp,misc,10.346995221343954
+175,Laune-Maine-Dingle Bay,Amenity Grassland,misc,351.24810492510346
+176,Laune-Maine-Dingle Bay,Wet Grassland,peaty_mineral,6642.777254414538
+177,Laune-Maine-Dingle Bay,Amenity Grassland,peaty_mineral,171.33951967123474
+178,Laune-Maine-Dingle Bay,Swamp,peaty_mineral,6.140174092519586
+179,Laune-Maine-Dingle Bay,Saltmarsh,peaty_mineral,12.277519334852496
+180,Laune-Maine-Dingle Bay,Amenity Grassland,peat,74.42620571706297
+181,Laune-Maine-Dingle Bay,Wet Grassland,misc,1174.3082176172963
+182,Laune-Maine-Dingle Bay,Improved Grassland,mineral,51343.95583315698
+183,Laune-Maine-Dingle Bay,Saltmarsh,mineral,113.21048825108197
+184,Laune-Maine-Dingle Bay,Swamp,peat,9.074607054199125
+185,Laune-Maine-Dingle Bay,Improved Grassland,peaty_mineral,4409.808660342612
+186,Laune-Maine-Dingle Bay,Improved Grassland,peat,2345.567301362667
+187,Laune-Maine-Dingle Bay,Dry Grassland,peat,1194.6596294892406
+188,Laune-Maine-Dingle Bay,Saltmarsh,misc,135.98423691630703
+189,Laune-Maine-Dingle Bay,Improved Grassland,misc,485.64794825405016
+190,Laune-Maine-Dingle Bay,Wet Grassland,peat,3722.679065519246
+191,Laune-Maine-Dingle Bay,Sand Dunes,misc,509.07283677907657
+192,Laune-Maine-Dingle Bay,Sand Dunes,mineral,1.647984040409422
+193,Laune-Maine-Dingle Bay,Amenity Grassland,mineral,2460.434093439592
+194,Laune-Maine-Dingle Bay,Dry Grassland,misc,111.48182970491968
+195,Boyne,Dry Grassland,peaty_mineral,78.64560814759093
+196,Boyne,Dry Grassland,mineral,2575.5879631685766
+197,Boyne,Wet Grassland,mineral,6266.39199303198
+198,Boyne,Swamp,mineral,3.0269936305003404
+199,Boyne,Saltmarsh,peat,1.13195067621182
+200,Boyne,Swamp,misc,1.741519487874656
+201,Boyne,Amenity Grassland,misc,925.1196336491935
+202,Boyne,Wet Grassland,peaty_mineral,509.230517515077
+203,Boyne,Amenity Grassland,peaty_mineral,128.2980386557347
+204,Boyne,Swamp,peaty_mineral,1.63844030794653
+205,Boyne,Amenity Grassland,peat,302.6019971922865
+206,Boyne,Wet Grassland,misc,392.0744919386316
+207,Boyne,Improved Grassland,mineral,129976.26210410683
+208,Boyne,Saltmarsh,mineral,0.743679005978667
+209,Boyne,Swamp,peat,0.473229617882398
+210,Boyne,Improved Grassland,peaty_mineral,7237.958226326037
+211,Boyne,Improved Grassland,peat,6891.148865145275
+212,Boyne,Saltmarsh,misc,12.439482541921224
+213,Boyne,Dry Grassland,peat,79.6863782830388
+214,Boyne,Wet Grassland,peat,1822.239679785393
+215,Boyne,Improved Grassland,misc,4695.475869497522
+216,Boyne,Sand Dunes,misc,29.003249321037483
+217,Boyne,Amenity Grassland,mineral,7119.134805871196
+218,Boyne,Dry Grassland,misc,158.66498744187692
+219,Tralee Bay-Feale,Dry Grassland,peaty_mineral,3015.7536848898267
+220,Tralee Bay-Feale,Dry Grassland,mineral,530.3160878875866
+221,Tralee Bay-Feale,Wet Grassland,mineral,13306.387018644582
+222,Tralee Bay-Feale,Swamp,mineral,11.492192101784383
+223,Tralee Bay-Feale,Swamp,misc,57.44053762806184
+224,Tralee Bay-Feale,Saltmarsh,peat,3.7116900338866152
+225,Tralee Bay-Feale,Amenity Grassland,misc,446.7725564145339
+226,Tralee Bay-Feale,Wet Grassland,peaty_mineral,6020.8054149109685
+227,Tralee Bay-Feale,Amenity Grassland,peaty_mineral,218.982686604559
+228,Tralee Bay-Feale,Saltmarsh,peaty_mineral,0.372201977899612
+229,Tralee Bay-Feale,Sand Dunes,peat,3.36611951911099
+230,Tralee Bay-Feale,Amenity Grassland,peat,79.04038753225961
+231,Tralee Bay-Feale,Wet Grassland,misc,338.15796116795383
+232,Tralee Bay-Feale,Improved Grassland,mineral,58113.70531269066
+233,Tralee Bay-Feale,Saltmarsh,mineral,68.18148953468595
+234,Tralee Bay-Feale,Improved Grassland,peaty_mineral,9363.739653502102
+235,Tralee Bay-Feale,Improved Grassland,peat,3735.9860925789626
+236,Tralee Bay-Feale,Saltmarsh,misc,119.03503604546006
+237,Tralee Bay-Feale,Dry Grassland,peat,458.6902605776863
+238,Tralee Bay-Feale,Wet Grassland,peat,4233.536349817331
+239,Tralee Bay-Feale,Improved Grassland,misc,917.0973506589547
+240,Tralee Bay-Feale,Sand Dunes,misc,660.0717885766313
+241,Tralee Bay-Feale,Sand Dunes,mineral,31.49924112450496
+242,Tralee Bay-Feale,Amenity Grassland,mineral,1909.7786306599332
+243,Tralee Bay-Feale,Dry Grassland,misc,60.69566552302737
+244,Ballyteigue-Bannow,Dry Grassland,mineral,126.84479774996305
+245,Ballyteigue-Bannow,Wet Grassland,mineral,1452.2145609493045
+246,Ballyteigue-Bannow,Swamp,mineral,37.59301910005013
+247,Ballyteigue-Bannow,Swamp,misc,12.240334837304912
+248,Ballyteigue-Bannow,Amenity Grassland,misc,31.46608281593657
+249,Ballyteigue-Bannow,Wet Grassland,peaty_mineral,81.94388325102952
+250,Ballyteigue-Bannow,Amenity Grassland,peaty_mineral,27.888088616326083
+251,Ballyteigue-Bannow,Swamp,peaty_mineral,2.322985965510519
+252,Ballyteigue-Bannow,Amenity Grassland,peat,0.7818319916694868
+253,Ballyteigue-Bannow,Wet Grassland,misc,136.71697630228863
+254,Ballyteigue-Bannow,Improved Grassland,mineral,27278.92295278985
+255,Ballyteigue-Bannow,Saltmarsh,mineral,36.924781688437896
+256,Ballyteigue-Bannow,Swamp,peat,6.318217164129392
+257,Ballyteigue-Bannow,Improved Grassland,peat,26.603705817461822
+258,Ballyteigue-Bannow,Improved Grassland,peaty_mineral,138.4676681738474
+259,Ballyteigue-Bannow,Saltmarsh,misc,85.43622388942882
+260,Ballyteigue-Bannow,Wet Grassland,peat,13.487461312266788
+261,Ballyteigue-Bannow,Improved Grassland,misc,644.9665597014141
+262,Ballyteigue-Bannow,Dry Grassland,peat,0.230482428200633
+263,Ballyteigue-Bannow,Sand Dunes,misc,364.18691358292233
+264,Ballyteigue-Bannow,Sand Dunes,mineral,5.356952467796287
+265,Ballyteigue-Bannow,Amenity Grassland,mineral,1260.8508278610313
+266,Ballyteigue-Bannow,Dry Grassland,misc,9.700786149223521
+267,Ballyteigue-Bannow,Dry Grassland,peaty_mineral,8.305968753381169
+268,Owenavorragh,Dry Grassland,mineral,274.05148853887573
+269,Owenavorragh,Wet Grassland,mineral,1613.6767736681827
+270,Owenavorragh,Swamp,mineral,4.931612631110616
+271,Owenavorragh,Swamp,misc,15.293537847594886
+272,Owenavorragh,Amenity Grassland,misc,140.74395399055823
+273,Owenavorragh,Wet Grassland,peaty_mineral,2.4969863746544743
+274,Owenavorragh,Wet Grassland,misc,96.52361908466752
+275,Owenavorragh,Improved Grassland,mineral,20395.12507868036
+276,Owenavorragh,Saltmarsh,mineral,23.617679686361658
+277,Owenavorragh,Improved Grassland,peat,6.444944702962603
+278,Owenavorragh,Improved Grassland,peaty_mineral,106.45907285775735
+279,Owenavorragh,Saltmarsh,misc,6.688860647267585
+280,Owenavorragh,Improved Grassland,misc,116.34942180305988
+281,Owenavorragh,Sand Dunes,misc,189.5671133844514
+282,Owenavorragh,Sand Dunes,mineral,18.116070969329602
+283,Owenavorragh,Amenity Grassland,mineral,1140.498894499919
+284,Owenavorragh,Dry Grassland,misc,1.834737527553159
+285,Liffey and Dublin Bay,Wet Grassland,mineral,3121.0634714008715
+286,Liffey and Dublin Bay,Dry Grassland,mineral,5610.200142271395
+287,Liffey and Dublin Bay,Swamp,mineral,3.9378306772126
+288,Liffey and Dublin Bay,Swamp,misc,14.202317889444748
+289,Liffey and Dublin Bay,Amenity Grassland,misc,6653.121255601296
+290,Liffey and Dublin Bay,Wet Grassland,peaty_mineral,706.909274529652
+291,Liffey and Dublin Bay,Amenity Grassland,peaty_mineral,92.70595068927227
+292,Liffey and Dublin Bay,Amenity Grassland,peat,30.62470158273795
+293,Liffey and Dublin Bay,Wet Grassland,misc,307.7678780471422
+294,Liffey and Dublin Bay,Improved Grassland,mineral,50672.387665296854
+295,Liffey and Dublin Bay,Saltmarsh,mineral,0.392004319638619
+296,Liffey and Dublin Bay,Improved Grassland,peat,486.71569551645166
+297,Liffey and Dublin Bay,Improved Grassland,peaty_mineral,927.3898693602115
+298,Liffey and Dublin Bay,Saltmarsh,misc,104.42615262549998
+299,Liffey and Dublin Bay,Wet Grassland,peat,134.42912381603253
+300,Liffey and Dublin Bay,Dry Grassland,peat,42.40189863312443
+301,Liffey and Dublin Bay,Improved Grassland,misc,1251.2856016942924
+302,Liffey and Dublin Bay,Sand Dunes,misc,125.67475084162474
+303,Liffey and Dublin Bay,Amenity Grassland,mineral,9921.190865675002
+304,Liffey and Dublin Bay,Dry Grassland,misc,391.61891103913746
+305,Liffey and Dublin Bay,Dry Grassland,peaty_mineral,660.2546740494278
+306,Foyle,Dry Grassland,mineral,38.97117967337891
+307,Foyle,Wet Grassland,mineral,8558.862888357302
+308,Foyle,Swamp,mineral,7.95788564905097
+309,Foyle,Swamp,misc,0.0726195823306926
+310,Foyle,Amenity Grassland,misc,81.45423631151198
+311,Foyle,Wet Grassland,peaty_mineral,2401.456912052911
+312,Foyle,Amenity Grassland,peaty_mineral,25.424206007303425
+313,Foyle,Amenity Grassland,peat,10.629432446032935
+314,Foyle,Wet Grassland,misc,108.01555562338548
+315,Foyle,Improved Grassland,mineral,22829.20942995606
+316,Foyle,Swamp,peat,0.570694099925882
+317,Foyle,Improved Grassland,peaty_mineral,886.2407066125888
+318,Foyle,Improved Grassland,peat,664.7012418506423
+319,Foyle,Improved Grassland,misc,97.617901051497
+320,Foyle,Dry Grassland,peat,32.011139727403226
+321,Foyle,Wet Grassland,peat,1614.3238072809447
+322,Foyle,Amenity Grassland,mineral,734.7052432612205
+323,Foyle,Dry Grassland,peaty_mineral,6.998154104914511
+324,Ovoca-Vartry,Dry Grassland,mineral,4256.746441642557
+325,Ovoca-Vartry,Wet Grassland,mineral,3750.8306545791384
+326,Ovoca-Vartry,Swamp,mineral,57.79020342378511
+327,Ovoca-Vartry,Swamp,misc,7.001251307403723
+328,Ovoca-Vartry,Amenity Grassland,misc,1061.3200150969865
+329,Ovoca-Vartry,Wet Grassland,peaty_mineral,702.8099731329241
+330,Ovoca-Vartry,Amenity Grassland,peaty_mineral,50.0980414279287
+331,Ovoca-Vartry,Swamp,peaty_mineral,5.302426274908241
+332,Ovoca-Vartry,Amenity Grassland,peat,5.497494458697377
+333,Ovoca-Vartry,Wet Grassland,misc,78.98311335291237
+334,Ovoca-Vartry,Improved Grassland,mineral,32256.916190247553
+335,Ovoca-Vartry,Saltmarsh,mineral,136.2026677297972
+336,Ovoca-Vartry,Swamp,peat,5.74034504287085
+337,Ovoca-Vartry,Improved Grassland,peat,54.19423719013895
+338,Ovoca-Vartry,Improved Grassland,peaty_mineral,966.9043786789773
+339,Ovoca-Vartry,Dry Grassland,peat,21.145862871220658
+340,Ovoca-Vartry,Wet Grassland,peat,61.779063954353255
+341,Ovoca-Vartry,Improved Grassland,misc,239.642688298758
+342,Ovoca-Vartry,Sand Dunes,misc,129.68789476004127
+343,Ovoca-Vartry,Sand Dunes,mineral,10.617544015681984
+344,Ovoca-Vartry,Amenity Grassland,mineral,3122.0363288678764
+345,Ovoca-Vartry,Dry Grassland,misc,137.59167380471584
+346,Ovoca-Vartry,Dry Grassland,peaty_mineral,754.4581412959911
+347,Bandon-Ilen,Dry Grassland,mineral,1160.634122169832
+348,Bandon-Ilen,Wet Grassland,mineral,14677.27844843833
+349,Bandon-Ilen,Swamp,mineral,30.171113038259627
+350,Bandon-Ilen,Swamp,misc,25.48116232648553
+351,Bandon-Ilen,Amenity Grassland,misc,225.36241451096478
+352,Bandon-Ilen,Wet Grassland,peaty_mineral,4723.570411838251
+353,Bandon-Ilen,Amenity Grassland,peaty_mineral,78.80673122552658
+354,Bandon-Ilen,Swamp,peaty_mineral,1.96907570411666
+355,Bandon-Ilen,Saltmarsh,peaty_mineral,1.2081478718827399
+356,Bandon-Ilen,Amenity Grassland,peat,0.2359945966055293
+357,Bandon-Ilen,Wet Grassland,misc,130.32698776006302
+358,Bandon-Ilen,Improved Grassland,mineral,80899.75644704305
+359,Bandon-Ilen,Saltmarsh,mineral,37.09320483284999
+360,Bandon-Ilen,Swamp,peat,0.582023035043362
+361,Bandon-Ilen,Improved Grassland,peat,236.19489162768383
+362,Bandon-Ilen,Improved Grassland,peaty_mineral,6120.637325150201
+363,Bandon-Ilen,Dry Grassland,peat,2.317073202140753
+364,Bandon-Ilen,Saltmarsh,misc,98.55662721580116
+365,Bandon-Ilen,Improved Grassland,misc,397.1595882990414
+366,Bandon-Ilen,Wet Grassland,peat,228.2703143297844
+367,Bandon-Ilen,Sand Dunes,misc,17.825880598201415
+368,Bandon-Ilen,Sand Dunes,mineral,84.86487477973768
+369,Bandon-Ilen,Amenity Grassland,mineral,1354.978055274458
+370,Bandon-Ilen,Dry Grassland,misc,8.342028203327194
+371,Bandon-Ilen,Dry Grassland,peaty_mineral,274.0154650206647
+372,Nanny-Delvin,Dry Grassland,mineral,1417.4829970390176
+373,Nanny-Delvin,Wet Grassland,mineral,1152.3434333107796
+374,Nanny-Delvin,Amenity Grassland,misc,639.0985729785793
+375,Nanny-Delvin,Wet Grassland,peaty_mineral,24.141155356351074
+376,Nanny-Delvin,Amenity Grassland,peaty_mineral,0.6134686970601199
+377,Nanny-Delvin,Amenity Grassland,peat,0.42577522941083534
+378,Nanny-Delvin,Wet Grassland,misc,194.8695339653129
+379,Nanny-Delvin,Improved Grassland,mineral,24771.700014334307
+380,Nanny-Delvin,Saltmarsh,mineral,24.61796596671047
+381,Nanny-Delvin,Improved Grassland,peat,11.387873484814659
+382,Nanny-Delvin,Improved Grassland,peaty_mineral,30.565549539623767
+383,Nanny-Delvin,Saltmarsh,misc,37.05267113551429
+384,Nanny-Delvin,Wet Grassland,peat,4.371346192682646
+385,Nanny-Delvin,Improved Grassland,misc,340.4891583647964
+386,Nanny-Delvin,Sand Dunes,misc,37.770689624479495
+387,Nanny-Delvin,Sand Dunes,mineral,0.4545253278303977
+388,Nanny-Delvin,Amenity Grassland,mineral,3166.2450568042027
+389,Nanny-Delvin,Dry Grassland,misc,68.64058407783959
+390,Nanny-Delvin,Dry Grassland,peaty_mineral,2.805212316048984
+391,Lower Shannon,Dry Grassland,mineral,1018.6084442480437
+392,Lower Shannon,Wet Grassland,mineral,23033.76010187708
+393,Lower Shannon,Swamp,mineral,256.3276382263359
+394,Lower Shannon,Swamp,misc,142.13775049346495
+395,Lower Shannon,Amenity Grassland,misc,1172.8578676845352
+396,Lower Shannon,Wet Grassland,peaty_mineral,3201.759344027798
+397,Lower Shannon,Amenity Grassland,peaty_mineral,143.6370286242237
+398,Lower Shannon,Swamp,peaty_mineral,4.411829884922341
+399,Lower Shannon,Sand Dunes,peat,8.73832471677876
+400,Lower Shannon,Amenity Grassland,peat,125.09217262576246
+401,Lower Shannon,Wet Grassland,misc,1331.2832144297413
+402,Lower Shannon,Improved Grassland,mineral,222852.31811697682
+403,Lower Shannon,Swamp,peat,32.15955254018395
+404,Lower Shannon,Improved Grassland,peat,10461.612860615722
+405,Lower Shannon,Improved Grassland,peaty_mineral,12987.451485198198
+406,Lower Shannon,Saltmarsh,misc,3.816892167533804
+407,Lower Shannon,Dry Grassland,peat,195.57003185525426
+408,Lower Shannon,Wet Grassland,peat,5995.55458780851
+409,Lower Shannon,Improved Grassland,misc,4780.699723280034
+410,Lower Shannon,Sand Dunes,misc,0.648439814179918
+411,Lower Shannon,Amenity Grassland,mineral,5883.073442131616
+412,Lower Shannon,Dry Grassland,misc,23.41625644111845
+413,Lower Shannon,Dry Grassland,peaty_mineral,85.12977484896938
+414,Shannon Estuary South,Dry Grassland,mineral,470.81007674612783
+415,Shannon Estuary South,Wet Grassland,mineral,8521.300340660897
+416,Shannon Estuary South,Swamp,mineral,52.37566098070646
+417,Shannon Estuary South,Swamp,misc,3.6338253871826796
+418,Shannon Estuary South,Amenity Grassland,misc,590.0590420482522
+419,Shannon Estuary South,Wet Grassland,peaty_mineral,865.5705919578025
+420,Shannon Estuary South,Amenity Grassland,peaty_mineral,28.702224869400357
+421,Shannon Estuary South,Amenity Grassland,peat,20.454416390093826
+422,Shannon Estuary South,Wet Grassland,misc,590.0554400592799
+423,Shannon Estuary South,Improved Grassland,mineral,138384.4635672472
+424,Shannon Estuary South,Saltmarsh,mineral,78.62470597068167
+425,Shannon Estuary South,Swamp,peat,6.549736117544845
+426,Shannon Estuary South,Improved Grassland,peaty_mineral,1464.2257939185813
+427,Shannon Estuary South,Improved Grassland,peat,1290.4962337546406
+428,Shannon Estuary South,Dry Grassland,peat,7.289832105502446
+429,Shannon Estuary South,Saltmarsh,misc,101.37592481556803
+430,Shannon Estuary South,Wet Grassland,peat,936.5586572291417
+431,Shannon Estuary South,Improved Grassland,misc,1888.5072116366769
+432,Shannon Estuary South,Sand Dunes,misc,29.11031041262544
+433,Shannon Estuary South,Amenity Grassland,mineral,4261.693908304488
+434,Shannon Estuary South,Dry Grassland,misc,129.77076795100467
+435,Shannon Estuary South,Dry Grassland,peaty_mineral,1.346585694188453
+436,Blackwater (Munster),Dry Grassland,mineral,49.39505598535416
+437,Blackwater (Munster),Wet Grassland,mineral,14869.54578975755
+438,Blackwater (Munster),Swamp,mineral,5.655699162678772
+439,Blackwater (Munster),Amenity Grassland,misc,491.71061332041637
+440,Blackwater (Munster),Wet Grassland,peaty_mineral,1677.3359390563955
+441,Blackwater (Munster),Amenity Grassland,peaty_mineral,50.645217140283904
+442,Blackwater (Munster),Amenity Grassland,peat,22.141132653522465
+443,Blackwater (Munster),Wet Grassland,misc,216.61370882798596
+444,Blackwater (Munster),Improved Grassland,mineral,173122.8677004627
+445,Blackwater (Munster),Saltmarsh,mineral,72.7631709232687
+446,Blackwater (Munster),Improved Grassland,peaty_mineral,3034.554880881722
+447,Blackwater (Munster),Improved Grassland,peat,2080.6857188239146
+448,Blackwater (Munster),Dry Grassland,peat,31.8115719064397
+449,Blackwater (Munster),Saltmarsh,misc,4.36893849237568
+450,Blackwater (Munster),Improved Grassland,misc,845.2820399264978
+451,Blackwater (Munster),Wet Grassland,peat,1423.4725072723377
+452,Blackwater (Munster),Sand Dunes,misc,3.240899129306945
+453,Blackwater (Munster),Amenity Grassland,mineral,4577.255767658123
+454,Blackwater (Munster),Dry Grassland,misc,4.14344528924002
+455,Blackwater (Munster),Dry Grassland,peaty_mineral,326.579883461304
+456,Colligan-Mahon,Dry Grassland,mineral,842.3131973978948
+457,Colligan-Mahon,Wet Grassland,mineral,2045.5704177449904
+458,Colligan-Mahon,Swamp,mineral,2.695029756436726
+459,Colligan-Mahon,Swamp,misc,6.233458362608311
+460,Colligan-Mahon,Amenity Grassland,misc,180.69750457396464
+461,Colligan-Mahon,Wet Grassland,peaty_mineral,257.9433281319425
+462,Colligan-Mahon,Amenity Grassland,peaty_mineral,24.730936816322966
+463,Colligan-Mahon,Saltmarsh,peaty_mineral,2.781059442933908
+464,Colligan-Mahon,Amenity Grassland,peat,3.889208334933217
+465,Colligan-Mahon,Wet Grassland,misc,63.614277008811335
+466,Colligan-Mahon,Improved Grassland,mineral,34988.461450635965
+467,Colligan-Mahon,Saltmarsh,mineral,6.197611925257219
+468,Colligan-Mahon,Improved Grassland,peat,120.02663552892086
+469,Colligan-Mahon,Improved Grassland,peaty_mineral,883.9641511714228
+470,Colligan-Mahon,Dry Grassland,peat,11.270081359236668
+471,Colligan-Mahon,Saltmarsh,misc,54.4383163468589
+472,Colligan-Mahon,Wet Grassland,peat,60.33718712968881
+473,Colligan-Mahon,Improved Grassland,misc,237.86564544957594
+474,Colligan-Mahon,Sand Dunes,misc,63.18801612690694
+475,Colligan-Mahon,Sand Dunes,mineral,7.762681223878477
+476,Colligan-Mahon,Amenity Grassland,mineral,1439.316507999116
+477,Colligan-Mahon,Dry Grassland,misc,53.37305606282702
+478,Colligan-Mahon,Dry Grassland,peaty_mineral,172.85493718963957
+479,Slaney & Wexford Harbour,Dry Grassland,mineral,2208.8149387273083
+480,Slaney & Wexford Harbour,Wet Grassland,mineral,6035.604530071266
+481,Slaney & Wexford Harbour,Swamp,mineral,113.80796175586613
+482,Slaney & Wexford Harbour,Swamp,misc,17.711348579456033
+483,Slaney & Wexford Harbour,Amenity Grassland,misc,283.80505348865086
+484,Slaney & Wexford Harbour,Wet Grassland,peaty_mineral,535.6158771922989
+485,Slaney & Wexford Harbour,Amenity Grassland,peaty_mineral,77.71540998382055
+486,Slaney & Wexford Harbour,Amenity Grassland,peat,0.913416689057897
+487,Slaney & Wexford Harbour,Wet Grassland,misc,195.03809923600969
+488,Slaney & Wexford Harbour,Improved Grassland,mineral,78098.42697703604
+489,Slaney & Wexford Harbour,Saltmarsh,mineral,48.41776618305333
+490,Slaney & Wexford Harbour,Improved Grassland,peaty_mineral,1733.4137712213724
+491,Slaney & Wexford Harbour,Improved Grassland,peat,120.96099596184305
+492,Slaney & Wexford Harbour,Saltmarsh,misc,38.38571598934697
+493,Slaney & Wexford Harbour,Wet Grassland,peat,87.89684846061334
+494,Slaney & Wexford Harbour,Dry Grassland,peat,31.788148051350213
+495,Slaney & Wexford Harbour,Improved Grassland,misc,955.0117506453633
+496,Slaney & Wexford Harbour,Sand Dunes,misc,24.966022663379963
+497,Slaney & Wexford Harbour,Amenity Grassland,mineral,3062.0051384462395
+498,Slaney & Wexford Harbour,Dry Grassland,misc,33.929712367924964
+499,Slaney & Wexford Harbour,Dry Grassland,peaty_mineral,645.4742636187327
+500,Erriff-Clew Bay,Dry Grassland,peaty_mineral,2005.886698278581
+501,Erriff-Clew Bay,Dry Grassland,mineral,851.2398169189801
+502,Erriff-Clew Bay,Wet Grassland,mineral,12130.246832058287
+503,Erriff-Clew Bay,Swamp,mineral,45.937823155433264
+504,Erriff-Clew Bay,Swamp,misc,1.767952851445443
+505,Erriff-Clew Bay,Saltmarsh,peat,1.913015057848665
+506,Erriff-Clew Bay,Amenity Grassland,misc,37.420421533627774
+507,Erriff-Clew Bay,Wet Grassland,peaty_mineral,6045.486065497291
+508,Erriff-Clew Bay,Amenity Grassland,peaty_mineral,177.51758048686997
+509,Erriff-Clew Bay,Swamp,peaty_mineral,14.863846726823251
+510,Erriff-Clew Bay,Saltmarsh,peaty_mineral,22.080316505700257
+511,Erriff-Clew Bay,Amenity Grassland,peat,48.08746863642053
+512,Erriff-Clew Bay,Wet Grassland,misc,337.51971732409993
+513,Erriff-Clew Bay,Improved Grassland,mineral,13267.58183346349
+514,Erriff-Clew Bay,Saltmarsh,mineral,59.03083455676075
+515,Erriff-Clew Bay,Swamp,peat,6.034498811632185
+516,Erriff-Clew Bay,Improved Grassland,peaty_mineral,1623.0968458614532
+517,Erriff-Clew Bay,Improved Grassland,peat,1664.270372092184
+518,Erriff-Clew Bay,Sand Dunes,peaty_mineral,153.80074977252588
+519,Erriff-Clew Bay,Saltmarsh,misc,18.26099797055982
+520,Erriff-Clew Bay,Dry Grassland,peat,315.18366989002
+521,Erriff-Clew Bay,Improved Grassland,misc,238.63460266285443
+522,Erriff-Clew Bay,Wet Grassland,peat,3572.933417751143
+523,Erriff-Clew Bay,Sand Dunes,misc,71.90243112197653
+524,Erriff-Clew Bay,Sand Dunes,mineral,354.240528863906
+525,Erriff-Clew Bay,Amenity Grassland,mineral,773.0597829971484
+526,Erriff-Clew Bay,Dry Grassland,misc,113.89584403789132
+527,Lough Swilly,Dry Grassland,mineral,133.52514066759323
+528,Lough Swilly,Wet Grassland,mineral,5891.972845405382
+529,Lough Swilly,Swamp,mineral,2.533262982958795
+530,Lough Swilly,Swamp,misc,7.91164730131401
+531,Lough Swilly,Amenity Grassland,misc,212.0195701044502
+532,Lough Swilly,Wet Grassland,peaty_mineral,4101.074434760022
+533,Lough Swilly,Amenity Grassland,peaty_mineral,97.64517124891154
+534,Lough Swilly,Saltmarsh,peaty_mineral,6.394977877145324
+535,Lough Swilly,Amenity Grassland,peat,50.75033532218931
+536,Lough Swilly,Wet Grassland,misc,113.04637805876204
+537,Lough Swilly,Improved Grassland,mineral,26389.038380166192
+538,Lough Swilly,Saltmarsh,mineral,28.002773535041893
+539,Lough Swilly,Improved Grassland,peaty_mineral,2353.8889791666
+540,Lough Swilly,Improved Grassland,peat,1553.496202068799
+541,Lough Swilly,Saltmarsh,misc,2.554017868573136
+542,Lough Swilly,Dry Grassland,peat,18.72673807568381
+543,Lough Swilly,Sand Dunes,peaty_mineral,9.415551952401232
+544,Lough Swilly,Improved Grassland,misc,225.83736812593
+545,Lough Swilly,Wet Grassland,peat,1727.3478959539445
+546,Lough Swilly,Sand Dunes,misc,1.374178204891172
+547,Lough Swilly,Sand Dunes,mineral,79.62953525409279
+548,Lough Swilly,Amenity Grassland,mineral,1281.7836374524666
+549,Lough Swilly,Dry Grassland,misc,3.377799491519087
+550,Lough Swilly,Dry Grassland,peaty_mineral,30.599603992283292
+551,Galway Bay North,Dry Grassland,mineral,1382.455966626837
+552,Galway Bay North,Wet Grassland,mineral,4350.177975525166
+553,Galway Bay North,Saltmarsh,peat,20.296051412863722
+554,Galway Bay North,Amenity Grassland,misc,157.45568692121887
+555,Galway Bay North,Wet Grassland,peaty_mineral,13390.888853873044
+556,Galway Bay North,Amenity Grassland,peaty_mineral,413.5023485628196
+557,Galway Bay North,Swamp,peaty_mineral,0.4683523388568878
+558,Galway Bay North,Saltmarsh,peaty_mineral,56.229737661528056
+559,Galway Bay North,Amenity Grassland,peat,51.851933034877156
+560,Galway Bay North,Wet Grassland,misc,2088.637599658012
+561,Galway Bay North,Improved Grassland,mineral,1123.0094052638988
+562,Galway Bay North,Saltmarsh,mineral,5.077814035912042
+563,Galway Bay North,Swamp,peat,3.248110902223823
+564,Galway Bay North,Improved Grassland,peat,327.9252910608573
+565,Galway Bay North,Improved Grassland,peaty_mineral,878.9311245977127
+566,Galway Bay North,Saltmarsh,misc,8.038637236844165
+567,Galway Bay North,Sand Dunes,peaty_mineral,86.46933485437492
+568,Galway Bay North,Improved Grassland,misc,93.51687065262479
+569,Galway Bay North,Dry Grassland,peat,330.603929451974
+570,Galway Bay North,Wet Grassland,peat,2559.8739033994066
+571,Galway Bay North,Sand Dunes,misc,3.030091050131813
+572,Galway Bay North,Sand Dunes,mineral,56.73210031684786
+573,Galway Bay North,Amenity Grassland,mineral,529.2905833707108
+574,Galway Bay North,Dry Grassland,misc,113.88841307482501
+575,Galway Bay North,Dry Grassland,peaty_mineral,1134.0357775958316
+576,Galway Bay South East,Dry Grassland,mineral,989.6076651511253
+577,Galway Bay South East,Wet Grassland,mineral,8452.480237257892
+578,Galway Bay South East,Swamp,mineral,10.266746308070577
+579,Galway Bay South East,Swamp,misc,14.391370969485093
+580,Galway Bay South East,Amenity Grassland,misc,234.0158042463916
+581,Galway Bay South East,Wet Grassland,peaty_mineral,1661.9666498267163
+582,Galway Bay South East,Amenity Grassland,peaty_mineral,49.43344857107456
+583,Galway Bay South East,Swamp,peaty_mineral,8.40720259386025
+584,Galway Bay South East,Saltmarsh,peaty_mineral,16.0765048352989
+585,Galway Bay South East,Amenity Grassland,peat,4.3226489619793655
+586,Galway Bay South East,Wet Grassland,misc,316.5082507422081
+587,Galway Bay South East,Improved Grassland,mineral,51952.056080778355
+588,Galway Bay South East,Saltmarsh,mineral,130.48431336755303
+589,Galway Bay South East,Improved Grassland,peat,1571.415808867185
+590,Galway Bay South East,Improved Grassland,peaty_mineral,2314.749199508426
+591,Galway Bay South East,Saltmarsh,misc,32.16333517354627
+592,Galway Bay South East,Improved Grassland,misc,827.3274744916359
+593,Galway Bay South East,Dry Grassland,peat,7.143236114340747
+594,Galway Bay South East,Wet Grassland,peat,1871.1676883164812
+595,Galway Bay South East,Sand Dunes,misc,2.39235916390436
+596,Galway Bay South East,Sand Dunes,mineral,4.364921705362236
+597,Galway Bay South East,Amenity Grassland,mineral,1433.3434485783407
+598,Galway Bay South East,Dry Grassland,misc,38.68101830980699
+599,Galway Bay South East,Dry Grassland,peaty_mineral,78.0315273300322
+600,Gweebarra-Sheephaven,Swamp,misc,2.943807702599483
+601,Gweebarra-Sheephaven,Saltmarsh,peat,16.275202737498663
+602,Gweebarra-Sheephaven,Amenity Grassland,peaty_mineral,304.2711499285968
+603,Gweebarra-Sheephaven,Swamp,peaty_mineral,12.43230190783028
+604,Gweebarra-Sheephaven,Sand Dunes,peat,10.6259013730166
+605,Gweebarra-Sheephaven,Saltmarsh,peaty_mineral,54.533193720042526
+606,Gweebarra-Sheephaven,Swamp,peat,6.142052871572805
+607,Gweebarra-Sheephaven,Saltmarsh,misc,22.173098436984073
+608,Gweebarra-Sheephaven,Dry Grassland,peat,106.61864243093957
+609,Gweebarra-Sheephaven,Sand Dunes,misc,277.3081650559633
+610,Gweebarra-Sheephaven,Amenity Grassland,mineral,929.2580532120727
+611,Gweebarra-Sheephaven,Dry Grassland,peaty_mineral,429.016990532403
+612,Gweebarra-Sheephaven,Dry Grassland,mineral,884.6146240128243
+613,Gweebarra-Sheephaven,Wet Grassland,mineral,5665.800023525671
+614,Gweebarra-Sheephaven,Swamp,mineral,5.557088013402097
+615,Gweebarra-Sheephaven,Amenity Grassland,misc,297.90695239168576
+616,Gweebarra-Sheephaven,Wet Grassland,peaty_mineral,6013.578450075642
+617,Gweebarra-Sheephaven,Amenity Grassland,peat,287.364129009058
+618,Gweebarra-Sheephaven,Wet Grassland,misc,263.6831230329637
+619,Gweebarra-Sheephaven,Improved Grassland,mineral,11955.36931506404
+620,Gweebarra-Sheephaven,Saltmarsh,mineral,150.44213697111186
+621,Gweebarra-Sheephaven,Improved Grassland,peaty_mineral,1774.639662091232
+622,Gweebarra-Sheephaven,Improved Grassland,peat,1094.0320569171085
+623,Gweebarra-Sheephaven,Sand Dunes,peaty_mineral,303.3324429188687
+624,Gweebarra-Sheephaven,Improved Grassland,misc,266.6596236359528
+625,Gweebarra-Sheephaven,Wet Grassland,peat,2777.493837414678
+626,Gweebarra-Sheephaven,Sand Dunes,mineral,1881.969562740081
+627,Gweebarra-Sheephaven,Dry Grassland,misc,132.92022404506972
+628,Mal Bay,Dry Grassland,mineral,1269.7762908732966
+629,Mal Bay,Wet Grassland,mineral,12651.161702243058
+630,Mal Bay,Swamp,mineral,20.93149867163936
+631,Mal Bay,Swamp,misc,2.034901529213228
+632,Mal Bay,Amenity Grassland,misc,185.68641481359825
+633,Mal Bay,Wet Grassland,peaty_mineral,2824.67796942648
+634,Mal Bay,Amenity Grassland,peaty_mineral,40.44054739011161
+635,Mal Bay,Sand Dunes,peat,3.437717919433383
+636,Mal Bay,Amenity Grassland,peat,59.69179767496116
+637,Mal Bay,Wet Grassland,misc,173.59805812844994
+638,Mal Bay,Improved Grassland,mineral,24462.360913118533
+639,Mal Bay,Saltmarsh,mineral,29.284610303795205
+640,Mal Bay,Swamp,peat,0.422086071816462
+641,Mal Bay,Improved Grassland,peaty_mineral,2591.9428620263166
+642,Mal Bay,Improved Grassland,peat,2981.745867299837
+643,Mal Bay,Saltmarsh,misc,89.70450816892037
+644,Mal Bay,Dry Grassland,peat,73.76907253649112
+645,Mal Bay,Improved Grassland,misc,221.0054977393033
+646,Mal Bay,Wet Grassland,peat,3025.1853625297595
+647,Mal Bay,Sand Dunes,misc,53.69086729898955
+648,Mal Bay,Sand Dunes,mineral,91.1198501829625
+649,Mal Bay,Amenity Grassland,mineral,696.4746760744961
+650,Mal Bay,Dry Grassland,misc,39.78628453003516
+651,Mal Bay,Dry Grassland,peaty_mineral,83.20075515340073
+652,Donagh-Moville,Dry Grassland,mineral,296.1976188210623
+653,Donagh-Moville,Wet Grassland,mineral,3288.86808393072
+654,Donagh-Moville,Swamp,mineral,26.137523354046834
+655,Donagh-Moville,Amenity Grassland,misc,63.43736682755701
+656,Donagh-Moville,Wet Grassland,peaty_mineral,599.0399454804838
+657,Donagh-Moville,Amenity Grassland,peaty_mineral,21.10356074648684
+658,Donagh-Moville,Saltmarsh,peaty_mineral,4.07750096259901
+659,Donagh-Moville,Amenity Grassland,peat,37.329756358532094
+660,Donagh-Moville,Wet Grassland,misc,53.826018403293375
+661,Donagh-Moville,Improved Grassland,mineral,13823.120950937233
+662,Donagh-Moville,Saltmarsh,mineral,56.37856374388015
+663,Donagh-Moville,Improved Grassland,peat,876.5786907515135
+664,Donagh-Moville,Improved Grassland,peaty_mineral,834.312029385768
+665,Donagh-Moville,Sand Dunes,peaty_mineral,33.9259556983538
+666,Donagh-Moville,Saltmarsh,misc,13.762293188433073
+667,Donagh-Moville,Improved Grassland,misc,87.52588278946224
+668,Donagh-Moville,Dry Grassland,peat,31.544672422074537
+669,Donagh-Moville,Wet Grassland,peat,819.280597924081
+670,Donagh-Moville,Sand Dunes,misc,89.4874346776372
+671,Donagh-Moville,Sand Dunes,mineral,498.7117461502733
+672,Donagh-Moville,Amenity Grassland,mineral,877.4824628582496
+673,Donagh-Moville,Dry Grassland,misc,15.041933753495572
+674,Donagh-Moville,Dry Grassland,peaty_mineral,58.64604393952461
+675,Sligo Bay,Dry Grassland,peaty_mineral,174.97908754528606
+676,Sligo Bay,Dry Grassland,mineral,345.9347881129693
+677,Sligo Bay,Wet Grassland,mineral,17864.56853474491
+678,Sligo Bay,Swamp,mineral,6.24393831835268
+679,Sligo Bay,Saltmarsh,peat,7.392092044505459
+680,Sligo Bay,Swamp,misc,7.2012852165133046
+681,Sligo Bay,Amenity Grassland,misc,392.4123839837855
+682,Sligo Bay,Wet Grassland,peaty_mineral,5350.808182412155
+683,Sligo Bay,Amenity Grassland,peaty_mineral,70.73511090556636
+684,Sligo Bay,Sand Dunes,peat,0.297033618725322
+685,Sligo Bay,Amenity Grassland,peat,130.89287938706565
+686,Sligo Bay,Wet Grassland,misc,501.8399594209508
+687,Sligo Bay,Improved Grassland,mineral,51120.401267150395
+688,Sligo Bay,Saltmarsh,mineral,131.32067272467094
+689,Sligo Bay,Swamp,peat,11.854740395362187
+690,Sligo Bay,Improved Grassland,peaty_mineral,2103.9690356939745
+691,Sligo Bay,Improved Grassland,peat,4868.508404823146
+692,Sligo Bay,Saltmarsh,misc,30.633588836558246
+693,Sligo Bay,Improved Grassland,misc,983.886701536839
+694,Sligo Bay,Dry Grassland,peat,180.78060387579094
+695,Sligo Bay,Wet Grassland,peat,5067.091696533645
+696,Sligo Bay,Sand Dunes,misc,327.50502688748105
+697,Sligo Bay,Sand Dunes,mineral,22.589523350628305
+698,Sligo Bay,Amenity Grassland,mineral,1747.2477312988142
+699,Sligo Bay,Dry Grassland,misc,29.64659985977476
+700,Erne,Dry Grassland,mineral,143.4323420831451
+701,Erne,Wet Grassland,mineral,26889.696859674506
+702,Erne,Swamp,mineral,40.404551436362006
+703,Erne,Swamp,misc,17.33186520248947
+704,Erne,Amenity Grassland,misc,262.72067259707137
+705,Erne,Wet Grassland,peaty_mineral,7015.472087796689
+706,Erne,Amenity Grassland,peaty_mineral,52.05272117006911
+707,Erne,Amenity Grassland,peat,148.88809251706306
+708,Erne,Wet Grassland,misc,801.1071597614281
+709,Erne,Improved Grassland,mineral,121532.28195804314
+710,Erne,Saltmarsh,mineral,11.3685143893761
+711,Erne,Swamp,peat,44.41347797071932
+712,Erne,Improved Grassland,peaty_mineral,2251.686941656928
+713,Erne,Improved Grassland,peat,9629.049508929265
+714,Erne,Saltmarsh,misc,0.132512126762659
+715,Erne,Improved Grassland,misc,1516.7541310572965
+716,Erne,Dry Grassland,peat,38.22448720488265
+717,Erne,Wet Grassland,peat,5421.825722768498
+718,Erne,Sand Dunes,misc,109.19481897867568
+719,Erne,Sand Dunes,mineral,244.528575971293
+720,Erne,Amenity Grassland,mineral,3050.7594974142307
+721,Erne,Dry Grassland,misc,53.04472176899053
+722,Erne,Dry Grassland,peaty_mineral,206.7984334986923
+723,Donegal Bay North,Dry Grassland,mineral,309.84291674007505
+724,Donegal Bay North,Wet Grassland,mineral,4870.849964074737
+725,Donegal Bay North,Swamp,mineral,6.18452430114914
+726,Donegal Bay North,Swamp,misc,3.85331463413422
+727,Donegal Bay North,Amenity Grassland,misc,144.9312701137671
+728,Donegal Bay North,Wet Grassland,peaty_mineral,2973.6088525341224
+729,Donegal Bay North,Amenity Grassland,peaty_mineral,66.93860860061547
+730,Donegal Bay North,Saltmarsh,peaty_mineral,3.07542585843013
+731,Donegal Bay North,Amenity Grassland,peat,58.02577693213065
+732,Donegal Bay North,Wet Grassland,misc,226.28899804731665
+733,Donegal Bay North,Improved Grassland,mineral,10383.544600156174
+734,Donegal Bay North,Saltmarsh,mineral,26.5215942406428
+735,Donegal Bay North,Improved Grassland,peaty_mineral,2057.631222015562
+736,Donegal Bay North,Improved Grassland,peat,2028.5861059146594
+737,Donegal Bay North,Saltmarsh,misc,25.10493250971952
+738,Donegal Bay North,Improved Grassland,misc,155.4337921586255
+739,Donegal Bay North,Dry Grassland,peat,61.28519746563875
+740,Donegal Bay North,Wet Grassland,peat,2076.10887628966
+741,Donegal Bay North,Sand Dunes,misc,56.50745611874655
+742,Donegal Bay North,Sand Dunes,mineral,7.39396233349948
+743,Donegal Bay North,Amenity Grassland,mineral,649.2606581854506
+744,Donegal Bay North,Dry Grassland,misc,21.423111966828035
+745,Donegal Bay North,Dry Grassland,peaty_mineral,241.38841920011512
+746,Corrib,Dry Grassland,mineral,1428.4988785831627
+747,Corrib,Wet Grassland,mineral,17320.324336664384
+748,Corrib,Swamp,mineral,182.43625304495984
+749,Corrib,Swamp,misc,42.78450051069866
+750,Corrib,Amenity Grassland,misc,310.99655305196484
+751,Corrib,Wet Grassland,peaty_mineral,11864.469998764038
+752,Corrib,Amenity Grassland,peaty_mineral,235.77365591586667
+753,Corrib,Swamp,peaty_mineral,22.70173603510829
+754,Corrib,Saltmarsh,peaty_mineral,1.147809523854204
+755,Corrib,Amenity Grassland,peat,189.74837985968963
+756,Corrib,Wet Grassland,misc,1032.4101622470732
+757,Corrib,Improved Grassland,mineral,121302.18847548694
+758,Corrib,Swamp,peat,7.26416037246911
+759,Corrib,Improved Grassland,peat,10885.761893308721
+760,Corrib,Improved Grassland,peaty_mineral,7685.903937973921
+761,Corrib,Improved Grassland,misc,1943.4913508408222
+762,Corrib,Dry Grassland,peat,780.5021533652595
+763,Corrib,Wet Grassland,peat,8353.576295180397
+764,Corrib,Amenity Grassland,mineral,3070.3509695664256
+765,Corrib,Dry Grassland,misc,180.73540069091266
+766,Corrib,Dry Grassland,peaty_mineral,1258.4558084938444
+767,Moy & Killala Bay,Dry Grassland,peaty_mineral,256.5933941303068
+768,Moy & Killala Bay,Dry Grassland,mineral,2401.070319571753
+769,Moy & Killala Bay,Wet Grassland,mineral,20373.396768450835
+770,Moy & Killala Bay,Swamp,mineral,113.098720068069
+771,Moy & Killala Bay,Saltmarsh,peat,1.99623231196064
+772,Moy & Killala Bay,Swamp,misc,9.225145984359306
+773,Moy & Killala Bay,Amenity Grassland,misc,339.4438203777674
+774,Moy & Killala Bay,Wet Grassland,peaty_mineral,3570.825637064362
+775,Moy & Killala Bay,Amenity Grassland,peaty_mineral,143.63036056381415
+776,Moy & Killala Bay,Swamp,peaty_mineral,3.4592789880387596
+777,Moy & Killala Bay,Amenity Grassland,peat,160.50493435558315
+778,Moy & Killala Bay,Wet Grassland,misc,235.18111089362552
+779,Moy & Killala Bay,Improved Grassland,mineral,78103.90315142261
+780,Moy & Killala Bay,Saltmarsh,mineral,12.874612653371045
+781,Moy & Killala Bay,Swamp,peat,36.25026533643683
+782,Moy & Killala Bay,Improved Grassland,peat,8209.573580782844
+783,Moy & Killala Bay,Improved Grassland,peaty_mineral,3694.2496919134483
+784,Moy & Killala Bay,Saltmarsh,misc,12.252862337798739
+785,Moy & Killala Bay,Improved Grassland,misc,358.7230252277501
+786,Moy & Killala Bay,Dry Grassland,peat,965.8259652565602
+787,Moy & Killala Bay,Wet Grassland,peat,8683.438832403106
+788,Moy & Killala Bay,Sand Dunes,misc,67.9182888441254
+789,Moy & Killala Bay,Sand Dunes,mineral,79.02224907798153
+790,Moy & Killala Bay,Amenity Grassland,mineral,2650.9632285432117
+791,Moy & Killala Bay,Dry Grassland,misc,23.02544036892917
+792,Blacksod-Broadhaven,Dry Grassland,peaty_mineral,502.79620860521527
+793,Blacksod-Broadhaven,Dry Grassland,mineral,464.4824831438063
+794,Blacksod-Broadhaven,Wet Grassland,mineral,7274.627755639607
+795,Blacksod-Broadhaven,Swamp,misc,22.82816316169273
+796,Blacksod-Broadhaven,Saltmarsh,peat,43.45340415939259
+797,Blacksod-Broadhaven,Amenity Grassland,misc,29.023594851155348
+798,Blacksod-Broadhaven,Wet Grassland,peaty_mineral,2890.992560008506
+799,Blacksod-Broadhaven,Amenity Grassland,peaty_mineral,74.05890965391502
+800,Blacksod-Broadhaven,Saltmarsh,peaty_mineral,1.8967125900131665
+801,Blacksod-Broadhaven,Sand Dunes,peat,209.29424575167016
+802,Blacksod-Broadhaven,Amenity Grassland,peat,181.1913674540572
+803,Blacksod-Broadhaven,Wet Grassland,misc,291.4739378039356
+804,Blacksod-Broadhaven,Improved Grassland,mineral,6678.677092348949
+805,Blacksod-Broadhaven,Saltmarsh,mineral,79.21863965364133
+806,Blacksod-Broadhaven,Swamp,peat,4.94786197712645
+807,Blacksod-Broadhaven,Improved Grassland,peaty_mineral,495.2919729887138
+808,Blacksod-Broadhaven,Improved Grassland,peat,1871.8162498729646
+809,Blacksod-Broadhaven,Saltmarsh,misc,76.7068478401884
+810,Blacksod-Broadhaven,Improved Grassland,misc,195.56686103316
+811,Blacksod-Broadhaven,Sand Dunes,peaty_mineral,338.0374982669831
+812,Blacksod-Broadhaven,Dry Grassland,peat,183.7923835159318
+813,Blacksod-Broadhaven,Wet Grassland,peat,4823.779893616039
+814,Blacksod-Broadhaven,Sand Dunes,misc,211.57614900522609
+815,Blacksod-Broadhaven,Sand Dunes,mineral,1304.751952844981
+816,Blacksod-Broadhaven,Amenity Grassland,mineral,365.1568489783285
+817,Blacksod-Broadhaven,Dry Grassland,misc,85.79020190643767
+818,Shannon Estuary North,Dry Grassland,peaty_mineral,24.314018727704497
+819,Shannon Estuary North,Dry Grassland,mineral,2641.673384353247
+820,Shannon Estuary North,Wet Grassland,mineral,18173.800935550174
+821,Shannon Estuary North,Swamp,mineral,17.63745227587594
+822,Shannon Estuary North,Saltmarsh,peat,21.40132400641353
+823,Shannon Estuary North,Swamp,misc,24.477946722870836
+824,Shannon Estuary North,Amenity Grassland,misc,425.57629515016475
+825,Shannon Estuary North,Wet Grassland,peaty_mineral,2982.042193163475
+826,Shannon Estuary North,Amenity Grassland,peaty_mineral,54.266324599845035
+827,Shannon Estuary North,Swamp,peaty_mineral,10.84697857032843
+828,Shannon Estuary North,Saltmarsh,peaty_mineral,14.901542539746703
+829,Shannon Estuary North,Amenity Grassland,peat,62.821704845315416
+830,Shannon Estuary North,Wet Grassland,misc,1058.0286799003238
+831,Shannon Estuary North,Improved Grassland,mineral,61887.688348315336
+832,Shannon Estuary North,Saltmarsh,mineral,148.36794927479843
+833,Shannon Estuary North,Swamp,peat,18.614436165419036
+834,Shannon Estuary North,Improved Grassland,peaty_mineral,4735.533724647588
+835,Shannon Estuary North,Improved Grassland,peat,4555.142490554763
+836,Shannon Estuary North,Improved Grassland,misc,2160.6417609086216
+837,Shannon Estuary North,Dry Grassland,peat,37.176003457366726
+838,Shannon Estuary North,Saltmarsh,misc,250.9564629264716
+839,Shannon Estuary North,Wet Grassland,peat,3661.0421352035337
+840,Shannon Estuary North,Amenity Grassland,mineral,1878.24816219875
+841,Shannon Estuary North,Dry Grassland,misc,303.47467608658997

@@ -1,0 +1,135 @@
+,catchment,cover_type,soil_type,total_hectares
+0,Suir,Cultivated Land,peaty_mineral,83.30684741372754
+1,Suir,Cultivated Land,mineral,27094.48629415227
+2,Suir,Cultivated Land,misc,230.136500868987
+3,Suir,Cultivated Land,peat,96.97122523470311
+4,Lough Neagh & Lower Bann,Cultivated Land,mineral,189.56796236381746
+5,Lough Neagh & Lower Bann,Cultivated Land,peat,8.260303134503587
+6,Dunmanus-Bantry-Kenmare,Cultivated Land,peaty_mineral,17.925684459964003
+7,Dunmanus-Bantry-Kenmare,Cultivated Land,mineral,88.33950437182936
+8,Dunmanus-Bantry-Kenmare,Cultivated Land,peat,6.063547080748533
+9,"Lee, Cork Harbour and Youghal Bay",Cultivated Land,peaty_mineral,166.63029211770527
+10,"Lee, Cork Harbour and Youghal Bay",Cultivated Land,mineral,23866.51347471027
+11,"Lee, Cork Harbour and Youghal Bay",Cultivated Land,peat,0.225418149911931
+12,"Lee, Cork Harbour and Youghal Bay",Cultivated Land,misc,426.2705977762403
+13,Upper Shannon,Cultivated Land,peaty_mineral,780.2348306835823
+14,Upper Shannon,Cultivated Land,mineral,7231.280311699621
+15,Upper Shannon,Cultivated Land,misc,172.76294581904958
+16,Upper Shannon,Cultivated Land,peat,880.2899888502346
+17,Barrow,Cultivated Land,peaty_mineral,1263.1349526445338
+18,Barrow,Cultivated Land,mineral,65062.741368931245
+19,Barrow,Cultivated Land,misc,660.0349906184131
+20,Barrow,Cultivated Land,peat,1462.945425740606
+21,Nore,Cultivated Land,peaty_mineral,146.18414111674332
+22,Nore,Cultivated Land,mineral,23605.597021249076
+23,Nore,Cultivated Land,misc,213.94475008469945
+24,Nore,Cultivated Land,peat,153.12949929599267
+25,"Newry, Fane, Glyde and Dee",Cultivated Land,peaty_mineral,391.15480564056605
+26,"Newry, Fane, Glyde and Dee",Cultivated Land,mineral,20467.024068386145
+27,"Newry, Fane, Glyde and Dee",Cultivated Land,misc,1219.7753832057983
+28,"Newry, Fane, Glyde and Dee",Cultivated Land,peat,1148.1284227303163
+29,Laune-Maine-Dingle Bay,Cultivated Land,peaty_mineral,20.403722394720468
+30,Laune-Maine-Dingle Bay,Cultivated Land,mineral,415.02555052064696
+31,Laune-Maine-Dingle Bay,Cultivated Land,misc,2.542681055759037
+32,Laune-Maine-Dingle Bay,Cultivated Land,peat,57.78547164941104
+33,Boyne,Cultivated Land,peaty_mineral,748.1434097539411
+34,Boyne,Cultivated Land,mineral,35166.142882551205
+35,Boyne,Cultivated Land,misc,885.1940535837781
+36,Boyne,Cultivated Land,peat,786.9259088112187
+37,Tralee Bay-Feale,Cultivated Land,peaty_mineral,59.34348184780767
+38,Tralee Bay-Feale,Cultivated Land,mineral,2692.4449385306566
+39,Tralee Bay-Feale,Cultivated Land,misc,52.04148219447959
+40,Tralee Bay-Feale,Cultivated Land,peat,53.53419048823278
+41,Ballyteigue-Bannow,Cultivated Land,peaty_mineral,39.844706068073876
+42,Ballyteigue-Bannow,Cultivated Land,mineral,19785.01036732726
+43,Ballyteigue-Bannow,Cultivated Land,peat,4.95784283911527
+44,Ballyteigue-Bannow,Cultivated Land,misc,424.868333685101
+45,Owenavorragh,Cultivated Land,peaty_mineral,48.887755059108876
+46,Owenavorragh,Cultivated Land,mineral,7277.61531580872
+47,Owenavorragh,Cultivated Land,misc,115.17742540913261
+48,Liffey and Dublin Bay,Cultivated Land,peaty_mineral,135.81518220140921
+49,Liffey and Dublin Bay,Cultivated Land,mineral,16241.634248440187
+50,Liffey and Dublin Bay,Cultivated Land,peat,37.741420713307896
+51,Liffey and Dublin Bay,Cultivated Land,misc,207.53461042837623
+52,Foyle,Cultivated Land,peaty_mineral,52.761322551451165
+53,Foyle,Cultivated Land,mineral,4492.099880925513
+54,Foyle,Cultivated Land,misc,4.98452425749878
+55,Foyle,Cultivated Land,peat,20.44704568466938
+56,Ovoca-Vartry,Cultivated Land,peaty_mineral,91.84697784566804
+57,Ovoca-Vartry,Cultivated Land,mineral,10130.789788320495
+58,Ovoca-Vartry,Cultivated Land,peat,15.485874467488308
+59,Ovoca-Vartry,Cultivated Land,misc,65.4423588565566
+60,Bandon-Ilen,Cultivated Land,peaty_mineral,285.60701614807164
+61,Bandon-Ilen,Cultivated Land,mineral,15292.860284016564
+62,Bandon-Ilen,Cultivated Land,peat,8.762999327605646
+63,Bandon-Ilen,Cultivated Land,misc,170.64028110963093
+64,Nanny-Delvin,Cultivated Land,mineral,28002.764551470656
+65,Nanny-Delvin,Cultivated Land,peat,8.93270159798147
+66,Nanny-Delvin,Cultivated Land,misc,166.49941895755177
+67,Lower Shannon,Cultivated Land,peaty_mineral,620.549473364508
+68,Lower Shannon,Cultivated Land,mineral,21719.417125120806
+69,Lower Shannon,Cultivated Land,misc,319.1532650595636
+70,Lower Shannon,Cultivated Land,peat,760.0323694401721
+71,Shannon Estuary South,Cultivated Land,peaty_mineral,7.362696943982507
+72,Shannon Estuary South,Cultivated Land,mineral,2292.8000093310907
+73,Shannon Estuary South,Cultivated Land,peat,28.027288287716456
+74,Shannon Estuary South,Cultivated Land,misc,12.78585546034227
+75,Blackwater (Munster),Cultivated Land,peaty_mineral,193.82280812783173
+76,Blackwater (Munster),Cultivated Land,mineral,23554.772855770054
+77,Blackwater (Munster),Cultivated Land,peat,30.919514022796793
+78,Blackwater (Munster),Cultivated Land,misc,74.11506767429636
+79,Colligan-Mahon,Cultivated Land,peaty_mineral,40.61119494192819
+80,Colligan-Mahon,Cultivated Land,mineral,4343.637906155244
+81,Colligan-Mahon,Cultivated Land,misc,29.28532876097286
+82,Colligan-Mahon,Cultivated Land,peat,16.466332840938886
+83,Slaney & Wexford Harbour,Cultivated Land,peat,9.330236348668484
+84,Slaney & Wexford Harbour,Cultivated Land,mineral,48952.343416573334
+85,Slaney & Wexford Harbour,Cultivated Land,misc,1058.0403865032729
+86,Slaney & Wexford Harbour,Cultivated Land,peaty_mineral,364.4424898923022
+87,Erriff-Clew Bay,Cultivated Land,peat,5.523609889961992
+88,Erriff-Clew Bay,Cultivated Land,peaty_mineral,2.695422927651983
+89,Erriff-Clew Bay,Cultivated Land,mineral,41.8794855860172
+90,Lough Swilly,Cultivated Land,peat,53.67196585385432
+91,Lough Swilly,Cultivated Land,mineral,3956.169731754845
+92,Lough Swilly,Cultivated Land,misc,27.589924767764707
+93,Lough Swilly,Cultivated Land,peaty_mineral,77.70548332263324
+94,Galway Bay North,Cultivated Land,mineral,0.236339906862557
+95,Galway Bay North,Cultivated Land,peat,0.199149132458585
+96,Galway Bay South East,Cultivated Land,peat,54.94765508937445
+97,Galway Bay South East,Cultivated Land,mineral,1402.0632976211991
+98,Galway Bay South East,Cultivated Land,misc,0.443721828522336
+99,Galway Bay South East,Cultivated Land,peaty_mineral,27.124242870015593
+100,Gweebarra-Sheephaven,Cultivated Land,peat,6.548129606463844
+101,Gweebarra-Sheephaven,Cultivated Land,peaty_mineral,9.631293525211142
+102,Gweebarra-Sheephaven,Cultivated Land,mineral,103.04230384612836
+103,Mal Bay,Cultivated Land,peat,31.334188083736418
+104,Mal Bay,Cultivated Land,peaty_mineral,12.291296577613526
+105,Mal Bay,Cultivated Land,mineral,29.126211364435235
+106,Donagh-Moville,Cultivated Land,peat,45.02122044963181
+107,Donagh-Moville,Cultivated Land,peaty_mineral,30.389163887949746
+108,Donagh-Moville,Cultivated Land,mineral,665.3598860793699
+109,Donagh-Moville,Cultivated Land,misc,0.744738505213877
+110,Sligo Bay,Cultivated Land,peat,36.9555431249773
+111,Sligo Bay,Cultivated Land,peaty_mineral,2.406880120823675
+112,Sligo Bay,Cultivated Land,mineral,195.61488671231203
+113,Sligo Bay,Cultivated Land,misc,2.759421778395957
+114,Erne,Cultivated Land,peat,184.0334530015586
+115,Erne,Cultivated Land,peaty_mineral,5.934628791024622
+116,Erne,Cultivated Land,mineral,1469.7997925689554
+117,Erne,Cultivated Land,misc,14.472148938669067
+118,Donegal Bay North,Cultivated Land,mineral,4.939112800986709
+119,Donegal Bay North,Cultivated Land,peat,2.65255163536402
+120,Corrib,Cultivated Land,peat,239.63753565341383
+121,Corrib,Cultivated Land,mineral,2946.234120969067
+122,Corrib,Cultivated Land,misc,111.90350683209806
+123,Corrib,Cultivated Land,peaty_mineral,136.46872480530894
+124,Moy & Killala Bay,Cultivated Land,peat,152.5583245090804
+125,Moy & Killala Bay,Cultivated Land,mineral,733.292063770267
+126,Moy & Killala Bay,Cultivated Land,misc,25.8888773496538
+127,Moy & Killala Bay,Cultivated Land,peaty_mineral,30.741840052226017
+128,Blacksod-Broadhaven,Cultivated Land,peat,24.67355131954244
+129,Blacksod-Broadhaven,Cultivated Land,mineral,20.501458083711526
+130,Shannon Estuary North,Cultivated Land,peat,42.41685230704895
+131,Shannon Estuary North,Cultivated Land,peaty_mineral,3.52093031268299
+132,Shannon Estuary North,Cultivated Land,mineral,208.33836622144352
+133,Shannon Estuary North,Cultivated Land,misc,9.968849231617998

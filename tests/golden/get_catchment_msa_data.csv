@@ -1,0 +1,692 @@
+,catchment,level_1_type,level_2_type,msa,total_hectares
+0,Ballyteigue-Bannow,grassland,Amenity Grassland,3.36388870037312,1194.56486272855
+1,Ballyteigue-Bannow,grassland,Wet Grassland,3.26953994786101,1560.11838415347
+2,Ballyteigue-Bannow,grassland,Swamp,3.68842833724879,56.2730553769203
+3,Ballyteigue-Bannow,grassland,Sand Dunes,6.34589491668652,148.113150900123
+4,Ballyteigue-Bannow,grassland,Dry Grassland,3.37588738820879,128.739566490817
+5,Ballyteigue-Bannow,grassland,Improved Grassland,3.28449993435306,24021.4872436564
+6,Ballyteigue-Bannow,grassland,Saltmarsh,4.88238085949804,102.080645442122
+7,Bandon-Ilen,grassland,Amenity Grassland,3.33515683382593,1320.41374630557
+8,Bandon-Ilen,grassland,Wet Grassland,3.36518519539719,18457.7564881691
+9,Bandon-Ilen,grassland,Swamp,4.32161517321088,56.1872558831496
+10,Bandon-Ilen,grassland,Dry Grassland,4.64817141322544,973.614377620108
+11,Bandon-Ilen,grassland,Sand Dunes,5.64910040646557,62.1048537292973
+12,Bandon-Ilen,grassland,Improved Grassland,3.10349967750751,73211.0572170349
+13,Bandon-Ilen,grassland,Saltmarsh,3.46429774883015,123.825760368532
+14,Barrow,grassland,Amenity Grassland,2.83637901569692,6097.79030600605
+15,Barrow,grassland,Wet Grassland,3.2355106738998,9211.12922863106
+16,Barrow,grassland,Swamp,3.04467948956724,22.5399962874346
+17,Barrow,grassland,Dry Grassland,2.90474361589474,3335.04247914963
+18,Barrow,grassland,Improved Grassland,2.9812316084786,113933.387384797
+19,Barrow,grassland,Saltmarsh,4.1000511029772,7.27639840196043
+20,Lough Swilly,grassland,Amenity Grassland,3.46735170865187,1483.89431032532
+21,Lough Swilly,grassland,Wet Grassland,4.85389901244881,11849.210584203
+22,Lough Swilly,grassland,Dry Grassland,5.09692593757007,130.137621401181
+23,Lough Swilly,grassland,Sand Dunes,4.64075660533577,110.789339556626
+24,Lough Swilly,grassland,Swamp,2.96168539964628,7.26273660142221
+25,Lough Swilly,grassland,Improved Grassland,3.64277297045435,26469.7517579955
+26,Lough Swilly,grassland,Saltmarsh,3.22439568598668,40.5788717175233
+27,Upper Shannon,grassland,Amenity Grassland,3.00540195494423,6140.79254683597
+28,Upper Shannon,grassland,Improved Grassland,3.07851590658858,246629.15184561
+29,Upper Shannon,grassland,Wet Grassland,3.87012759269388,100478.656335024
+30,Upper Shannon,grassland,Swamp,3.82972071822116,140.414214575368
+31,Upper Shannon,grassland,Dry Grassland,3.26811712221528,3437.54574659421
+32,Blacksod-Broadhaven,grassland,Amenity Grassland,6.28364753836527,557.591815101434
+33,Blacksod-Broadhaven,grassland,Wet Grassland,6.79116378586417,14208.1146839113
+34,Blacksod-Broadhaven,grassland,Sand Dunes,6.8767090282239,2052.36962281618
+35,Blacksod-Broadhaven,grassland,Swamp,7.42409722569082,37.5670432217306
+36,Blacksod-Broadhaven,grassland,Dry Grassland,6.84392342101051,981.650574780295
+37,Blacksod-Broadhaven,grassland,Improved Grassland,6.21010861134488,7839.03046426798
+38,Blacksod-Broadhaven,grassland,Saltmarsh,4.89036814704456,159.035255705685
+39,Blackwater (Munster),grassland,Amenity Grassland,2.77863346393575,4682.19931379472
+40,Blackwater (Munster),grassland,Improved Grassland,2.93739427713055,153996.329109252
+41,Blackwater (Munster),grassland,Wet Grassland,3.26995712730717,17347.3246487373
+42,Blackwater (Munster),grassland,Saltmarsh,3.7682384735995,66.2122365921998
+43,Blackwater (Munster),grassland,Dry Grassland,3.95874731979151,349.755089287354
+44,Blackwater (Munster),grassland,Swamp,3.36854588150926,7.03784938304153
+45,Boyne,grassland,Amenity Grassland,2.82685161685265,8524.64235444239
+46,Boyne,grassland,Wet Grassland,3.07843804345277,8282.13135375444
+47,Boyne,grassland,Dry Grassland,2.8789574442416,2601.97150971436
+48,Boyne,grassland,Swamp,3.5184901304447,4.80484090073463
+49,Boyne,grassland,Sand Dunes,3.1990228045577,30.4566484856904
+50,Boyne,grassland,Improved Grassland,2.90782150507516,130845.698746345
+51,Boyne,grassland,Saltmarsh,2.73505865188857,17.6745497955964
+52,Colligan-Mahon,grassland,Amenity Grassland,3.32808553325067,1475.59775567006
+53,Colligan-Mahon,grassland,Wet Grassland,3.31079723454154,2124.46122428273
+54,Colligan-Mahon,grassland,Sand Dunes,6.79370291292796,29.0683388282283
+55,Colligan-Mahon,grassland,Swamp,5.28853267673332,2.1352400104273
+56,Colligan-Mahon,grassland,Dry Grassland,4.03324623289734,862.316941863317
+57,Colligan-Mahon,grassland,Improved Grassland,3.14650586207216,30242.7491653486
+58,Colligan-Mahon,grassland,Saltmarsh,3.77312948777769,35.3040747258284
+59,Corrib,grassland,Amenity Grassland,3.34319302635421,3489.15805110872
+60,Corrib,grassland,Wet Grassland,5.25111980859231,37577.3181336976
+61,Corrib,grassland,Swamp,4.63282856227541,214.442496183963
+62,Corrib,grassland,Dry Grassland,5.91675313640431,3660.25841489634
+63,Corrib,grassland,Improved Grassland,3.18718187066955,120897.900913629
+64,Corrib,grassland,Saltmarsh,4.0,0.188942845014482
+65,Donagh-Moville,grassland,Amenity Grassland,5.24801638975506,815.05542750267
+66,Donagh-Moville,grassland,Wet Grassland,5.30971550571916,4807.32361905749
+67,Donagh-Moville,grassland,Sand Dunes,7.41823586934424,560.821981075831
+68,Donagh-Moville,grassland,Swamp,5.27283064385852,29.1243400459202
+69,Donagh-Moville,grassland,Dry Grassland,5.6457151544755,287.711729398483
+70,Donagh-Moville,grassland,Improved Grassland,4.76189722129467,14008.9653341155
+71,Donagh-Moville,grassland,Saltmarsh,6.04942573527046,69.1789751468379
+72,Donegal Bay North,grassland,Amenity Grassland,5.75600724593646,795.076535695089
+73,Donegal Bay North,grassland,Wet Grassland,6.42018050225456,10068.4274502118
+74,Donegal Bay North,grassland,Sand Dunes,4.71588457669765,41.7434089798652
+75,Donegal Bay North,grassland,Dry Grassland,6.68047184310119,490.633121894937
+76,Donegal Bay North,grassland,Swamp,5.90327156799404,10.3423778619626
+77,Donegal Bay North,grassland,Improved Grassland,6.04716831237228,13166.6999510032
+78,Donegal Bay North,grassland,Saltmarsh,6.81520202978243,51.0653901943611
+79,Dunmanus-Bantry-Kenmare,grassland,Amenity Grassland,4.68990888226114,1083.55018157508
+80,Dunmanus-Bantry-Kenmare,grassland,Wet Grassland,5.79878225867196,29818.4208996341
+81,Dunmanus-Bantry-Kenmare,grassland,Swamp,4.09923248455838,11.1046325877319
+82,Dunmanus-Bantry-Kenmare,grassland,Dry Grassland,6.41887695014241,2476.74150930148
+83,Dunmanus-Bantry-Kenmare,grassland,Sand Dunes,6.69931662621082,26.4452714172204
+84,Dunmanus-Bantry-Kenmare,grassland,Improved Grassland,4.93199060952341,17809.6459353204
+85,Dunmanus-Bantry-Kenmare,grassland,Saltmarsh,4.16993074599725,52.5615678100241
+86,Erne,grassland,Amenity Grassland,2.95618649755017,3238.9699012259
+87,Erne,grassland,Wet Grassland,4.27904469259791,39710.9575295525
+88,Erne,grassland,Swamp,3.59957087961727,111.353368504846
+89,Erne,grassland,Sand Dunes,5.36376513105389,417.012126212497
+90,Erne,grassland,Dry Grassland,5.33266025105303,475.515414426861
+91,Erne,grassland,Improved Grassland,2.99165335943555,112881.396805919
+92,Erne,grassland,Saltmarsh,3.06632992890363,8.59318886035482
+93,Erriff-Clew Bay,grassland,Amenity Grassland,4.66193626507015,927.132729313741
+94,Erriff-Clew Bay,grassland,Wet Grassland,6.12985151901081,21639.3394177442
+95,Erriff-Clew Bay,grassland,Sand Dunes,6.56344216452579,476.293960664604
+96,Erriff-Clew Bay,grassland,Swamp,5.91331239020558,85.1160267643362
+97,Erriff-Clew Bay,grassland,Dry Grassland,7.38092868796215,3078.22498743375
+98,Erriff-Clew Bay,grassland,Improved Grassland,4.75770209089716,14688.8938519464
+99,Erriff-Clew Bay,grassland,Saltmarsh,5.67637496831141,69.6519348513964
+100,Foyle,grassland,Amenity Grassland,3.14139994058061,781.635171484854
+101,Foyle,grassland,Improved Grassland,3.57443107881473,21654.0684021899
+102,Foyle,grassland,Wet Grassland,5.33952119030383,12650.3964337922
+103,Foyle,grassland,Dry Grassland,6.27675987405503,57.9303582441615
+104,Foyle,grassland,Swamp,2.02217629059651,8.76216548371904
+105,Galway Bay North,grassland,Amenity Grassland,5.41349640632213,900.66770725718
+106,Galway Bay North,grassland,Wet Grassland,6.91157937561793,20821.8020358649
+107,Galway Bay North,grassland,Swamp,5.66661919403479,1.67333225299142
+108,Galway Bay North,grassland,Dry Grassland,7.61007697491481,2400.63788971189
+109,Galway Bay North,grassland,Sand Dunes,6.62900948643421,74.343162667329
+110,Galway Bay North,grassland,Improved Grassland,6.44848928734519,1943.15910282787
+111,Galway Bay North,grassland,Saltmarsh,6.76081883091804,80.0796188368403
+112,Galway Bay South East,grassland,Amenity Grassland,2.86370050851515,1592.11137152238
+113,Galway Bay South East,grassland,Wet Grassland,3.31944438079615,11628.920518338
+114,Galway Bay South East,grassland,Dry Grassland,3.79099663852011,1104.64091089543
+115,Galway Bay South East,grassland,Sand Dunes,3.00314851551641,4.0631592391742
+116,Galway Bay South East,grassland,Swamp,5.97812474930127,21.804998741959
+117,Galway Bay South East,grassland,Improved Grassland,2.97506632231006,47827.2776329364
+118,Galway Bay South East,grassland,Saltmarsh,3.61125592702042,127.181304370857
+119,Gweebarra-Sheephaven,grassland,Amenity Grassland,5.73720975669212,1666.89278320005
+120,Gweebarra-Sheephaven,grassland,Wet Grassland,6.74124278002431,14633.6927910087
+121,Gweebarra-Sheephaven,grassland,Sand Dunes,6.22030931850476,2463.23627431525
+122,Gweebarra-Sheephaven,grassland,Swamp,5.27335459479084,29.9574915268541
+123,Gweebarra-Sheephaven,grassland,Dry Grassland,6.35075755861398,1193.56545231268
+124,Gweebarra-Sheephaven,grassland,Improved Grassland,5.73256092072657,13498.9899888153
+125,Gweebarra-Sheephaven,grassland,Saltmarsh,5.43440909422484,267.58230369239
+126,Laune-Maine-Dingle Bay,grassland,Amenity Grassland,3.45300363776316,2732.45791322095
+127,Laune-Maine-Dingle Bay,grassland,Wet Grassland,5.21371735259579,26497.3327873687
+128,Laune-Maine-Dingle Bay,grassland,Sand Dunes,6.80013302096105,454.43725140891
+129,Laune-Maine-Dingle Bay,grassland,Swamp,3.92746241875213,35.502845747665
+130,Laune-Maine-Dingle Bay,grassland,Dry Grassland,6.363103569052,7063.77445436765
+131,Laune-Maine-Dingle Bay,grassland,Improved Grassland,3.44766163770444,48954.4326638051
+132,Laune-Maine-Dingle Bay,grassland,Saltmarsh,5.20213532985368,260.372041426038
+133,"Lee, Cork Harbour and Youghal Bay",grassland,Amenity Grassland,2.91687023114416,5693.76955802483
+134,"Lee, Cork Harbour and Youghal Bay",grassland,Wet Grassland,3.34429306090301,11478.3146361817
+135,"Lee, Cork Harbour and Youghal Bay",grassland,Dry Grassland,2.99631348231289,1791.0955714547
+136,"Lee, Cork Harbour and Youghal Bay",grassland,Swamp,3.31879292141539,54.4668538869192
+137,"Lee, Cork Harbour and Youghal Bay",grassland,Sand Dunes,4.2414821262724,10.0314148162921
+138,"Lee, Cork Harbour and Youghal Bay",grassland,Improved Grassland,2.98628405956027,90878.0047712449
+139,"Lee, Cork Harbour and Youghal Bay",grassland,Saltmarsh,3.52073053695439,56.7610527857461
+140,Liffey and Dublin Bay,grassland,Amenity Grassland,3.29967748473664,17645.5845434034
+141,Liffey and Dublin Bay,grassland,Wet Grassland,3.71130156242859,4303.28204761844
+142,Liffey and Dublin Bay,grassland,Dry Grassland,3.49019135583759,6353.74329133847
+143,Liffey and Dublin Bay,grassland,Sand Dunes,6.92148720021663,78.0766398213589
+144,Liffey and Dublin Bay,grassland,Swamp,2.30389836313206,21.4889517833589
+145,Liffey and Dublin Bay,grassland,Improved Grassland,3.00979801153118,47693.5030577277
+146,Liffey and Dublin Bay,grassland,Saltmarsh,6.00289841037486,95.2167603383168
+147,Lough Neagh & Lower Bann,grassland,Amenity Grassland,2.7111973513966,711.106448057189
+148,Lough Neagh & Lower Bann,grassland,Improved Grassland,2.83323219267322,20539.5678105906
+149,Lough Neagh & Lower Bann,grassland,Wet Grassland,3.88957711781979,1042.87786265022
+150,Lough Neagh & Lower Bann,grassland,Swamp,3.04904840055239,4.34651426097912
+151,Lough Neagh & Lower Bann,grassland,Dry Grassland,3.0,0.089236149251519
+152,Lower Shannon,grassland,Amenity Grassland,2.72612594799137,6920.26004851464
+153,Lower Shannon,grassland,Wet Grassland,3.42010230696454,31457.6708024036
+154,Lower Shannon,grassland,Swamp,4.88579921526831,414.725719573303
+155,Lower Shannon,grassland,Sand Dunes,3.64727907319558,7.68296253715103
+156,Lower Shannon,grassland,Dry Grassland,3.32592740604321,1196.49653585153
+157,Lower Shannon,grassland,Improved Grassland,2.93775510714242,218618.413155624
+158,Lower Shannon,grassland,Saltmarsh,1.97452509291044,8.88710831046928
+159,Mal Bay,grassland,Amenity Grassland,3.0822435539252,915.627856335528
+160,Mal Bay,grassland,Wet Grassland,3.34132311465152,18295.0843389063
+161,Mal Bay,grassland,Sand Dunes,4.87250797189933,144.646935775368
+162,Mal Bay,grassland,Dry Grassland,3.75061226050187,1374.71288559672
+163,Mal Bay,grassland,Swamp,4.33745440109289,33.641984582341
+164,Mal Bay,grassland,Improved Grassland,3.07690601496506,26990.3315069335
+165,Mal Bay,grassland,Saltmarsh,3.52020363830523,124.616221534914
+166,Moy & Killala Bay,grassland,Amenity Grassland,2.99019578416098,3007.64687311678
+167,Moy & Killala Bay,grassland,Wet Grassland,4.08110039771768,32473.4703823582
+168,Moy & Killala Bay,grassland,Swamp,3.25612897383173,154.023266813316
+169,Moy & Killala Bay,grassland,Sand Dunes,7.58482353146925,63.4050422725968
+170,Moy & Killala Bay,grassland,Dry Grassland,3.56851507426261,3405.56673031565
+171,Moy & Killala Bay,grassland,Improved Grassland,3.06889694733303,76212.18513413
+172,Moy & Killala Bay,grassland,Saltmarsh,6.06402389462611,19.3529913243405
+173,Nanny-Delvin,grassland,Amenity Grassland,3.26087063188393,3857.63474880397
+174,Nanny-Delvin,grassland,Improved Grassland,3.07924985554097,22426.1981040279
+175,Nanny-Delvin,grassland,Wet Grassland,3.21918793615006,1333.93847714444
+176,Nanny-Delvin,grassland,Saltmarsh,6.2904286402202,61.8223314600164
+177,Nanny-Delvin,grassland,Dry Grassland,3.16272274785701,1387.90338732437
+178,Nanny-Delvin,grassland,Sand Dunes,4.68357070687228,9.51149558141288
+179,"Newry, Fane, Glyde and Dee",grassland,Amenity Grassland,3.02227316582999,4435.22976367386
+180,"Newry, Fane, Glyde and Dee",grassland,Wet Grassland,3.18795687169833,5191.31278405752
+181,"Newry, Fane, Glyde and Dee",grassland,Swamp,3.0,3.45565036178998
+182,"Newry, Fane, Glyde and Dee",grassland,Dry Grassland,2.8904452170479,115.255847595494
+183,"Newry, Fane, Glyde and Dee",grassland,Sand Dunes,3.0,9.04777916720432
+184,"Newry, Fane, Glyde and Dee",grassland,Improved Grassland,3.00177052237022,66539.1826936719
+185,"Newry, Fane, Glyde and Dee",grassland,Saltmarsh,4.43583527526333,141.343325880461
+186,Nore,grassland,Amenity Grassland,2.62474301109011,3071.75574252464
+187,Nore,grassland,Wet Grassland,3.15522574475138,7525.27099420128
+188,Nore,grassland,Dry Grassland,3.03722438955232,840.931735686862
+189,Nore,grassland,Swamp,2.90033182896956,8.44923663397338
+190,Nore,grassland,Improved Grassland,2.87692962364879,133328.595552815
+191,Nore,grassland,Saltmarsh,3.0,8.97727642548229
+192,Ovoca-Vartry,grassland,Amenity Grassland,3.81823622013916,4267.30599935189
+193,Ovoca-Vartry,grassland,Wet Grassland,3.84701277384188,4627.93180569013
+194,Ovoca-Vartry,grassland,Swamp,4.79288561107779,80.286358515595
+195,Ovoca-Vartry,grassland,Dry Grassland,3.66095650316496,4980.77278019084
+196,Ovoca-Vartry,grassland,Sand Dunes,4.97664873490503,46.1945169447857
+197,Ovoca-Vartry,grassland,Improved Grassland,3.41857154716228,29232.6223709924
+198,Ovoca-Vartry,grassland,Saltmarsh,5.42320288677939,153.719415421599
+199,Owenavorragh,grassland,Amenity Grassland,3.10906655161516,1206.55337845675
+200,Owenavorragh,grassland,Wet Grassland,3.38499883616015,1532.7200200036
+201,Owenavorragh,grassland,Dry Grassland,2.88618560201346,265.309665266844
+202,Owenavorragh,grassland,Sand Dunes,6.4561062318368,133.317791472789
+203,Owenavorragh,grassland,Swamp,3.88008283101599,20.3956664548743
+204,Owenavorragh,grassland,Improved Grassland,3.17610294380589,17454.6312648322
+205,Owenavorragh,grassland,Saltmarsh,4.01646931808544,28.1576881061658
+206,Shannon Estuary North,grassland,Amenity Grassland,2.82726797116171,2208.40479662721
+207,Shannon Estuary North,grassland,Wet Grassland,3.39532247339419,24578.3459188092
+208,Shannon Estuary North,grassland,Swamp,3.25273003363091,67.4063791885527
+209,Shannon Estuary North,grassland,Dry Grassland,3.46074651625532,2734.67343167439
+210,Shannon Estuary North,grassland,Improved Grassland,3.10642313659995,61985.2669102562
+211,Shannon Estuary North,grassland,Saltmarsh,4.57026576874893,361.166366368785
+212,Shannon Estuary South,grassland,Amenity Grassland,2.72003350074099,4568.74424230744
+213,Shannon Estuary South,grassland,Wet Grassland,3.05501221985162,10244.4368024872
+214,Shannon Estuary South,grassland,Dry Grassland,2.90166476018054,539.399131343017
+215,Shannon Estuary South,grassland,Swamp,2.97251568914124,60.1834029743075
+216,Shannon Estuary South,grassland,Sand Dunes,3.0,28.8834779144201
+217,Shannon Estuary South,grassland,Improved Grassland,2.84682123069053,122942.748799707
+218,Shannon Estuary South,grassland,Saltmarsh,3.06193383642569,161.891431439818
+219,Slaney & Wexford Harbour,grassland,Amenity Grassland,3.15487283643849,3074.71865354849
+220,Slaney & Wexford Harbour,grassland,Wet Grassland,3.24582677891342,6582.88458411481
+221,Slaney & Wexford Harbour,grassland,Swamp,3.51025006366199,104.175104170242
+222,Slaney & Wexford Harbour,grassland,Dry Grassland,3.29446550919399,2812.70593459121
+223,Slaney & Wexford Harbour,grassland,Sand Dunes,5.39205122659043,16.9538614272316
+224,Slaney & Wexford Harbour,grassland,Improved Grassland,3.10980264543538,70102.496196889
+225,Slaney & Wexford Harbour,grassland,Saltmarsh,4.10504507680661,90.1016983896234
+226,Sligo Bay,grassland,Amenity Grassland,3.52363225996439,2100.92231501614
+227,Sligo Bay,grassland,Wet Grassland,4.13084158635015,28177.2605840712
+228,Sligo Bay,grassland,Sand Dunes,6.67146138150031,300.29246733974
+229,Sligo Bay,grassland,Dry Grassland,4.53814409084344,700.295871139521
+230,Sligo Bay,grassland,Swamp,5.2938768184238,20.9491227338053
+231,Sligo Bay,grassland,Improved Grassland,3.42535488722199,50978.6810816243
+232,Sligo Bay,grassland,Saltmarsh,3.77842563805419,144.611723625321
+233,Suir,grassland,Amenity Grassland,2.70516191028786,6358.43475832455
+234,Suir,grassland,Wet Grassland,3.24217791949467,12775.531123478
+235,Suir,grassland,Swamp,2.62485231399907,96.6041443321271
+236,Suir,grassland,Dry Grassland,3.80320447746256,1752.13271149554
+237,Suir,grassland,Improved Grassland,2.87492312517604,171783.461447952
+238,Suir,grassland,Saltmarsh,4.50071657605544,20.8154998634665
+239,Tralee Bay-Feale,grassland,Amenity Grassland,3.31048261084912,2405.31803279766
+240,Tralee Bay-Feale,grassland,Wet Grassland,4.10747539918623,23296.3469910563
+241,Tralee Bay-Feale,grassland,Sand Dunes,5.27896554124339,641.028987873952
+242,Tralee Bay-Feale,grassland,Swamp,3.37062697525255,56.978686320771
+243,Tralee Bay-Feale,grassland,Dry Grassland,7.06478391798236,4107.66201115443
+244,Tralee Bay-Feale,grassland,Improved Grassland,3.25818278566357,62863.3741209586
+245,Tralee Bay-Feale,grassland,Saltmarsh,3.72689974625554,143.516054984696
+246,Ballyteigue-Bannow,forestland,Mixed Forest,3.31012537240676,236.754886427204
+247,Ballyteigue-Bannow,forestland,Scrub,3.27740480837198,1020.2875449905
+248,Ballyteigue-Bannow,forestland,Hedgerows,3.32721475335818,13962.582540389
+249,Ballyteigue-Bannow,forestland,Treelines,3.2616701030401,2183.28429918346
+250,Ballyteigue-Bannow,forestland,Broadleaved Forest and Woodland,3.37756452383358,1332.47808853728
+251,Ballyteigue-Bannow,forestland,Transitional Forest,3.20535489615096,1371.95046358332
+252,Ballyteigue-Bannow,forestland,Coniferous Forest,3.20585898496881,1372.41943291055
+253,Bandon-Ilen,forestland,Mixed Forest,2.98261446989835,1174.12819789196
+254,Bandon-Ilen,forestland,Scrub,3.20917674064769,6543.51089091484
+255,Bandon-Ilen,forestland,Hedgerows,3.07883917762077,26197.9589611258
+256,Bandon-Ilen,forestland,Treelines,2.9583871307441,3494.76719959095
+257,Bandon-Ilen,forestland,Broadleaved Forest and Woodland,2.96222120974146,4583.40513191403
+258,Bandon-Ilen,forestland,Transitional Forest,3.57106924737663,9076.79603471492
+259,Bandon-Ilen,forestland,Coniferous Forest,3.38202062174134,3709.92729440875
+260,Barrow,forestland,Mixed Forest,3.68644606744251,3516.40993011704
+261,Barrow,forestland,Scrub,4.08626800961095,3627.90141585841
+262,Barrow,forestland,Hedgerows,3.0060105513262,32261.2273428469
+263,Barrow,forestland,Treelines,3.03262645735571,10856.5699063357
+264,Barrow,forestland,Broadleaved Forest and Woodland,3.76060312660369,11438.9714236604
+265,Barrow,forestland,Transitional Forest,4.04166413177924,11759.3049374015
+266,Barrow,forestland,Coniferous Forest,3.9608151275766,8570.94513295499
+267,Blacksod-Broadhaven,forestland,Mixed Forest,6.94909998665431,17.0964962960337
+268,Blacksod-Broadhaven,forestland,Scrub,6.84077630977892,950.201338779697
+269,Blacksod-Broadhaven,forestland,Hedgerows,6.27507439814356,2087.05251459503
+270,Blacksod-Broadhaven,forestland,Treelines,6.58212535892311,90.8946446173965
+271,Blacksod-Broadhaven,forestland,Broadleaved Forest and Woodland,6.34303651761378,209.629012151023
+272,Blacksod-Broadhaven,forestland,Transitional Forest,5.93728437526204,11148.0234089733
+273,Blacksod-Broadhaven,forestland,Coniferous Forest,5.29299469770804,5979.70745219833
+274,Blackwater (Munster),forestland,Mixed Forest,3.06675832147123,2595.11696574019
+275,Blackwater (Munster),forestland,Scrub,3.22391209070671,3985.065279202
+276,Blackwater (Munster),forestland,Hedgerows,2.93239034706514,46287.4451210749
+277,Blackwater (Munster),forestland,Treelines,2.91245395399119,11334.2172048
+278,Blackwater (Munster),forestland,Broadleaved Forest and Woodland,3.07029946505521,8454.38740442928
+279,Blackwater (Munster),forestland,Transitional Forest,3.89331695675874,27109.2488717938
+280,Blackwater (Munster),forestland,Coniferous Forest,3.93852261417713,20174.4724079376
+281,Boyne,forestland,Mixed Forest,3.49504789776848,2008.60967611467
+282,Boyne,forestland,Scrub,3.46617805576965,3349.89060965174
+283,Boyne,forestland,Hedgerows,2.89752462013185,36561.5092497997
+284,Boyne,forestland,Treelines,2.91276137922082,13719.3958072463
+285,Boyne,forestland,Broadleaved Forest and Woodland,3.49177201608882,7516.41026707363
+286,Boyne,forestland,Transitional Forest,3.69421976673046,6428.83600780713
+287,Boyne,forestland,Coniferous Forest,3.68367675327085,3355.75317839904
+288,Colligan-Mahon,forestland,Mixed Forest,3.04582318298086,466.838647123947
+289,Colligan-Mahon,forestland,Scrub,3.20393414401235,1692.55323808774
+290,Colligan-Mahon,forestland,Hedgerows,3.22302353687446,10854.6783770234
+291,Colligan-Mahon,forestland,Treelines,2.98011593944339,703.161903451804
+292,Colligan-Mahon,forestland,Broadleaved Forest and Woodland,3.06542777942128,979.93834943828
+293,Colligan-Mahon,forestland,Transitional Forest,3.25302762942262,3419.33262282849
+294,Colligan-Mahon,forestland,Coniferous Forest,3.44896763796194,2680.44139696678
+295,Corrib,forestland,Mixed Forest,4.02341676300371,1437.36873425324
+296,Corrib,forestland,Scrub,4.46273595341547,5606.32836605394
+297,Corrib,forestland,Hedgerows,3.2875045858983,34553.6262804106
+298,Corrib,forestland,Treelines,3.44502078567015,4650.27488867104
+299,Corrib,forestland,Broadleaved Forest and Woodland,4.12007492354637,6666.79948655548
+300,Corrib,forestland,Transitional Forest,4.83878481813269,10416.2738232087
+301,Corrib,forestland,Coniferous Forest,4.68610777010679,6521.82999408915
+302,Donagh-Moville,forestland,Mixed Forest,4.13161598322128,100.077696656892
+303,Donagh-Moville,forestland,Scrub,5.15199361725629,1828.06154227601
+304,Donagh-Moville,forestland,Hedgerows,4.37702964301777,930.769365572308
+305,Donagh-Moville,forestland,Broadleaved Forest and Woodland,4.09783144766712,700.234957972663
+306,Donagh-Moville,forestland,Treelines,3.97487977151534,295.827938281656
+307,Donagh-Moville,forestland,Transitional Forest,4.76508981252838,1860.5178768906
+308,Donagh-Moville,forestland,Coniferous Forest,4.78402483041669,941.01724646222
+309,Donegal Bay North,forestland,Mixed Forest,5.7573851223374,420.305635649135
+310,Donegal Bay North,forestland,Scrub,5.76282654543651,1454.09454511412
+311,Donegal Bay North,forestland,Hedgerows,5.99749069068647,3848.86060828746
+312,Donegal Bay North,forestland,Broadleaved Forest and Woodland,5.91352579020822,2606.99046049051
+313,Donegal Bay North,forestland,Treelines,6.22877876111143,1492.22710166703
+314,Donegal Bay North,forestland,Transitional Forest,6.32442087199031,6586.98438587865
+315,Donegal Bay North,forestland,Coniferous Forest,5.95253267930003,3568.70864941741
+316,Dunmanus-Bantry-Kenmare,forestland,Mixed Forest,4.95024229330593,948.519230717684
+317,Dunmanus-Bantry-Kenmare,forestland,Scrub,5.28035836635537,4361.90518547063
+318,Dunmanus-Bantry-Kenmare,forestland,Hedgerows,4.97812752187206,6503.50968629732
+319,Dunmanus-Bantry-Kenmare,forestland,Treelines,4.68532839925387,2168.90115104953
+320,Dunmanus-Bantry-Kenmare,forestland,Broadleaved Forest and Woodland,4.82844848385268,6051.39958065853
+321,Dunmanus-Bantry-Kenmare,forestland,Transitional Forest,5.55025660942588,12476.2211946216
+322,Dunmanus-Bantry-Kenmare,forestland,Coniferous Forest,5.59364064217834,5976.56171022394
+323,Erne,forestland,Mixed Forest,3.50298287661975,2128.20449293039
+324,Erne,forestland,Scrub,3.50355871378314,3197.48643774702
+325,Erne,forestland,Hedgerows,3.12007284427152,45897.749798994
+326,Erne,forestland,Treelines,3.10814823627216,14798.1785976969
+327,Erne,forestland,Broadleaved Forest and Woodland,3.43725116558489,9703.54905665144
+328,Erne,forestland,Transitional Forest,4.33343598281291,15191.5615612538
+329,Erne,forestland,Coniferous Forest,4.19634675479486,11306.4684519953
+330,Erriff-Clew Bay,forestland,Mixed Forest,4.36402916267327,226.78923044667
+331,Erriff-Clew Bay,forestland,Scrub,5.9043427681548,5786.61969523434
+332,Erriff-Clew Bay,forestland,Hedgerows,4.24165833799568,3699.69615719323
+333,Erriff-Clew Bay,forestland,Treelines,4.26569668940562,878.461451720199
+334,Erriff-Clew Bay,forestland,Broadleaved Forest and Woodland,4.63686525756548,2280.92487949912
+335,Erriff-Clew Bay,forestland,Transitional Forest,6.03099944301878,9472.48984313928
+336,Erriff-Clew Bay,forestland,Coniferous Forest,5.29290665777242,5473.49181904207
+337,Foyle,forestland,Mixed Forest,3.99809179772682,347.465934879145
+338,Foyle,forestland,Scrub,5.17008531659827,462.595132973702
+339,Foyle,forestland,Hedgerows,3.17904125593538,6773.21530888404
+340,Foyle,forestland,Treelines,3.36582996541358,1368.34308656137
+341,Foyle,forestland,Broadleaved Forest and Woodland,3.7386479911495,1134.83832368681
+342,Foyle,forestland,Transitional Forest,5.82800547100552,11978.3035960965
+343,Foyle,forestland,Coniferous Forest,5.21054583243402,6273.11025120009
+344,Galway Bay North,forestland,Mixed Forest,4.54158345296687,74.0743842299213
+345,Galway Bay North,forestland,Scrub,6.1301378918848,2705.52096341399
+346,Galway Bay North,forestland,Hedgerows,5.56550161905589,1162.58223433595
+347,Galway Bay North,forestland,Treelines,4.97318744545052,128.400233726232
+348,Galway Bay North,forestland,Broadleaved Forest and Woodland,5.0573736081977,484.212911029597
+349,Galway Bay North,forestland,Transitional Forest,6.14527060780714,6137.78857910254
+350,Galway Bay North,forestland,Coniferous Forest,5.68016269914846,3640.16720693638
+351,Galway Bay South East,forestland,Mixed Forest,3.44012981326954,1072.66609543844
+352,Galway Bay South East,forestland,Scrub,4.14142107858868,7046.4136696222
+353,Galway Bay South East,forestland,Hedgerows,2.96930757081814,17279.9883994579
+354,Galway Bay South East,forestland,Treelines,2.99151867886929,3317.2548114415
+355,Galway Bay South East,forestland,Broadleaved Forest and Woodland,3.31720537361203,3420.83074058228
+356,Galway Bay South East,forestland,Transitional Forest,4.58646148894464,8740.52206443804
+357,Galway Bay South East,forestland,Coniferous Forest,4.56763110709314,5523.76436127729
+358,Gweebarra-Sheephaven,forestland,Mixed Forest,4.66712731567261,715.997648435394
+359,Gweebarra-Sheephaven,forestland,Scrub,6.10972344277407,5007.19046243149
+360,Gweebarra-Sheephaven,forestland,Hedgerows,5.52690472001451,1058.79956473082
+361,Gweebarra-Sheephaven,forestland,Broadleaved Forest and Woodland,5.0291211170754,2437.99733916852
+362,Gweebarra-Sheephaven,forestland,Treelines,5.4074900665042,569.414179523946
+363,Gweebarra-Sheephaven,forestland,Transitional Forest,6.29594273542938,5719.80274172467
+364,Gweebarra-Sheephaven,forestland,Coniferous Forest,5.86764624001925,2280.00256145679
+365,Laune-Maine-Dingle Bay,forestland,Mixed Forest,3.98804062060237,1203.51132849068
+366,Laune-Maine-Dingle Bay,forestland,Scrub,4.51017256139373,3659.84418897283
+367,Laune-Maine-Dingle Bay,forestland,Hedgerows,3.59384080802753,21350.950063907
+368,Laune-Maine-Dingle Bay,forestland,Treelines,3.35897686660517,2961.77329973248
+369,Laune-Maine-Dingle Bay,forestland,Broadleaved Forest and Woodland,4.69526913163708,4527.87881363751
+370,Laune-Maine-Dingle Bay,forestland,Transitional Forest,4.70441429186849,11700.3033013627
+371,Laune-Maine-Dingle Bay,forestland,Coniferous Forest,4.55685615710581,5914.18852573006
+372,"Lee, Cork Harbour and Youghal Bay",forestland,Mixed Forest,3.22464425461338,1226.35109170753
+373,"Lee, Cork Harbour and Youghal Bay",forestland,Scrub,3.26085224731515,5922.17436517182
+374,"Lee, Cork Harbour and Youghal Bay",forestland,Hedgerows,3.01752642312836,29769.9025721616
+375,"Lee, Cork Harbour and Youghal Bay",forestland,Treelines,3.00288463146413,5640.43369441723
+376,"Lee, Cork Harbour and Youghal Bay",forestland,Broadleaved Forest and Woodland,3.10682653971138,7626.51281997219
+377,"Lee, Cork Harbour and Youghal Bay",forestland,Transitional Forest,3.92198910010029,10249.2500524323
+378,"Lee, Cork Harbour and Youghal Bay",forestland,Coniferous Forest,3.6805508690146,7033.52512581615
+379,Liffey and Dublin Bay,forestland,Mixed Forest,3.60243557889467,841.033633933168
+380,Liffey and Dublin Bay,forestland,Scrub,3.58389449370425,3273.41150619338
+381,Liffey and Dublin Bay,forestland,Hedgerows,3.0162535169607,17429.2705641767
+382,Liffey and Dublin Bay,forestland,Broadleaved Forest and Woodland,3.27076899756565,3111.90203519288
+383,Liffey and Dublin Bay,forestland,Treelines,3.04932850274455,2843.50238886619
+384,Liffey and Dublin Bay,forestland,Transitional Forest,4.40157555981201,6161.24132917984
+385,Liffey and Dublin Bay,forestland,Coniferous Forest,4.15607962236247,3730.12811635698
+386,Lough Neagh & Lower Bann,forestland,Mixed Forest,3.2152167189437,326.298162960802
+387,Lough Neagh & Lower Bann,forestland,Scrub,3.08142346100389,339.880109796525
+388,Lough Neagh & Lower Bann,forestland,Hedgerows,2.8828599869874,7487.77816925281
+389,Lough Neagh & Lower Bann,forestland,Treelines,2.89693997768723,2173.44662422401
+390,Lough Neagh & Lower Bann,forestland,Broadleaved Forest and Woodland,3.09116818136413,1445.68068843231
+391,Lough Neagh & Lower Bann,forestland,Transitional Forest,4.25882570918573,1900.50853741509
+392,Lough Neagh & Lower Bann,forestland,Coniferous Forest,3.71563446071936,809.245204648951
+393,Lough Swilly,forestland,Mixed Forest,3.77134846654309,298.3941784351
+394,Lough Swilly,forestland,Scrub,4.14869768505333,2088.31945652997
+395,Lough Swilly,forestland,Hedgerows,3.23029019253206,7472.01783249508
+396,Lough Swilly,forestland,Treelines,3.4324909377519,1593.94589512669
+397,Lough Swilly,forestland,Broadleaved Forest and Woodland,3.6215802357846,3026.37797017252
+398,Lough Swilly,forestland,Transitional Forest,4.80166569934281,8045.63106620416
+399,Lough Swilly,forestland,Coniferous Forest,4.20330452393348,3011.553331021
+400,Lower Shannon,forestland,Mixed Forest,3.34277785647646,4362.3368242191
+401,Lower Shannon,forestland,Scrub,3.93542322411541,10365.7539330205
+402,Lower Shannon,forestland,Hedgerows,2.96862808088214,64829.0506223599
+403,Lower Shannon,forestland,Treelines,2.94251023751437,20841.4845576825
+404,Lower Shannon,forestland,Broadleaved Forest and Woodland,3.41080750672548,16983.6896440448
+405,Lower Shannon,forestland,Transitional Forest,4.28551020622116,37758.1992188913
+406,Lower Shannon,forestland,Coniferous Forest,4.27322958153188,25977.5122838436
+407,Mal Bay,forestland,Mixed Forest,3.56189451017985,317.666914137731
+408,Mal Bay,forestland,Scrub,4.07883443519925,2278.25807608337
+409,Mal Bay,forestland,Hedgerows,3.07809812515272,7992.51210322477
+410,Mal Bay,forestland,Treelines,3.32204729474964,247.712560898445
+411,Mal Bay,forestland,Broadleaved Forest and Woodland,3.2094005694676,291.670811054022
+412,Mal Bay,forestland,Transitional Forest,3.90520322251292,7918.14569795363
+413,Mal Bay,forestland,Coniferous Forest,4.08984026909967,5944.98506748797
+414,Moy & Killala Bay,forestland,Mixed Forest,3.36427496950917,970.123110594308
+415,Moy & Killala Bay,forestland,Scrub,3.64676962740693,4354.06549857466
+416,Moy & Killala Bay,forestland,Hedgerows,3.2190084545142,34788.9661201789
+417,Moy & Killala Bay,forestland,Treelines,3.0853129156641,3939.16792348776
+418,Moy & Killala Bay,forestland,Broadleaved Forest and Woodland,3.14923772940364,4674.60590907528
+419,Moy & Killala Bay,forestland,Transitional Forest,4.86985163011149,14337.9914341981
+420,Moy & Killala Bay,forestland,Coniferous Forest,4.31288100411165,9626.69611308429
+421,Nanny-Delvin,forestland,Mixed Forest,3.85551543157913,106.779327148981
+422,Nanny-Delvin,forestland,Scrub,3.19235630583265,723.600578651827
+423,Nanny-Delvin,forestland,Hedgerows,3.06486922498934,10314.6718769676
+424,Nanny-Delvin,forestland,Treelines,3.03002435801589,1609.15892958864
+425,Nanny-Delvin,forestland,Broadleaved Forest and Woodland,3.18175284785475,891.487964076953
+426,Nanny-Delvin,forestland,Transitional Forest,3.23877962593426,296.843949524909
+427,Nanny-Delvin,forestland,Coniferous Forest,2.95790102732838,41.2724210408056
+428,"Newry, Fane, Glyde and Dee",forestland,Mixed Forest,3.08814785405848,571.580697259059
+429,"Newry, Fane, Glyde and Dee",forestland,Scrub,3.03167109114516,1729.77777442113
+430,"Newry, Fane, Glyde and Dee",forestland,Hedgerows,2.98000641915427,26184.8350693921
+431,"Newry, Fane, Glyde and Dee",forestland,Treelines,2.84542933915007,2710.82662458654
+432,"Newry, Fane, Glyde and Dee",forestland,Broadleaved Forest and Woodland,2.96891137142451,2498.8177476583
+433,"Newry, Fane, Glyde and Dee",forestland,Transitional Forest,3.26247805895214,2751.56664574429
+434,"Newry, Fane, Glyde and Dee",forestland,Coniferous Forest,3.37094215700752,1383.4155025053
+435,Nore,forestland,Mixed Forest,3.13673220267241,1856.32826497419
+436,Nore,forestland,Scrub,3.19544922653947,2201.43782664508
+437,Nore,forestland,Hedgerows,2.85295903914738,32885.4032417926
+438,Nore,forestland,Treelines,2.84597363025006,10136.2095159743
+439,Nore,forestland,Broadleaved Forest and Woodland,3.03338484121982,7829.24504334973
+440,Nore,forestland,Transitional Forest,3.56657004758237,12675.9862431127
+441,Nore,forestland,Coniferous Forest,3.6156082170611,13980.5029137423
+442,Ovoca-Vartry,forestland,Mixed Forest,3.69592931127065,4174.67374348368
+443,Ovoca-Vartry,forestland,Scrub,4.0950540641209,5088.67022414077
+444,Ovoca-Vartry,forestland,Hedgerows,3.41626320347093,8277.33819282986
+445,Ovoca-Vartry,forestland,Broadleaved Forest and Woodland,3.66850073150044,5240.16091749468
+446,Ovoca-Vartry,forestland,Treelines,3.38344227874022,2158.31564671079
+447,Ovoca-Vartry,forestland,Transitional Forest,4.21498001391526,11691.497778189
+448,Ovoca-Vartry,forestland,Coniferous Forest,4.20680724913526,9555.2442284334
+449,Owenavorragh,forestland,Mixed Forest,3.15040396809958,254.784613607293
+450,Owenavorragh,forestland,Scrub,3.39264493234859,751.406258402938
+451,Owenavorragh,forestland,Hedgerows,3.21369204018768,7484.48765857401
+452,Owenavorragh,forestland,Broadleaved Forest and Woodland,3.19478060130293,1029.28106922028
+453,Owenavorragh,forestland,Treelines,3.1631578018259,1222.6689274474
+454,Owenavorragh,forestland,Transitional Forest,3.3437361331891,561.768531017338
+455,Owenavorragh,forestland,Coniferous Forest,3.52396646262831,402.245820634403
+456,Shannon Estuary North,forestland,Mixed Forest,3.16527024305247,1269.27511548229
+457,Shannon Estuary North,forestland,Scrub,3.85838141235942,9417.62055606995
+458,Shannon Estuary North,forestland,Hedgerows,3.16163904873639,23177.8747579414
+459,Shannon Estuary North,forestland,Broadleaved Forest and Woodland,3.27523329511593,5642.58014331233
+460,Shannon Estuary North,forestland,Treelines,2.94462675866356,3850.09218544183
+461,Shannon Estuary North,forestland,Transitional Forest,3.98544599223977,9516.20313648229
+462,Shannon Estuary North,forestland,Coniferous Forest,3.92858065740861,6689.96939272336
+463,Shannon Estuary South,forestland,Mixed Forest,3.05719211795431,1268.03828313259
+464,Shannon Estuary South,forestland,Scrub,2.95058684552418,1934.32392356487
+465,Shannon Estuary South,forestland,Hedgerows,2.84381647963635,36314.1460166799
+466,Shannon Estuary South,forestland,Treelines,2.80070880793338,7827.56932024303
+467,Shannon Estuary South,forestland,Broadleaved Forest and Woodland,2.89130132396237,4126.61295489394
+468,Shannon Estuary South,forestland,Transitional Forest,3.45707052969437,6599.47535623409
+469,Shannon Estuary South,forestland,Coniferous Forest,3.61271623214847,3587.7999512908
+470,Slaney & Wexford Harbour,forestland,Mixed Forest,3.32953077511182,2170.5161217909
+471,Slaney & Wexford Harbour,forestland,Scrub,3.35590631362563,3836.72095816791
+472,Slaney & Wexford Harbour,forestland,Hedgerows,3.1682038074272,26978.3203174448
+473,Slaney & Wexford Harbour,forestland,Treelines,3.17120691571405,6256.82131206123
+474,Slaney & Wexford Harbour,forestland,Broadleaved Forest and Woodland,3.22163257771013,5580.83331718112
+475,Slaney & Wexford Harbour,forestland,Transitional Forest,3.68958903057048,9024.13113415588
+476,Slaney & Wexford Harbour,forestland,Coniferous Forest,3.64976170224232,6548.23724192113
+477,Sligo Bay,forestland,Mixed Forest,3.88855714962367,1059.42568138907
+478,Sligo Bay,forestland,Scrub,4.19299984812606,2408.99116898821
+479,Sligo Bay,forestland,Hedgerows,3.44902999315174,19541.945945352
+480,Sligo Bay,forestland,Treelines,3.274143435677,2782.35801552078
+481,Sligo Bay,forestland,Broadleaved Forest and Woodland,3.6187739590221,3326.13107699974
+482,Sligo Bay,forestland,Transitional Forest,4.68689343719704,13328.2598385918
+483,Sligo Bay,forestland,Coniferous Forest,4.48628312597609,7875.45640967408
+484,Suir,forestland,Mixed Forest,3.22588124898101,2996.40261784563
+485,Suir,forestland,Scrub,3.35463078344455,4135.49143490517
+486,Suir,forestland,Hedgerows,2.87062809840845,53664.5319944354
+487,Suir,forestland,Treelines,2.86455529468928,13288.017962588
+488,Suir,forestland,Broadleaved Forest and Woodland,3.0577650038236,8203.34963866965
+489,Suir,forestland,Transitional Forest,3.73811842507039,21399.4224850552
+490,Suir,forestland,Coniferous Forest,3.64463223532999,14804.334966702
+491,Tralee Bay-Feale,forestland,Mixed Forest,3.3770938653054,744.497788799783
+492,Tralee Bay-Feale,forestland,Scrub,4.11664940770769,1602.50958988051
+493,Tralee Bay-Feale,forestland,Hedgerows,3.41371682764937,24944.1458981037
+494,Tralee Bay-Feale,forestland,Broadleaved Forest and Woodland,3.27545463710392,2866.9429003205
+495,Tralee Bay-Feale,forestland,Treelines,3.04746868551221,2864.00746207421
+496,Tralee Bay-Feale,forestland,Transitional Forest,4.81322912501139,20946.5457006443
+497,Tralee Bay-Feale,forestland,Coniferous Forest,4.50231580148551,10530.9040646122
+498,Upper Shannon,forestland,Mixed Forest,3.68031521655106,4942.58414099678
+499,Upper Shannon,forestland,Scrub,4.30239437668135,10041.4628718757
+500,Upper Shannon,forestland,Hedgerows,3.26061588348838,91744.1957302553
+501,Upper Shannon,forestland,Treelines,3.14942862883846,26073.1853831277
+502,Upper Shannon,forestland,Broadleaved Forest and Woodland,3.73288253443583,18814.4921761881
+503,Upper Shannon,forestland,Transitional Forest,4.24851840160069,31047.5619932048
+504,Upper Shannon,forestland,Coniferous Forest,4.13338877985076,27519.4124839179
+505,Lough Swilly,cultivated_land,Cultivated Land,3.25323040657803,3637.12663260526
+506,Lower Shannon,cultivated_land,Cultivated Land,3.03940277701166,20362.5726910588
+507,Mal Bay,cultivated_land,Cultivated Land,2.94767837034669,57.8619838899347
+508,Moy & Killala Bay,cultivated_land,Cultivated Land,3.07261082327384,779.169539498033
+509,Boyne,cultivated_land,Cultivated Land,3.05830610726916,32544.753045285
+510,Donegal Bay North,cultivated_land,Cultivated Land,7.25886651077668,7.91199637729824
+511,Galway Bay North,cultivated_land,Cultivated Land,7.51980240733947,0.262877729420128
+512,Gweebarra-Sheephaven,cultivated_land,Cultivated Land,4.42600938432138,105.514692219034
+513,Nore,cultivated_land,Cultivated Land,2.94883532795726,21147.2810173988
+514,Galway Bay South East,cultivated_land,Cultivated Land,3.02640136817021,1203.16400122346
+515,Laune-Maine-Dingle Bay,cultivated_land,Cultivated Land,3.1460012132269,417.897976632578
+516,"Lee, Cork Harbour and Youghal Bay",cultivated_land,Cultivated Land,3.2018830316267,21552.2497756037
+517,Liffey and Dublin Bay,cultivated_land,Cultivated Land,2.99575999543994,14578.5015070985
+518,Lough Neagh & Lower Bann,cultivated_land,Cultivated Land,2.7806570388889,172.416869733726
+519,Ballyteigue-Bannow,cultivated_land,Cultivated Land,3.35220653156936,17339.9591915091
+520,Bandon-Ilen,cultivated_land,Cultivated Land,3.29033486788821,13148.6282710941
+521,Barrow,cultivated_land,Cultivated Land,3.10560446539514,60182.1812213817
+522,Blacksod-Broadhaven,cultivated_land,Cultivated Land,6.03893304853043,33.8754121864461
+523,Blackwater (Munster),cultivated_land,Cultivated Land,3.03565424704673,21150.4097203152
+524,Colligan-Mahon,cultivated_land,Cultivated Land,3.38240951760339,3667.6879201863
+525,Corrib,cultivated_land,Cultivated Land,2.96516714710531,2955.14857124853
+526,Donagh-Moville,cultivated_land,Cultivated Land,3.97639531400425,637.501392228649
+527,Dunmanus-Bantry-Kenmare,cultivated_land,Cultivated Land,3.98568785582893,89.4405859281463
+528,Erne,cultivated_land,Cultivated Land,2.89849331532554,1406.27109487594
+529,Erriff-Clew Bay,cultivated_land,Cultivated Land,3.99029797796516,48.7484164262781
+530,Foyle,cultivated_land,Cultivated Land,3.05782407047925,3940.59300449914
+531,Nanny-Delvin,cultivated_land,Cultivated Land,3.03587868090188,25095.3906541752
+532,"Newry, Fane, Glyde and Dee",cultivated_land,Cultivated Land,3.22880153716302,20923.0396680095
+533,Ovoca-Vartry,cultivated_land,Cultivated Land,3.57387991234463,9433.63934835169
+534,Owenavorragh,cultivated_land,Cultivated Land,3.25758640753374,6072.56917789985
+535,Shannon Estuary North,cultivated_land,Cultivated Land,3.30226021887325,216.141707066201
+536,Shannon Estuary South,cultivated_land,Cultivated Land,2.9565446060018,2049.50001876607
+537,Slaney & Wexford Harbour,cultivated_land,Cultivated Land,3.25237732384896,42934.2183447314
+538,Sligo Bay,cultivated_land,Cultivated Land,3.58566993236773,194.847927381389
+539,Suir,cultivated_land,Cultivated Land,2.99492181295711,24783.1872582088
+540,Tralee Bay-Feale,cultivated_land,Cultivated Land,3.14279247285678,2478.60712757151
+541,Upper Shannon,cultivated_land,Cultivated Land,3.02083845568034,7776.5597350401
+542,Bandon-Ilen,peatland,Fens,2.17362391774908,18.5288364494298
+543,Bandon-Ilen,peatland,Cutover Bog,3.47456259624168,35.32156363818
+544,Bandon-Ilen,peatland,Blanket Bog,4.71590642702422,207.746074461431
+545,Barrow,peatland,Fens,3.0,13.642099298101
+546,Barrow,peatland,Bare Peat,6.47937533466082,9121.39933671926
+547,Barrow,peatland,Raised Bog,5.2824458021484,1767.84035076419
+548,Barrow,peatland,Blanket Bog,5.77010562618071,726.921096896098
+549,Barrow,peatland,Cutover Bog,6.32515090295123,6504.27053473648
+550,Blacksod-Broadhaven,peatland,Blanket Bog,7.69211324088154,45301.9921496163
+551,Blacksod-Broadhaven,peatland,Cutover Bog,7.51838763878448,10132.768049152
+552,Blacksod-Broadhaven,peatland,Raised Bog,3.0,6.59160701332509
+553,Blacksod-Broadhaven,peatland,Bare Peat,7.396580003572,3455.29178935037
+554,Blackwater (Munster),peatland,Cutover Bog,5.14432312923913,1588.06620035537
+555,Blackwater (Munster),peatland,Blanket Bog,5.61841457971531,1651.03981815353
+556,Blackwater (Munster),peatland,Bare Peat,3.55020609828683,11.6085675207085
+557,Blackwater (Munster),peatland,Raised Bog,3.83327136664799,332.680405592825
+558,Boyne,peatland,Fens,3.0,8.61446746437115
+559,Boyne,peatland,Cutover Bog,6.14065432809925,4907.77049918441
+560,Boyne,peatland,Bare Peat,6.27077159443008,3910.17378952568
+561,Boyne,peatland,Raised Bog,5.43969858621049,1868.31829885117
+562,Colligan-Mahon,peatland,Blanket Bog,6.70515432486225,722.312588255828
+563,Colligan-Mahon,peatland,Bare Peat,7.84773004864875,6.07380565589963
+564,Corrib,peatland,Fens,3.79009620417659,265.03437185382
+565,Corrib,peatland,Blanket Bog,7.26154077094759,9653.37277829983
+566,Corrib,peatland,Cutover Bog,5.38786572159714,6318.53641930124
+567,Corrib,peatland,Bare Peat,5.54356326173359,1400.78324257665
+568,Corrib,peatland,Raised Bog,5.7205439369982,4303.49502503923
+569,Donagh-Moville,peatland,Blanket Bog,6.68195341399425,1312.70641551645
+570,Donagh-Moville,peatland,Cutover Bog,6.90650705068329,3915.7382649405
+571,Donagh-Moville,peatland,Bare Peat,7.66231796063017,156.485266477489
+572,Donegal Bay North,peatland,Cutover Bog,7.20763465530142,1935.96879175762
+573,Donegal Bay North,peatland,Blanket Bog,7.38310861240484,6800.53253987349
+574,Donegal Bay North,peatland,Bare Peat,6.56635804941904,72.2241126251127
+575,Dunmanus-Bantry-Kenmare,peatland,Fens,7.1658158793952,18.3128621731935
+576,Dunmanus-Bantry-Kenmare,peatland,Cutover Bog,6.63802667095358,719.562002147226
+577,Dunmanus-Bantry-Kenmare,peatland,Blanket Bog,7.00372284588634,13989.7896094683
+578,Dunmanus-Bantry-Kenmare,peatland,Bare Peat,7.07274632924953,71.445882659896
+579,Erne,peatland,Fens,2.81955415017628,218.908047756616
+580,Erne,peatland,Bare Peat,7.50662230463939,1127.10452913693
+581,Erne,peatland,Raised Bog,3.72469180932017,553.67247838209
+582,Erne,peatland,Blanket Bog,6.49031139183596,6652.44312870395
+583,Erne,peatland,Cutover Bog,6.22501599068637,1691.1765623987
+584,Erriff-Clew Bay,peatland,Fens,5.56928392148265,36.6307914951266
+585,Erriff-Clew Bay,peatland,Cutover Bog,7.46929114061985,4126.5459573162
+586,Erriff-Clew Bay,peatland,Blanket Bog,7.37351006263231,20906.8016564389
+587,Erriff-Clew Bay,peatland,Bare Peat,7.51349672554863,310.285559502557
+588,Foyle,peatland,Cutover Bog,6.94461725823747,951.291922887513
+589,Foyle,peatland,Blanket Bog,7.24743332333055,6097.37468466878
+590,Foyle,peatland,Bare Peat,7.33800851542231,71.2102136641064
+591,Galway Bay North,peatland,Fens,4.14799024434628,18.0788835546217
+592,Galway Bay North,peatland,Raised Bog,8.0,25.4214918386528
+593,Galway Bay North,peatland,Bare Peat,7.56329399792196,689.790260231278
+594,Galway Bay North,peatland,Cutover Bog,7.6034125156971,3159.69472814083
+595,Galway Bay North,peatland,Blanket Bog,7.63618190405423,21098.4378148518
+596,Galway Bay South East,peatland,Fens,3.53902526733639,96.7201071653168
+597,Galway Bay South East,peatland,Bare Peat,5.48209088856759,192.183988879344
+598,Galway Bay South East,peatland,Raised Bog,5.93017336642841,862.797464888935
+599,Galway Bay South East,peatland,Blanket Bog,6.87074284457492,818.217732946148
+600,Galway Bay South East,peatland,Cutover Bog,5.65295822214844,2503.87528231658
+601,Gweebarra-Sheephaven,peatland,Fens,5.85028176153182,2.28737179150191
+602,Gweebarra-Sheephaven,peatland,Cutover Bog,7.37257588397142,8937.33168163895
+603,Gweebarra-Sheephaven,peatland,Blanket Bog,7.55940206712317,27938.3858334829
+604,Gweebarra-Sheephaven,peatland,Bare Peat,7.55881752706046,783.144414249326
+605,Laune-Maine-Dingle Bay,peatland,Blanket Bog,7.07487389256675,12294.4635046875
+606,Laune-Maine-Dingle Bay,peatland,Cutover Bog,5.70416091858501,3250.96151780342
+607,Laune-Maine-Dingle Bay,peatland,Bare Peat,6.96461434533365,217.78468847916
+608,Laune-Maine-Dingle Bay,peatland,Raised Bog,4.81445206461282,684.340681259185
+609,"Lee, Cork Harbour and Youghal Bay",peatland,Fens,3.0,8.03362605301152
+610,"Lee, Cork Harbour and Youghal Bay",peatland,Blanket Bog,6.60207472660793,829.388327060233
+611,"Lee, Cork Harbour and Youghal Bay",peatland,Cutover Bog,5.45093320462238,171.676030136384
+612,"Lee, Cork Harbour and Youghal Bay",peatland,Bare Peat,5.89532327701141,5.1817669934508
+613,Liffey and Dublin Bay,peatland,Fens,2.87468562453271,31.3618006416321
+614,Liffey and Dublin Bay,peatland,Cutover Bog,5.67410043865958,290.778285855751
+615,Liffey and Dublin Bay,peatland,Blanket Bog,6.82500539067243,5232.88233143517
+616,Liffey and Dublin Bay,peatland,Bare Peat,7.47251254244515,594.791415655723
+617,Liffey and Dublin Bay,peatland,Raised Bog,6.26374941161703,330.330677288533
+618,Lough Neagh & Lower Bann,peatland,Fens,2.84623780974281,35.1424390049029
+619,Lough Neagh & Lower Bann,peatland,Cutover Bog,7.40844048473718,239.81747825808
+620,Lough Neagh & Lower Bann,peatland,Blanket Bog,7.09007804791725,252.697610165868
+621,Lough Neagh & Lower Bann,peatland,Raised Bog,3.41566711003334,16.7867658401273
+622,Lough Neagh & Lower Bann,peatland,Bare Peat,4.45295559177483,1.26610364041832
+623,Lough Swilly,peatland,Fens,1.0,1.86176057403664
+624,Lough Swilly,peatland,Cutover Bog,7.08848436231068,808.449915981224
+625,Lough Swilly,peatland,Blanket Bog,7.16631014541884,5126.07337310321
+626,Lough Swilly,peatland,Bare Peat,6.35408831381114,85.724786917702
+627,Lower Shannon,peatland,Fens,4.58274484971326,367.851924604319
+628,Lower Shannon,peatland,Bare Peat,6.23601609477729,11347.653893966
+629,Lower Shannon,peatland,Raised Bog,5.26133027988094,6945.22598195263
+630,Lower Shannon,peatland,Cutover Bog,5.35160987974702,8753.95489153859
+631,Lower Shannon,peatland,Blanket Bog,5.31437975898067,4660.89655980377
+632,Mal Bay,peatland,Fens,3.0,4.81470744812523
+633,Mal Bay,peatland,Raised Bog,5.5778511515132,240.509563742305
+634,Mal Bay,peatland,Bare Peat,4.21121441978396,6.01884329472217
+635,Mal Bay,peatland,Cutover Bog,4.96670539879313,3297.10396833383
+636,Mal Bay,peatland,Blanket Bog,5.11341266041117,1015.61935146345
+637,Moy & Killala Bay,peatland,Fens,3.59537548125418,108.510828496788
+638,Moy & Killala Bay,peatland,Blanket Bog,6.84117038838244,19126.4235553058
+639,Moy & Killala Bay,peatland,Cutover Bog,5.81714722720327,8512.79210253536
+640,Moy & Killala Bay,peatland,Bare Peat,6.4771629008454,1759.78544354471
+641,Moy & Killala Bay,peatland,Raised Bog,5.46025388532651,5587.00905644676
+642,Nanny-Delvin,peatland,Fens,5.14122482470938,12.5575322467345
+643,"Newry, Fane, Glyde and Dee",peatland,Fens,2.60226901829016,56.7462381591851
+644,"Newry, Fane, Glyde and Dee",peatland,Cutover Bog,4.49405719217099,96.0967534877233
+645,"Newry, Fane, Glyde and Dee",peatland,Raised Bog,8.0,0.524968949517554
+646,"Newry, Fane, Glyde and Dee",peatland,Bare Peat,3.0,3.70971864602671
+647,Nore,peatland,Blanket Bog,5.0018058989575,1270.10215074342
+648,Nore,peatland,Cutover Bog,4.37377051095265,779.089456410545
+649,Nore,peatland,Raised Bog,5.14542724046946,862.249047243022
+650,Nore,peatland,Bare Peat,5.49401986057565,1568.79363575917
+651,Ovoca-Vartry,peatland,Fens,4.52270148546961,67.5438801548444
+652,Ovoca-Vartry,peatland,Blanket Bog,6.77455317377953,4372.7637793297
+653,Ovoca-Vartry,peatland,Cutover Bog,4.42968440474507,79.4497470188589
+654,Ovoca-Vartry,peatland,Bare Peat,7.52259048301617,285.198421882511
+655,Ovoca-Vartry,peatland,Raised Bog,5.50715137607811,3.34296648229101
+656,Owenavorragh,peatland,Blanket Bog,3.0,0.32208284632808
+657,Shannon Estuary North,peatland,Fens,4.37953394570571,622.559784964901
+658,Shannon Estuary North,peatland,Blanket Bog,5.26035920825047,1074.43066330298
+659,Shannon Estuary North,peatland,Cutover Bog,4.72547359952617,954.63428615034
+660,Shannon Estuary North,peatland,Raised Bog,5.28657211253002,268.289364538236
+661,Shannon Estuary North,peatland,Bare Peat,5.24205966264767,6.16112737061837
+662,Shannon Estuary South,peatland,Fens,3.0,14.3696320612352
+663,Shannon Estuary South,peatland,Cutover Bog,5.41432671433061,206.666364470761
+664,Shannon Estuary South,peatland,Blanket Bog,3.21433200235475,45.8453350275104
+665,Shannon Estuary South,peatland,Bare Peat,3.61509009902618,2.27263209279505
+666,Shannon Estuary South,peatland,Raised Bog,6.38303811642015,141.176327313149
+667,Slaney & Wexford Harbour,peatland,Blanket Bog,6.18121833460924,812.666515450221
+668,Slaney & Wexford Harbour,peatland,Cutover Bog,5.02403236078272,73.606402349004
+669,Slaney & Wexford Harbour,peatland,Bare Peat,6.86811909314756,18.1218245659167
+670,Slaney & Wexford Harbour,peatland,Raised Bog,6.44748122559933,17.1141505836851
+671,Sligo Bay,peatland,Fens,3.36390455112629,16.8525995398443
+672,Sligo Bay,peatland,Blanket Bog,6.94939268709276,11743.4060084986
+673,Sligo Bay,peatland,Cutover Bog,6.43739431326926,3468.25386795494
+674,Sligo Bay,peatland,Bare Peat,7.14318844564672,1640.71733425215
+675,Sligo Bay,peatland,Raised Bog,5.16852102947644,909.788627598082
+676,Suir,peatland,Fens,2.94144531877977,9.13671356368907
+677,Suir,peatland,Raised Bog,5.20960935848675,682.566283782276
+678,Suir,peatland,Bare Peat,5.94914304025136,3042.17865163312
+679,Suir,peatland,Cutover Bog,5.48465176329546,1404.46857047168
+680,Suir,peatland,Blanket Bog,5.25992835890114,2317.69657556506
+681,Tralee Bay-Feale,peatland,Fens,3.0,8.45224043593123
+682,Tralee Bay-Feale,peatland,Bare Peat,6.79559178887354,297.82149007255
+683,Tralee Bay-Feale,peatland,Raised Bog,6.02424177111541,559.319628967586
+684,Tralee Bay-Feale,peatland,Cutover Bog,5.37518642010154,3005.41012754876
+685,Tralee Bay-Feale,peatland,Blanket Bog,7.14607625821731,5435.89019357602
+686,Upper Shannon,peatland,Fens,3.84717318341522,847.830557795347
+687,Upper Shannon,peatland,Bare Peat,6.09039526745232,15768.8436472709
+688,Upper Shannon,peatland,Raised Bog,5.75117372202807,22909.7467166172
+689,Upper Shannon,peatland,Cutover Bog,5.46741065894564,19365.6021532716
+690,Upper Shannon,peatland,Blanket Bog,7.05436358858436,5389.66393167297

@@ -6,7 +6,7 @@ This module contains the DataManager class, which is responsible for managing da
 """
 import sqlalchemy as sqa
 import pandas as pd
-from catchment_data_api.database import get_local_dir
+from catchment_data_api.database import get_local_dir, DATABASE_FILE
 import os
 
 
@@ -36,7 +36,7 @@ class DataManager:
             sqa.engine.base.Engine: An engine instance connected to the SQLite database.
         """
         database_path = os.path.abspath(
-            os.path.join(self.database_dir, "livestock_land_cover_database")
+            os.path.join(self.database_dir, DATABASE_FILE)
         )
         engine_url = f"sqlite:///{database_path}"
 

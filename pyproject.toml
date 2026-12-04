@@ -1,19 +1,19 @@
 [tool.poetry]
 name = "catchment_data_api"
-version = "0.1.3"
+version = "0.1.4"
 description = "API for retrieval of catchment data for land cover and livestock"
 authors = ["Colm Duffy"]
 license = "MIT"
 readme = "README.md"
 
 [tool.poetry.dependencies]
-python = "^3.9"
-pandas = "2.1.4"
-numpy = "^1.25.0"
-sqlalchemy = "^1.4.0"
-pyyaml = "^6.0.1"
-
-[tool.poetry.dev-dependencies]
+# Wide ranges on purpose: goblin_lite pins pandas==2.1.4, and newer stacks use pandas 3 / numpy 2 / SQLAlchemy 2.
+# CI tests both ends (oldest and latest). See .goblin-context/dependency-upgrade-plan.md before narrowing.
+python = ">=3.9,<4"
+pandas = ">=2.1.4,<4"
+numpy = ">=1.25,<3"
+sqlalchemy = ">=1.4,<3"
+pyyaml = ">=6.0.1,<7"
 
 [build-system]
 requires = ["poetry-core>=1.0.0"]
