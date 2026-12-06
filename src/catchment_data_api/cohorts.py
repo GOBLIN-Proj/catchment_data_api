@@ -85,53 +85,25 @@ class Cohorts:
         Returns:
             pandas.DataFrame: A DataFrame containing the computed populations of each cohort for the specified catchment.
         """
-        cattle_list = ["dairy_cows", "suckler_cows"] + list(self.herd_relation_dict["Cattle"].keys())
-        sheep_list = ["Upland ewes", "Lowland ewes"] + list(self.herd_relation_dict["Sheep"].keys())
+        frames = []
+        # the parent animals come first, then the cohorts derived from them (same columns and order as before)
+        for animal_type, parents in (("Cattle", ["dairy_cows", "suckler_cows"]),
+                                     ("Sheep", ["Upland ewes", "Lowland ewes"])):
+            relations = self.herd_relation_dict[animal_type]
+            columns = parents + list(relations.keys())
+            herd = pd.DataFrame(0, index=[self.baseline_year], columns=columns)
 
-        _catchment_herd_cattle = pd.DataFrame(
-            0, index=[self.baseline_year], columns=cattle_list
-        )
-        _catchment_herd_sheep = pd.DataFrame(
-            0, index=[self.baseline_year], columns=sheep_list
-        )
+            for cohort in columns:
+                if cohort in relations:
+                    herd[cohort] = np.sum(
+                        [self.coef[cohort] * self.catchment_herd_raw[i] for i in relations[cohort]],
+                        axis=0,
+                    )
+                else:
+                    herd[cohort] = self.catchment_herd_raw[cohort].values[0]
 
-        for animal_type in ["Cattle", "Sheep"]:
-            if animal_type == "Cattle":
-                for cohort in cattle_list:
-                    if cohort in self.herd_relation_dict[animal_type].keys():
+            frames.append(herd)
 
-                        _catchment_herd_cattle[cohort] = np.sum(
-                            [
-                                self.coef[cohort] * self.catchment_herd_raw[i]
-                                for i in self.herd_relation_dict[animal_type][cohort]
-                            ],
-                            axis=0,
-                        )
-
-                    else:
-                        _catchment_herd_cattle[
-                            cohort
-                        ] = self.catchment_herd_raw[cohort].values[0]
-
-            elif animal_type == "Sheep":
-
-                for cohort in sheep_list:
-
-                    if cohort in self.herd_relation_dict[animal_type].keys():
-
-                        _catchment_herd_sheep[cohort] = np.sum(
-                            [
-                                self.coef[cohort] * self.catchment_herd_raw[i]
-                                for i in self.herd_relation_dict[animal_type][cohort]
-                            ],
-                            axis=0,
-                        )
-
-                    else:
-                        _catchment_herd_sheep[
-                            cohort
-                        ] = self.catchment_herd_raw[cohort].values[0]
-
-        return pd.concat([_catchment_herd_cattle, _catchment_herd_sheep], axis=1)
+        return pd.concat(frames, axis=1)
 
         

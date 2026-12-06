@@ -1,3 +1,7 @@
+# Default settings for baseline year 2020 (catchment_data_api).
+# Used when StaticData() is given no settings file, and to fill missing settings when a user's file for baseline year
+# 2020 is loaded with use_defaults=True. Every setting is required; none is assumed in the code.
+# ewe_proportion = 2020 ewes / all sheep in the herd table (2012_to_2020_herd_numbers).
 baseline_year: 2020
 
 herd_relation_dict:

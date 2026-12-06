@@ -13,7 +13,7 @@ GOLDEN = TESTS / "golden"
 
 # Three catchments that between them reach every branch of the code:
 # - Blackwater (Munster): a large herd; some of its EDs are shared with neighbouring catchments;
-# - Mal Bay: no LUCAS points, so Crops gives it the default crop from config.yaml;
+# - Mal Bay: no LUCAS points, so Crops gives it the default crop from config_data/defaults_2020.yaml;
 # - Ballyteigue-Bannow: no peat rows, so the peat getter returns an empty table.
 CATCHMENTS = ("Blackwater (Munster)", "Mal Bay", "Ballyteigue-Bannow")
 

@@ -12,6 +12,16 @@
   warnings, the database file name.
 - CI tests the oldest and latest dependency sets with warnings as errors; one required `ci` check.
 - README install command fixed (the package name was misspelt).
+- Settings: `config_data/config.yaml` is now `config_data/defaults_2020.yaml`, the default settings for baseline year
+  2020. `StaticData()` uses it, as before. `StaticData(config_file)` loads a user's settings file, which must contain
+  every setting; `StaticData(config_file, use_defaults=True)` fills missing settings from the default file for the
+  file's `baseline_year` and lists them in `filled_from_defaults`. Every file is checked on loading: a missing setting
+  raises `KeyError` and an invalid one `ValueError`, naming it. Previously a missing setting was silently replaced
+  by `{}`.
+- `DataManager.data_engine_creater` renamed `data_engine_creator`; the old name works for one release with a
+  `DeprecationWarning`.
+- Internal tidy-up with identical outputs: one table reader (SQL through `sqlalchemy.text`), one by-catchment filter,
+  one cohort loop.
 
 ## v0.1.3 (14/10/2024)
 - MSA (mean species abundance) data: `get_catchment_msa_data` and `get_catchment_msa_data_by_catchment_name`.
