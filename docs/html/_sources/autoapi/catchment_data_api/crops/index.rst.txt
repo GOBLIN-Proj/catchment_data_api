@@ -1,5 +1,5 @@
-:py:mod:`catchment_data_api.crops`
-==================================
+catchment_data_api.crops
+========================
 
 .. py:module:: catchment_data_api.crops
 
@@ -12,21 +12,18 @@
 
 
 
-Module Contents
----------------
-
 Classes
-~~~~~~~
+-------
 
 .. autoapisummary::
 
    catchment_data_api.crops.Crops
 
 
-
+Module Contents
+---------------
 
 .. py:class:: Crops
-
 
    A class to manage and calculate crop data within a specified catchment area.
 
@@ -38,6 +35,13 @@ Classes
       An instance of the CatchmentDataAPI for accessing catchment data.
 
       :type: CatchmentDataAPI
+
+
+   .. py:attribute:: api
+
+
+   .. py:attribute:: static_data
+
 
    .. py:method:: _derive_crops(catchment)
 
@@ -51,6 +55,7 @@ Classes
       :returns: A DataFrame containing the derived crop data for the catchment, including
                 the catchment name, crop types, and their respective areas in hectares.
       :rtype: pandas.DataFrame
+
 
 
    .. py:method:: get_catchment_crops(catchment)

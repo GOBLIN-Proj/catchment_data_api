@@ -1,20 +1,31 @@
-:py:mod:`catchment_data_api.database`
-=====================================
+catchment_data_api.database
+===========================
 
 .. py:module:: catchment_data_api.database
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   catchment_data_api.database.DATABASE_FILE
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   catchment_data_api.database.get_local_dir
+   catchment_data_api.database.get_database_path
 
 
 Package Contents
 ----------------
 
-
-Functions
-~~~~~~~~~
-
-.. autoapisummary::
-
-   catchment_data_api.database.get_local_dir
-
+.. py:data:: DATABASE_FILE
+   :value: 'catchment_data_api_database_0.1.4.db'
 
 
 .. py:function:: get_local_dir()
@@ -23,5 +34,10 @@ Functions
 
    :returns: full path to the the script's directory
    :rtype: str
+
+
+.. py:function:: get_database_path()
+
+   Full path to the package database (``DATABASE_FILE``).
 
 

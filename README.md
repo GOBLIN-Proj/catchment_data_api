@@ -6,6 +6,11 @@
 API for retrieval of catchment data for land cover and livestock. The package uses data derived from the [National Landcover Map](https://www.tailte.ie/en/surveying/products/professional-mapping/national-land-cover-map/), 
 [the Teagasc Soils Map](https://www.teagasc.ie/environment/soil/soil-maps/) and [LUCAS crop map](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=LUCAS_-_Land_use_and_land_cover_survey).
 
+Data sources:
+- land cover: the most recent National Land Cover Map ([EPA](https://www.epa.ie/our-services/monitoring--assessment/assessment/land/national-land-cover-map/));
+- crops: LUCAS ([JRC ESDAC](https://esdac.jrc.ec.europa.eu/projects/lucas));
+- mean species abundance (MSA): [GLOBIO](https://www.globio.info/relationship_msa_pdf).
+
 ## Installation
 
 Install from github 

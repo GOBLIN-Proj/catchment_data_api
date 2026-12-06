@@ -1,5 +1,5 @@
-:py:mod:`catchment_data_api.cohorts`
-====================================
+catchment_data_api.cohorts
+==========================
 
 .. py:module:: catchment_data_api.cohorts
 
@@ -12,21 +12,18 @@
 
 
 
-Module Contents
----------------
-
 Classes
-~~~~~~~
+-------
 
 .. autoapisummary::
 
    catchment_data_api.cohorts.Cohorts
 
 
-
+Module Contents
+---------------
 
 .. py:class:: Cohorts(catchment_name)
-
 
    A class to manage and calculate livestock cohort populations within a specified catchment area.
 
@@ -78,12 +75,38 @@ Classes
 
       :type: dict
 
+
+   .. py:attribute:: api
+
+
+   .. py:attribute:: static_data
+
+
+   .. py:attribute:: baseline_year
+
+
+   .. py:attribute:: national_herd_raw
+
+
+   .. py:attribute:: catchment_herd_raw
+
+
+   .. py:attribute:: herd_relation_dict
+
+
+   .. py:attribute:: cohorts
+
+
+   .. py:attribute:: coef
+
+
    .. py:method:: get_cohorts()
 
       Produces a dictionary of cohorts, with their populations as values, based on the national herd data.
 
       :returns: A dictionary with cohort names as keys and their populations as values.
       :rtype: dict
+
 
 
    .. py:method:: compute_coef_cohort_population()
@@ -93,6 +116,7 @@ Classes
 
       :returns: A dictionary with cohort names as keys and their coefficients as values.
       :rtype: dict
+
 
 
    .. py:method:: compute_cohort_population_in_catchment()

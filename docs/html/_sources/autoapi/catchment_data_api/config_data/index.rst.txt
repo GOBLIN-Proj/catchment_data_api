@@ -1,21 +1,19 @@
-:py:mod:`catchment_data_api.config_data`
-========================================
+catchment_data_api.config_data
+==============================
 
 .. py:module:: catchment_data_api.config_data
 
 
-Package Contents
-----------------
-
-
 Functions
-~~~~~~~~~
+---------
 
 .. autoapisummary::
 
    catchment_data_api.config_data.get_local_dir
 
 
+Package Contents
+----------------
 
 .. py:function:: get_local_dir()
 

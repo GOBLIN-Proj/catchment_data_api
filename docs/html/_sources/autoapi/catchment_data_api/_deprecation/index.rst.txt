@@ -1,0 +1,36 @@
+catchment_data_api._deprecation
+===============================
+
+.. py:module:: catchment_data_api._deprecation
+
+.. autoapi-nested-parse::
+
+   Deprecated names
+   ================
+   Helpers that keep misspelt public names working for one release, with a DeprecationWarning. Each use is marked
+   ``DEPRECATED_NAME`` so that the spelling test (``tests/test_spelling.py``) skips it. Copied from landcover_assignment.
+
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   catchment_data_api._deprecation.warn_renamed
+   catchment_data_api._deprecation.renamed_method
+
+
+Module Contents
+---------------
+
+.. py:function:: warn_renamed(old, new)
+
+   Issue a DeprecationWarning for a renamed public name.
+
+
+.. py:function:: renamed_method(new_name, old_name)
+
+   A method alias that warns, then calls the method called ``new_name``.
+
+
