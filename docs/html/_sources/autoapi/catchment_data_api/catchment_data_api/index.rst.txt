@@ -1,5 +1,5 @@
-:py:mod:`catchment_data_api.catchment_data_api`
-===============================================
+catchment_data_api.catchment_data_api
+=====================================
 
 .. py:module:: catchment_data_api.catchment_data_api
 
@@ -19,21 +19,18 @@
 
 
 
-Module Contents
----------------
-
 Classes
-~~~~~~~
+-------
 
 .. autoapisummary::
 
    catchment_data_api.catchment_data_api.CatchmentDataAPI
 
 
-
+Module Contents
+---------------
 
 .. py:class:: CatchmentDataAPI
-
 
    A class to interface with various catchment-related data. This includes
    accessing, formatting, and aggregating data related to livestock, forests,
@@ -57,6 +54,16 @@ Classes
 
       :type: list
 
+
+   .. py:attribute:: data_manager
+
+
+   .. py:attribute:: static_data
+
+
+   .. py:attribute:: known_catchments
+
+
    .. py:method:: normalize_text(text)
 
       Normalizes a given text string by converting to lowercase, removing special characters,
@@ -67,6 +74,7 @@ Classes
 
       :returns: The normalized text.
       :rtype: str
+
 
 
    .. py:method:: format_catchment_name(catchment_name)
@@ -81,12 +89,30 @@ Classes
       :rtype: str
 
 
+
+   .. py:method:: _rows_for_catchment(df, column, catchment_name)
+
+      Keeps the rows of ``df`` whose ``column`` equals the matched catchment name.
+
+      :param df: A whole table.
+      :type df: pandas.DataFrame
+      :param column: The catchment column (``Catchment`` in the livestock table, ``catchment`` elsewhere).
+      :type column: str
+      :param catchment_name: The catchment name, matched by :meth:`format_catchment_name`.
+      :type catchment_name: str
+
+      :returns: The rows for that catchment (empty if none).
+      :rtype: pandas.DataFrame
+
+
+
    .. py:method:: get_catchment_names()
 
       Retrieves a list of unique catchment names from the database.
 
       :returns: An array of unique catchment names.
       :rtype: numpy.ndarray
+
 
 
    .. py:method:: get_national_herd_raw()
@@ -97,12 +123,14 @@ Classes
       :rtype: pandas.DataFrame
 
 
+
    .. py:method:: get_catchment_livestock_data()
 
       Retrieves livestock data for all catchments from the database.
 
       :returns: A DataFrame containing livestock data for all catchments.
       :rtype: pandas.DataFrame
+
 
 
    .. py:method:: get_catchment_livestock_data_by_catchment_name(catchment_name)
@@ -116,6 +144,7 @@ Classes
       :rtype: pandas.DataFrame
 
 
+
    .. py:method:: get_catchment_livestock_total_pop_by_catchment_name(catchment_name)
 
       Calculates the total population of livestock by type for a specified catchment.
@@ -127,12 +156,14 @@ Classes
       :rtype: pandas.DataFrame
 
 
+
    .. py:method:: get_catchment_forest_data()
 
       Retrieves forest data for all catchments from the database.
 
       :returns: A DataFrame containing forest data for all catchments.
       :rtype: pandas.DataFrame
+
 
 
    .. py:method:: get_catchment_forest_data_by_catchment_name(catchment_name)
@@ -146,6 +177,7 @@ Classes
       :rtype: pandas.DataFrame
 
 
+
    .. py:method:: get_catchment_grass_data()
 
       Retrieves grassland data for all catchments from the database.
@@ -154,12 +186,14 @@ Classes
       :rtype: pandas.DataFrame
 
 
+
    .. py:method:: get_catchment_cultivated_data()
 
       Retrieves cultivated land data for all catchments from the database.
 
       :returns: A DataFrame containing cultivated land data for all catchments.
       :rtype: pandas.DataFrame
+
 
 
    .. py:method:: get_catchment_cultivated_data_by_catchment_name(catchment_name)
@@ -173,12 +207,14 @@ Classes
       :rtype: pandas.DataFrame
 
 
+
    .. py:method:: get_catchment_peat_data()
 
       Retrieves peatland data for all catchments from the database.
 
       :returns: A DataFrame containing peatland data for all catchments.
       :rtype: pandas.DataFrame
+
 
 
    .. py:method:: get_catchment_peat_data_by_catchment_name(catchment_name)
@@ -192,12 +228,14 @@ Classes
       :rtype: pandas.DataFrame
 
 
+
    .. py:method:: get_catchment_lucas_data()
 
       Retrieves LUCAS (Land Use and Coverage Area frame Survey) data for all catchments from the database.
 
       :returns: A DataFrame containing LUCAS data for all catchments.
       :rtype: pandas.DataFrame
+
 
 
    .. py:method:: get_catchment_lucas_data_by_catchment_name(catchment_name)
@@ -211,6 +249,7 @@ Classes
       :rtype: pandas.DataFrame
 
 
+
    .. py:method:: get_catchment_grass_in_use()
 
       Retrieves data for grasslands in use across all catchments from the database.
@@ -219,12 +258,14 @@ Classes
       :rtype: pandas.DataFrame
 
 
+
    .. py:method:: get_formatted_catchment_grass_in_use()
 
       Retrieves and formats data for grasslands in use, organizing it by catchment, cover type, and soil type.
 
       :returns: A DataFrame containing organized and formatted data for grasslands in use.
       :rtype: pandas.DataFrame
+
 
 
    .. py:method:: get_catchment_grass_data_by_catchment_name(catchment_name)
@@ -238,6 +279,7 @@ Classes
       :rtype: pandas.DataFrame
 
 
+
    .. py:method:: get_catchment_msa_data_by_catchment_name(catchment_name)
 
       Retrieves Mean Species Abundance (MSA) data for a specific catchment, identified by its name.
@@ -247,6 +289,7 @@ Classes
 
       :returns: A DataFrame containing MSA data for the specified catchment.
       :rtype: pandas.DataFrame
+
 
 
    .. py:method:: get_catchment_msa_data()

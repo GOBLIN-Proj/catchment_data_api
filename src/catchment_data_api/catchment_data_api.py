@@ -82,6 +82,21 @@ class CatchmentDataAPI:
         return best_match if best_match else catchment_name
 
 
+    def _rows_for_catchment(self, df, column, catchment_name):
+        """
+        Keeps the rows of ``df`` whose ``column`` equals the matched catchment name.
+
+        Parameters:
+            df (pandas.DataFrame): A whole table.
+            column (str): The catchment column (``Catchment`` in the livestock table, ``catchment`` elsewhere).
+            catchment_name (str): The catchment name, matched by :meth:`format_catchment_name`.
+
+        Returns:
+            pandas.DataFrame: The rows for that catchment (empty if none).
+        """
+        catchment = self.format_catchment_name(catchment_name)
+        return df[df[column] == catchment]
+
     def get_catchment_names(self):
         """
         Retrieves a list of unique catchment names from the database.
@@ -126,13 +141,7 @@ class CatchmentDataAPI:
         Returns:
             pandas.DataFrame: A DataFrame containing livestock data for the specified catchment.
         """
-        catchment = self.format_catchment_name(catchment_name)
-
-        df = self.data_manager.get_catchment_livestock_data()
-
-        catchment_data = df[df['Catchment'] == catchment]
-
-        return catchment_data
+        return self._rows_for_catchment(self.data_manager.get_catchment_livestock_data(), 'Catchment', catchment_name)
 
 
     def get_catchment_livestock_total_pop_by_catchment_name(self, catchment_name):
@@ -196,13 +205,7 @@ class CatchmentDataAPI:
         Returns:
             pandas.DataFrame: A DataFrame containing forest data for the specified catchment.
         """           
-        catchment = self.format_catchment_name(catchment_name)
-
-        df = self.data_manager.get_catchment_forest_data()
-
-        catchment_data = df[df['catchment'] == catchment]
-
-        return catchment_data
+        return self._rows_for_catchment(self.data_manager.get_catchment_forest_data(), 'catchment', catchment_name)
     
 
     def get_catchment_grass_data(self):
@@ -236,13 +239,7 @@ class CatchmentDataAPI:
         Returns:
             pandas.DataFrame: A DataFrame containing cultivated land data for the specified catchment.
         """                
-        catchment = self.format_catchment_name(catchment_name)
-
-        df = self.data_manager.get_catchment_cultivated_data()
-
-        catchment_data = df[df['catchment'] == catchment]
-
-        return catchment_data
+        return self._rows_for_catchment(self.data_manager.get_catchment_cultivated_data(), 'catchment', catchment_name)
     
 
     def get_catchment_peat_data(self):
@@ -266,13 +263,7 @@ class CatchmentDataAPI:
         Returns:
             pandas.DataFrame: A DataFrame containing peatland data for the specified catchment.
         """                        
-        catchment = self.format_catchment_name(catchment_name)
-
-        df = self.data_manager.get_catchment_peat_data()
-
-        catchment_data = df[df['catchment'] == catchment]
-
-        return catchment_data   
+        return self._rows_for_catchment(self.data_manager.get_catchment_peat_data(), 'catchment', catchment_name)
 
 
     def get_catchment_lucas_data(self):
@@ -296,13 +287,7 @@ class CatchmentDataAPI:
         Returns:
             pandas.DataFrame: A DataFrame containing LUCAS data for the specified catchment.
         """                                
-        catchment = self.format_catchment_name(catchment_name)
-
-        df = self.data_manager.get_catchment_lucas_data()
-
-        catchment_data = df[df['catchment'] == catchment]
-
-        return catchment_data
+        return self._rows_for_catchment(self.data_manager.get_catchment_lucas_data(), 'catchment', catchment_name)
 
 
     def get_catchment_grass_in_use(self):
@@ -351,10 +336,10 @@ class CatchmentDataAPI:
         for soil_type in soil_types:
             for grassland_type in ['Improved Grassland', 'Wet Grassland', 'Dry Grassland']:
                 if (grassland_type, soil_type) in grouped_data.columns:
-                    grouped_data.drop(columns=(grassland_type, soil_type), inplace=True)
+                    grouped_data = grouped_data.drop(columns=(grassland_type, soil_type))
 
         # Reset index if required
-        grouped_data.reset_index(inplace=True)
+        grouped_data = grouped_data.reset_index()
 
         return grouped_data
 
@@ -388,13 +373,7 @@ class CatchmentDataAPI:
         Returns:
             pandas.DataFrame: A DataFrame containing MSA data for the specified catchment.
         """                                
-        catchment = self.format_catchment_name(catchment_name)
-
-        df = self.data_manager.get_catchment_msa_data()
-
-        catchment_data = df[df['catchment'] == catchment]
-
-        return catchment_data
+        return self._rows_for_catchment(self.data_manager.get_catchment_msa_data(), 'catchment', catchment_name)
     
     
     def get_catchment_msa_data(self):

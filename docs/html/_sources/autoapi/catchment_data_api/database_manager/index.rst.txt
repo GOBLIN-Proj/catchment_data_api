@@ -1,5 +1,5 @@
-:py:mod:`catchment_data_api.database_manager`
-=============================================
+catchment_data_api.database_manager
+===================================
 
 .. py:module:: catchment_data_api.database_manager
 
@@ -12,21 +12,28 @@
 
 
 
-Module Contents
----------------
+Attributes
+----------
+
+.. autoapisummary::
+
+   catchment_data_api.database_manager.TABLES
+
 
 Classes
-~~~~~~~
+-------
 
 .. autoapisummary::
 
    catchment_data_api.database_manager.DataManager
 
 
+Module Contents
+---------------
 
+.. py:data:: TABLES
 
 .. py:class:: DataManager
-
 
    A class to manage database connections and queries for the catchment data API.
    It provides methods to access environmental and agricultural data stored in
@@ -44,12 +51,39 @@ Classes
 
       :type: sqa.engine.base.Engine
 
-   .. py:method:: data_engine_creater()
+
+   .. py:attribute:: database_dir
+
+
+   .. py:attribute:: engine
+      :value: None
+
+
+
+   .. py:method:: data_engine_creator()
 
       Creates a SQLAlchemy engine for connecting to the SQLite database.
 
       :returns: An engine instance connected to the SQLite database.
       :rtype: sqa.engine.base.Engine
+
+
+
+   .. py:attribute:: data_engine_creater
+
+
+   .. py:method:: _read_table(table, index_col=None)
+
+      Reads a whole table from the database.
+
+      :param table: The table name (a value of ``TABLES``).
+      :type table: str
+      :param index_col: Columns to use as the index.
+      :type index_col: list, optional
+
+      :returns: The table.
+      :rtype: pandas.DataFrame
+
 
 
    .. py:method:: get_national_herd_raw()
@@ -60,12 +94,14 @@ Classes
       :rtype: pandas.DataFrame
 
 
+
    .. py:method:: get_catchment_livestock_data()
 
       Retrieves livestock data for catchments from the database.
 
       :returns: A DataFrame containing livestock data for various catchments.
       :rtype: pandas.DataFrame
+
 
 
    .. py:method:: get_catchment_forest_data()
@@ -76,12 +112,14 @@ Classes
       :rtype: pandas.DataFrame
 
 
+
    .. py:method:: get_catchment_grass_data()
 
       Retrieves grassland data for catchments from the database.
 
       :returns: A DataFrame containing grassland data for various catchments.
       :rtype: pandas.DataFrame
+
 
 
    .. py:method:: get_catchment_cultivated_data()
@@ -92,6 +130,7 @@ Classes
       :rtype: pandas.DataFrame
 
 
+
    .. py:method:: get_catchment_peat_data()
 
       Retrieves peatland data for catchments from the database.
@@ -100,12 +139,14 @@ Classes
       :rtype: pandas.DataFrame
 
 
+
    .. py:method:: get_catchment_lucas_data()
 
       Retrieves LUCAS data for catchments from the database.
 
       :returns: A DataFrame containing LUCAS survey data for various catchments.
       :rtype: pandas.DataFrame
+
 
 
    .. py:method:: get_catchment_msa_data()

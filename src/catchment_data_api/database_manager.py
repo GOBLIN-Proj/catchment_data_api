@@ -6,8 +6,21 @@ This module contains the DataManager class, which is responsible for managing da
 """
 import sqlalchemy as sqa
 import pandas as pd
-from catchment_data_api.database import get_local_dir
+from catchment_data_api.database import get_local_dir, DATABASE_FILE
+from catchment_data_api._deprecation import renamed_method
 import os
+
+#: The database tables, by what they hold.
+TABLES = {
+    "national_herd": "2012_to_2020_herd_numbers",
+    "livestock": "livestock_data_table",
+    "forest": "forest_database_table",
+    "grass": "grass_database_table",
+    "cultivated": "cult_database_table",
+    "peat": "peat_database_table",
+    "lucas": "lucas_database_table",
+    "msa": "biodiversity_database_table",
+}
 
 
 class DataManager:
@@ -26,9 +39,9 @@ class DataManager:
         the database engine for SQLite connections.
         """
         self.database_dir = get_local_dir()
-        self.engine = self.data_engine_creater()
+        self.engine = self.data_engine_creator()
 
-    def data_engine_creater(self):
+    def data_engine_creator(self):
         """
         Creates a SQLAlchemy engine for connecting to the SQLite database.
 
@@ -36,12 +49,28 @@ class DataManager:
             sqa.engine.base.Engine: An engine instance connected to the SQLite database.
         """
         database_path = os.path.abspath(
-            os.path.join(self.database_dir, "livestock_land_cover_database")
+            os.path.join(self.database_dir, DATABASE_FILE)
         )
         engine_url = f"sqlite:///{database_path}"
 
         return sqa.create_engine(engine_url)
     
+    # DEPRECATED_NAME: misspelt name kept for one release (0.1.4)
+    data_engine_creater = renamed_method("data_engine_creator", "data_engine_creater")  # DEPRECATED_NAME
+
+    def _read_table(self, table, index_col=None):
+        """
+        Reads a whole table from the database.
+
+        Args:
+            table (str): The table name (a value of ``TABLES``).
+            index_col (list, optional): Columns to use as the index.
+
+        Returns:
+            pandas.DataFrame: The table.
+        """
+        return pd.read_sql(sqa.text(f'SELECT * FROM "{table}"'), self.engine, index_col=index_col)
+
     def get_national_herd_raw(self):
         """
         Retrieves raw national herd numbers from the database.
@@ -49,12 +78,7 @@ class DataManager:
         Returns:
             pandas.DataFrame: A DataFrame containing raw national herd numbers, indexed by cohorts.
         """
-        table = "2012_to_2020_herd_numbers"
-        dataframe = pd.read_sql(
-            "SELECT * FROM '%s'" % (table),
-            self.engine,
-            index_col=["Cohorts"]
-        )
+        dataframe = self._read_table(TABLES["national_herd"], index_col=["Cohorts"])
 
         dataframe.iloc[: ,1:] *= 1000
 
@@ -67,11 +91,7 @@ class DataManager:
         Returns:
             pandas.DataFrame: A DataFrame containing livestock data for various catchments.
         """
-        table = "livestock_data_table"
-        dataframe = pd.read_sql(
-            "SELECT * FROM '%s'" % (table),
-            self.engine,
-        )
+        dataframe = self._read_table(TABLES["livestock"])
 
         return dataframe
     
@@ -83,11 +103,7 @@ class DataManager:
         Returns:
             pandas.DataFrame: A DataFrame containing forest data for various catchments.
         """
-        table = "forest_database_table"
-        dataframe = pd.read_sql(
-            "SELECT * FROM '%s'" % (table),
-            self.engine,
-        )
+        dataframe = self._read_table(TABLES["forest"])
 
         return dataframe
     
@@ -99,11 +115,7 @@ class DataManager:
         Returns:
             pandas.DataFrame: A DataFrame containing grassland data for various catchments.
         """
-        table = "grass_database_table"
-        dataframe = pd.read_sql(
-            "SELECT * FROM '%s'" % (table),
-            self.engine,
-        )
+        dataframe = self._read_table(TABLES["grass"])
 
         return dataframe
     
@@ -115,11 +127,7 @@ class DataManager:
         Returns:
             pandas.DataFrame: A DataFrame containing cultivated land data for various catchments.
         """        
-        table = "cult_database_table"
-        dataframe = pd.read_sql(
-            "SELECT * FROM '%s'" % (table),
-            self.engine,
-        )
+        dataframe = self._read_table(TABLES["cultivated"])
 
         return dataframe
     
@@ -131,11 +139,7 @@ class DataManager:
         Returns:
             pandas.DataFrame: A DataFrame containing peatland data for various catchments.
         """
-        table = "peat_database_table"
-        dataframe = pd.read_sql(
-            "SELECT * FROM '%s'" % (table),
-            self.engine,
-        )
+        dataframe = self._read_table(TABLES["peat"])
 
         return dataframe
     
@@ -147,11 +151,7 @@ class DataManager:
         Returns:
             pandas.DataFrame: A DataFrame containing LUCAS survey data for various catchments.
         """        
-        table = "lucas_database_table"
-        dataframe = pd.read_sql(
-            "SELECT * FROM '%s'" % (table),
-            self.engine,
-        )
+        dataframe = self._read_table(TABLES["lucas"])
 
         return dataframe
     
@@ -162,10 +162,6 @@ class DataManager:
         Returns:
             pandas.DataFrame: A DataFrame containing MSA survey data for various catchments.
         """        
-        table = "biodiversity_database_table"
-        dataframe = pd.read_sql(
-            "SELECT * FROM '%s'" % (table),
-            self.engine,
-        )
+        dataframe = self._read_table(TABLES["msa"])
 
         return dataframe

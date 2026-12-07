@@ -19,8 +19,9 @@ class TestCatchmentGrassData(unittest.TestCase):
 
         # Summarize the total area for each catchment in formatted data
         # 'Pasture' and 'Rough_grazing_in_use' columns need to be summed across all soil types
-        formatted_df['Total_Area'] = formatted_df.filter(like='Pasture').sum(axis=1) + formatted_df.filter(like='Rough_grazing_in_use').sum(axis=1)
-        total_area_formatted = formatted_df.groupby('catchment')['Total_Area'].sum()
+        # (summed as a Series: adding a column to the MultiIndex frame with a partial key warns on pandas 3)
+        total_area = formatted_df.filter(like='Pasture').sum(axis=1) + formatted_df.filter(like='Rough_grazing_in_use').sum(axis=1)
+        total_area_formatted = total_area.groupby(formatted_df[('catchment', '')]).sum()
 
         # Compare the total areas for each catchment
         pd.testing.assert_series_equal(total_area_original, total_area_formatted, check_names=False)

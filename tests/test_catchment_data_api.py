@@ -1,22 +1,13 @@
-from catchment_data_api import catchment_data_api
+"""Runs the usage example shown in the README (kept in tests/example.py; tests/test_example.py checks it).
 
-def main():
-    api = catchment_data_api.CatchmentDataAPI()
-    df = api.get_catchment_livestock_data()
+Run from any folder: python tests/test_catchment_data_api.py
+"""
+import os
+import sys
 
-    print(df.head())
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-    df1 = api.get_catchment_livestock_data_by_catchment_name("blackwater")
-
-    print(df1.head())
-
-    print(api.get_catchment_names())
-
-    df2 = api.get_catchment_livestock_total_pop_by_catchment_name("blackwater")
-
-    print(df2.head())
-
-
+from example import main  # noqa: E402
 
 if __name__ == "__main__":
     main()

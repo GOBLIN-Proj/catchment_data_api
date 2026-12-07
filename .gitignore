@@ -104,6 +104,7 @@ celerybeat.pid
 # Environments
 .env
 .venv
+.venv-latest/
 env/
 venv/
 ENV/
@@ -140,3 +141,8 @@ dmypy.json
 
 # MacOS
 .DS_Store
+
+# AI support files (GOBLIN review; see .goblin-context/RULES.md)
+/.artifacts
+CLAUDE.md
+.claude/

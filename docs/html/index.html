@@ -1,25 +1,23 @@
+
+
 <!DOCTYPE html>
 <html class="writer-html5" lang="en" data-content_root="./">
 <head>
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>catchment_data_api &mdash; catchment_data_api 0.1.3 documentation</title>
-      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=80d5e7a1" />
-      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=19f00094" />
-      <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
-      <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=eafc0fe6" />
+  <title>catchment_data_api &mdash; catchment_data_api 0.1.4 documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+      <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
 
   
-  <!--[if lt IE 9]>
-    <script src="_static/js/html5shiv.min.js"></script>
-  <![endif]-->
-  
-        <script src="_static/jquery.js?v=5d32c60e"></script>
-        <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-        <script src="_static/documentation_options.js?v=360bc84d"></script>
-        <script src="_static/doctools.js?v=888ff710"></script>
-        <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=fd825880"></script>
+      <script src="_static/doctools.js?v=9bcbadda"></script>
+      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
@@ -78,15 +76,23 @@
              
   <section id="catchment-data-api">
 <h1>catchment_data_api<a class="headerlink" href="#catchment-data-api" title="Link to this heading"></a></h1>
-<p><a class="reference external" href="https://github.com/GOBLIN-Proj/catchment_data_api/blob/0.1.0/LICENSE"><img alt="license" src="https://img.shields.io/badge/License-MIT-red" /></a>
-<a class="reference external" href="https://github.com/GOBLIN-Proj/catchment_data_api"><img alt="python" src="https://img.shields.io/badge/python-3.9-blue?logo=python&amp;logoColor=white" /></a>
+<p><a class="reference external" href="https://github.com/GOBLIN-Proj/catchment_data_api/blob/main/LICENSE"><img alt="license" src="https://img.shields.io/badge/License-MIT-red" /></a>
+<a class="reference external" href="https://github.com/GOBLIN-Proj/catchment_data_api"><img alt="python" src="https://img.shields.io/badge/python-3.9%2B-blue?logo=python&amp;logoColor=white" /></a>
+<a class="reference external" href="https://goblin-proj.github.io/catchment_data_api/html/index.html"><img alt="docs" src="https://img.shields.io/badge/docs-GitHub%20Pages-blue" /></a>
 <a class="reference external" href="https://github.com/psf/black"><img alt="Code style: black" src="https://img.shields.io/badge/code%20style-black-000000.svg" /></a></p>
-<p>API for retrieval of catchment data for land cover and livestock. The package uses data derived from the <a class="reference external" href="https://www.tailte.ie/en/surveying/products/professional-mapping/national-land-cover-map/">National Landcover Map</a>,
-<a class="reference external" href="https://www.teagasc.ie/environment/soil/soil-maps/">the Teagasc Soils Map</a> and <a class="reference external" href="https://ec.europa.eu/eurostat/statistics-explained/index.php?title=LUCAS_-_Land_use_and_land_cover_survey">LUCAS crop map</a>.</p>
+<p>API for retrieval of catchment data for land cover and livestock. The data are bundled with the package as one SQLite database (<code class="docutils literal notranslate"><span class="pre">catchment_data_api_database_&lt;version&gt;.db</span></code>), so no network access is needed.</p>
+<p>Data sources:</p>
+<ul class="simple">
+<li><p>land cover: the most recent <a class="reference external" href="https://www.tailte.ie/en/surveying/products/professional-mapping/national-land-cover-map/">National Land Cover Map</a> (Tailte Éireann; also available from the <a class="reference external" href="https://www.epa.ie/our-services/monitoring--assessment/assessment/land/national-land-cover-map/">EPA</a>);</p></li>
+<li><p>soils: the <a class="reference external" href="https://www.teagasc.ie/environment/soil/soil-maps/">Teagasc Soils Map</a> (also available from the EPA);</p></li>
+<li><p>crops: the <a class="reference external" href="https://ec.europa.eu/eurostat/statistics-explained/index.php?title=LUCAS_-_Land_use_and_land_cover_survey">LUCAS land use and land cover survey</a> (Eurostat; LUCAS data are also distributed by the <a class="reference external" href="https://esdac.jrc.ec.europa.eu/projects/lucas">JRC ESDAC</a>);</p></li>
+<li><p>mean species abundance (MSA): <a class="reference external" href="https://www.globio.info/relationship_msa_pdf">GLOBIO</a>.</p></li>
+</ul>
+<p>Documentation: https://goblin-proj.github.io/catchment_data_api/html/index.html</p>
 <section id="installation">
 <h2>Installation<a class="headerlink" href="#installation" title="Link to this heading"></a></h2>
 <p>Install from github</p>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">&quot;cathment_data_api@git+https://github.com/GOBLIN-Proj/catchment_data_api.git@main&quot;</span><span class="w"> </span>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"catchment_data_api@git+https://github.com/GOBLIN-Proj/catchment_data_api.git@main"</span><span class="w"> </span>
 </pre></div>
 </div>
 <p>Install from PyPI</p>
@@ -96,30 +102,82 @@
 </section>
 <section id="usage">
 <h2>Usage<a class="headerlink" href="#usage" title="Link to this heading"></a></h2>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span> <span class="nn">catchment_data_api</span> <span class="kn">import</span> <span class="n">catchment_data_api</span>
+<p>Catchment names are matched loosely: <code class="docutils literal notranslate"><span class="pre">&quot;blackwater&quot;</span></code> finds <code class="docutils literal notranslate"><span class="pre">Blackwater</span> <span class="pre">(Munster)</span></code>. The example below is <code class="docutils literal notranslate"><span class="pre">tests/example.py</span></code>; <code class="docutils literal notranslate"><span class="pre">tests/test_example.py</span></code> checks that it runs and that this copy matches it.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">tempfile</span>
 
-<span class="k">def</span> <span class="nf">main</span><span class="p">():</span>
-    <span class="n">api</span> <span class="o">=</span> <span class="n">catchment_data_api</span><span class="o">.</span><span class="n">CatchmentDataAPI</span><span class="p">()</span>
-    <span class="n">df</span> <span class="o">=</span> <span class="n">api</span><span class="o">.</span><span class="n">get_catchment_livestock_data</span><span class="p">()</span>
-
-    <span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">head</span><span class="p">())</span>
-
-    <span class="n">df1</span> <span class="o">=</span> <span class="n">api</span><span class="o">.</span><span class="n">get_catchment_livestock_data_by_catchment_name</span><span class="p">(</span><span class="s2">&quot;blackwater&quot;</span><span class="p">)</span>
-
-    <span class="nb">print</span><span class="p">(</span><span class="n">df1</span><span class="o">.</span><span class="n">head</span><span class="p">())</span>
-
-    <span class="nb">print</span><span class="p">(</span><span class="n">api</span><span class="o">.</span><span class="n">get_catchment_names</span><span class="p">())</span>
-
-    <span class="n">df2</span> <span class="o">=</span> <span class="n">api</span><span class="o">.</span><span class="n">get_catchment_livestock_total_pop_by_catchment_name</span><span class="p">(</span><span class="s2">&quot;blackwater&quot;</span><span class="p">)</span>
-
-    <span class="nb">print</span><span class="p">(</span><span class="n">df2</span><span class="o">.</span><span class="n">head</span><span class="p">())</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">catchment_data_api.catchment_data_api</span><span class="w"> </span><span class="kn">import</span> <span class="n">CatchmentDataAPI</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">catchment_data_api.cohorts</span><span class="w"> </span><span class="kn">import</span> <span class="n">Cohorts</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">catchment_data_api.crops</span><span class="w"> </span><span class="kn">import</span> <span class="n">Crops</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">catchment_data_api.static_data</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticData</span>
 
 
+<span class="k">def</span><span class="w"> </span><span class="nf">main</span><span class="p">():</span>
+    <span class="n">api</span> <span class="o">=</span> <span class="n">CatchmentDataAPI</span><span class="p">()</span>
 
-<span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">&quot;__main__&quot;</span><span class="p">:</span>
+    <span class="c1"># catchment names, and the match for a partial name</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"catchments"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="nb">list</span><span class="p">(</span><span class="n">api</span><span class="o">.</span><span class="n">get_catchment_names</span><span class="p">()))</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">api</span><span class="o">.</span><span class="n">format_catchment_name</span><span class="p">(</span><span class="s2">"blackwater"</span><span class="p">))</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"#"</span> <span class="o">*</span> <span class="mi">50</span><span class="p">)</span>
+
+    <span class="c1"># livestock in each electoral division of the catchment, and the catchment totals</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"livestock"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">api</span><span class="o">.</span><span class="n">get_catchment_livestock_data_by_catchment_name</span><span class="p">(</span><span class="s2">"blackwater"</span><span class="p">)</span><span class="o">.</span><span class="n">head</span><span class="p">())</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">api</span><span class="o">.</span><span class="n">get_catchment_livestock_total_pop_by_catchment_name</span><span class="p">(</span><span class="s2">"blackwater"</span><span class="p">))</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"#"</span> <span class="o">*</span> <span class="mi">50</span><span class="p">)</span>
+
+    <span class="c1"># land cover (ha) by cover type and soil type</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"land cover"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">api</span><span class="o">.</span><span class="n">get_catchment_grass_data_by_catchment_name</span><span class="p">(</span><span class="s2">"blackwater"</span><span class="p">)</span><span class="o">.</span><span class="n">head</span><span class="p">())</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">api</span><span class="o">.</span><span class="n">get_catchment_forest_data_by_catchment_name</span><span class="p">(</span><span class="s2">"blackwater"</span><span class="p">)</span><span class="o">.</span><span class="n">head</span><span class="p">())</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"#"</span> <span class="o">*</span> <span class="mi">50</span><span class="p">)</span>
+
+    <span class="c1"># the catchment herd split into cohorts, using the national ratios for the baseline year</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"cohorts"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">Cohorts</span><span class="p">(</span><span class="s2">"blackwater"</span><span class="p">)</span><span class="o">.</span><span class="n">compute_cohort_population_in_catchment</span><span class="p">())</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"#"</span> <span class="o">*</span> <span class="mi">50</span><span class="p">)</span>
+
+    <span class="c1"># crop areas (ha): cultivated area x LUCAS crop shares</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"crops"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">Crops</span><span class="p">()</span><span class="o">.</span><span class="n">get_catchment_crops</span><span class="p">(</span><span class="s2">"blackwater"</span><span class="p">))</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"#"</span> <span class="o">*</span> <span class="mi">50</span><span class="p">)</span>
+
+    <span class="c1"># settings: the shipped defaults for baseline year 2020</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"settings"</span><span class="p">)</span>
+    <span class="n">settings</span> <span class="o">=</span> <span class="n">StaticData</span><span class="p">()</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">settings</span><span class="o">.</span><span class="n">get_baseline_year</span><span class="p">(),</span> <span class="n">settings</span><span class="o">.</span><span class="n">get_ewe_split_dict</span><span class="p">(),</span> <span class="n">settings</span><span class="o">.</span><span class="n">get_global_ewe_prop</span><span class="p">())</span>
+
+    <span class="c1"># your own settings file; with use_defaults=True, settings it leaves out come from the 2020 defaults</span>
+    <span class="k">with</span> <span class="n">tempfile</span><span class="o">.</span><span class="n">TemporaryDirectory</span><span class="p">()</span> <span class="k">as</span> <span class="n">folder</span><span class="p">:</span>
+        <span class="n">path</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">folder</span><span class="p">,</span> <span class="s2">"my_settings.yaml"</span><span class="p">)</span>
+        <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="s2">"w"</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+            <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s2">"baseline_year: 2020</span><span class="se">\n</span><span class="s2">ewe_split_dict:</span><span class="se">\n</span><span class="s2">  Lowland ewes: 0.7</span><span class="se">\n</span><span class="s2">  Upland ewes: 0.3</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+        <span class="n">mine</span> <span class="o">=</span> <span class="n">StaticData</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="n">use_defaults</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="n">mine</span><span class="o">.</span><span class="n">get_ewe_split_dict</span><span class="p">(),</span> <span class="n">mine</span><span class="o">.</span><span class="n">filled_from_defaults</span><span class="p">)</span>
+
+        <span class="c1"># without use_defaults, a missing setting is an error that names it</span>
+        <span class="k">try</span><span class="p">:</span>
+            <span class="n">StaticData</span><span class="p">(</span><span class="n">path</span><span class="p">)</span>
+        <span class="k">except</span> <span class="ne">KeyError</span> <span class="k">as</span> <span class="n">error</span><span class="p">:</span>
+            <span class="nb">print</span><span class="p">(</span><span class="n">error</span><span class="p">)</span>
+
+
+<span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">"__main__"</span><span class="p">:</span>
     <span class="n">main</span><span class="p">()</span>
 </pre></div>
 </div>
+<section id="settings">
+<h3>Settings<a class="headerlink" href="#settings" title="Link to this heading"></a></h3>
+<p>The cohort and crop calculations use five settings: <code class="docutils literal notranslate"><span class="pre">baseline_year</span></code>, <code class="docutils literal notranslate"><span class="pre">herd_relation_dict</span></code>, <code class="docutils literal notranslate"><span class="pre">ewe_split_dict</span></code>, <code class="docutils literal notranslate"><span class="pre">ewe_proportion</span></code> and <code class="docutils literal notranslate"><span class="pre">default_crop</span></code>. The package ships the default settings for baseline year 2020 (<code class="docutils literal notranslate"><span class="pre">config_data/defaults_2020.yaml</span></code>). <code class="docutils literal notranslate"><span class="pre">CatchmentDataAPI</span></code>, <code class="docutils literal notranslate"><span class="pre">Cohorts</span></code> and <code class="docutils literal notranslate"><span class="pre">Crops</span></code> always use these defaults.</p>
+<p><code class="docutils literal notranslate"><span class="pre">StaticData</span></code> loads settings on its own:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">StaticData()</span></code>: the 2020 defaults;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">StaticData(&quot;my_settings.yaml&quot;)</span></code>: your file, which must contain every setting;</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">StaticData(&quot;my_settings.yaml&quot;,</span> <span class="pre">use_defaults=True)</span></code>: settings missing from your file are filled from the defaults for its <code class="docutils literal notranslate"><span class="pre">baseline_year</span></code>, and listed in <code class="docutils literal notranslate"><span class="pre">filled_from_defaults</span></code>.</p></li>
+</ul>
+<p>No setting is assumed in the code: a missing setting raises <code class="docutils literal notranslate"><span class="pre">KeyError</span></code> and an invalid one raises <code class="docutils literal notranslate"><span class="pre">ValueError</span></code>, each naming the setting and the file.</p>
+</section>
 </section>
 <section id="contributing">
 <h2>Contributing<a class="headerlink" href="#contributing" title="Link to this heading"></a></h2>

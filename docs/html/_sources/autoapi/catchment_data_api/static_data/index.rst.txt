@@ -1,5 +1,5 @@
-:py:mod:`catchment_data_api.static_data`
-========================================
+catchment_data_api.static_data
+==============================
 
 .. py:module:: catchment_data_api.static_data
 
@@ -10,23 +10,72 @@
 
    This module contains the StaticData class, which is responsible for managing and accessing static configuration data used in catchment analysis.
 
+   No setting is assumed in the code. The package ships one default settings file per baseline year
+   (``config_data/defaults_<year>.yaml``; today only 2020):
+
+   - ``StaticData()`` uses the shipped defaults for :data:`DEFAULT_BASELINE_YEAR` (2020);
+   - ``StaticData(config_file)`` uses the given file, which must contain every setting;
+   - ``StaticData(config_file, use_defaults=True)`` fills any setting missing from the file from the default file for
+     the file's ``baseline_year``, and lists the filled settings in ``filled_from_defaults``.
+
+   Every file, user or default, is checked when it is loaded; a missing or invalid setting raises an error that names it.
 
 
-Module Contents
----------------
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   catchment_data_api.static_data.DEFAULT_BASELINE_YEAR
+   catchment_data_api.static_data.SETTINGS
+   catchment_data_api.static_data.HERD_PARENTS
+
 
 Classes
-~~~~~~~
+-------
 
 .. autoapisummary::
 
    catchment_data_api.static_data.StaticData
 
 
+Functions
+---------
+
+.. autoapisummary::
+
+   catchment_data_api.static_data.default_config_path
+   catchment_data_api.static_data._is_number
+   catchment_data_api.static_data.check_settings
 
 
-.. py:class:: StaticData
+Module Contents
+---------------
 
+.. py:data:: DEFAULT_BASELINE_YEAR
+   :value: 2020
+
+
+.. py:data:: SETTINGS
+   :value: ('baseline_year', 'herd_relation_dict', 'ewe_split_dict', 'ewe_proportion', 'default_crop')
+
+
+.. py:data:: HERD_PARENTS
+
+.. py:function:: default_config_path(baseline_year)
+
+   Path of the shipped default settings file for ``baseline_year`` (it may not exist).
+
+
+.. py:function:: _is_number(value)
+
+.. py:function:: check_settings(config, source)
+
+   Raise ``KeyError`` for a missing setting and ``ValueError`` for an invalid one, naming it and ``source``.
+
+
+.. py:class:: StaticData(config_file=None, use_defaults=False)
 
    A class for managing and accessing static configuration data used in catchment analysis.
 
@@ -34,11 +83,30 @@ Classes
    baseline year, herd relation configurations, ewe split ratios, and ewe proportions
    for catchment data analysis.
 
+   :param config_file: A settings file. ``None`` (the default) uses the shipped defaults for
+                       baseline year 2020.
+   :type config_file: str, optional
+   :param use_defaults: Fill settings missing from ``config_file`` from the shipped default file for its
+                        ``baseline_year``. Without it, a missing setting raises ``KeyError``.
+   :type use_defaults: bool
+
+   .. attribute:: config_file
+
+      The settings file that was loaded.
+
+      :type: str
+
    .. attribute:: catchment_config
 
-      A dictionary containing all the configuration data loaded from the YAML file.
+      A dictionary containing all the configuration data, after any filling from defaults.
 
       :type: dict
+
+   .. attribute:: filled_from_defaults
+
+      The settings taken from the default file (empty unless ``use_defaults``).
+
+      :type: list
 
    .. attribute:: baseline_year
 
@@ -64,6 +132,41 @@ Classes
 
       :type: float
 
+   .. attribute:: default_crop
+
+      The crop given to a catchment with no LUCAS points.
+
+      :type: str
+
+
+   .. py:attribute:: config_file
+      :value: None
+
+
+
+   .. py:attribute:: filled_from_defaults
+      :value: []
+
+
+
+   .. py:attribute:: catchment_config
+
+
+   .. py:attribute:: baseline_year
+
+
+   .. py:attribute:: herd_relation_dict
+
+
+   .. py:attribute:: ewe_split_dict
+
+
+   .. py:attribute:: ewe_proportion
+
+
+   .. py:attribute:: default_crop
+
+
    .. py:method:: get_config_data(config_file)
 
       Load and return the configuration data from the specified file.
@@ -75,12 +178,14 @@ Classes
       :rtype: dict
 
 
+
    .. py:method:: get_baseline_year()
 
       Retrieves the baseline year.
 
       :returns: The baseline year.
       :rtype: int
+
 
 
    .. py:method:: get_herd_relation_dict()
@@ -91,6 +196,7 @@ Classes
       :rtype: dict
 
 
+
    .. py:method:: get_ewe_split_dict()
 
       Retrieves the ewe split dictionary.
@@ -99,20 +205,22 @@ Classes
       :rtype: dict
 
 
+
    .. py:method:: get_global_ewe_prop()
 
-      Retrieves the ewe proportion dict.
+      Retrieves the global ewe proportion.
 
-      :returns: The ewe proportion dictionary.
-      :rtype: dict
+      :returns: The share of the sheep population that are ewes.
+      :rtype: float
+
 
 
    .. py:method:: get_default_crop()
 
       Retrieves the default crop.
 
-      :returns: The default crop.
-      :rtype: dict
+      :returns: The crop given to a catchment with no LUCAS points.
+      :rtype: str
 
 
 
