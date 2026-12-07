@@ -1,6 +1,6 @@
 # Changelog
 
-## v0.1.4 (unreleased)
+## v0.1.4 (07/12/2026)
 - Wider dependency ranges, so the package no longer holds back the packages that use it: Python >=3.9,<4,
   pandas >=2.1.4,<4, numpy >=1.25,<3, SQLAlchemy >=1.4,<3. Outputs are identical at both ends (pandas 2.1.4 /
   numpy 1.26.4 / SQLAlchemy 1.4.54 and pandas 3 / numpy 2 / SQLAlchemy 2).
@@ -12,6 +12,10 @@
   warnings, the database file name.
 - CI tests the oldest and latest dependency sets with warnings as errors; one required `ci` check.
 - README install command fixed (the package name was misspelt).
+- README: data sources listed (land cover, soils, crops, MSA), a link to the documentation, badges updated; the
+  usage example (`tests/example.py`) now covers land cover, cohorts, crops and settings, and
+  `tests/test_example.py` checks that it runs and that the README shows it as it is. All 47 golden outputs
+  are byte-identical to those of v0.1.3.
 - Settings: `config_data/config.yaml` is now `config_data/defaults_2020.yaml`, the default settings for baseline year
   2020. `StaticData()` uses it, as before. `StaticData(config_file)` loads a user's settings file, which must contain
   every setting; `StaticData(config_file, use_defaults=True)` fills missing settings from the default file for the

@@ -48,7 +48,7 @@
 <li class="toctree-l1"><a class="reference internal" href="INSTALLATION.html">Installation</a></li>
 <li class="toctree-l1"><a class="reference internal" href="autoapi/index.html">API Reference</a></li>
 <li class="toctree-l1 current"><a class="current reference internal" href="#">Changelog</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="#v0-1-4-unreleased">v0.1.4 (unreleased)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#v0-1-4-07-12-2026">v0.1.4 (07/12/2026)</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#v0-1-3-14-10-2024">v0.1.3 (14/10/2024)</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#v0-1-2-14-05-2024">v0.1.2 (14/05/2024)</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#v0-1-1-13-05-2024">v0.1.1 (13/05/2024)</a></li>
@@ -84,8 +84,8 @@
              
   <section id="changelog">
 <h1>Changelog<a class="headerlink" href="#changelog" title="Link to this heading"></a></h1>
-<section id="v0-1-4-unreleased">
-<h2>v0.1.4 (unreleased)<a class="headerlink" href="#v0-1-4-unreleased" title="Link to this heading"></a></h2>
+<section id="v0-1-4-07-12-2026">
+<h2>v0.1.4 (07/12/2026)<a class="headerlink" href="#v0-1-4-07-12-2026" title="Link to this heading"></a></h2>
 <ul class="simple">
 <li><p>Wider dependency ranges, so the package no longer holds back the packages that use it: Python &gt;=3.9,&lt;4,
 pandas &gt;=2.1.4,&lt;4, numpy &gt;=1.25,&lt;3, SQLAlchemy &gt;=1.4,&lt;3. Outputs are identical at both ends (pandas 2.1.4 /
@@ -98,6 +98,10 @@ the code takes it from one constant (<code class="docutils literal notranslate">
 warnings, the database file name.</p></li>
 <li><p>CI tests the oldest and latest dependency sets with warnings as errors; one required <code class="docutils literal notranslate"><span class="pre">ci</span></code> check.</p></li>
 <li><p>README install command fixed (the package name was misspelt).</p></li>
+<li><p>README: data sources listed (land cover, soils, crops, MSA), a link to the documentation, badges updated; the
+usage example (<code class="docutils literal notranslate"><span class="pre">tests/example.py</span></code>) now covers land cover, cohorts, crops and settings, and
+<code class="docutils literal notranslate"><span class="pre">tests/test_example.py</span></code> checks that it runs and that the README shows it as it is. All 47 golden outputs
+are byte-identical to those of v0.1.3.</p></li>
 <li><p>Settings: <code class="docutils literal notranslate"><span class="pre">config_data/config.yaml</span></code> is now <code class="docutils literal notranslate"><span class="pre">config_data/defaults_2020.yaml</span></code>, the default settings for baseline year
 2020. <code class="docutils literal notranslate"><span class="pre">StaticData()</span></code> uses it, as before. <code class="docutils literal notranslate"><span class="pre">StaticData(config_file)</span></code> loads a user’s settings file, which must contain
 every setting; <code class="docutils literal notranslate"><span class="pre">StaticData(config_file,</span> <span class="pre">use_defaults=True)</span></code> fills missing settings from the default file for the
