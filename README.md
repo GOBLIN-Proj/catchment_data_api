@@ -1,7 +1,7 @@
 # catchment_data_api
 [![license](https://img.shields.io/badge/License-MIT-red)](https://github.com/GOBLIN-Proj/catchment_data_api/blob/main/LICENSE)
 [![python](https://img.shields.io/badge/python-3.9%2B-blue?logo=python&logoColor=white)](https://github.com/GOBLIN-Proj/catchment_data_api)
-[![docs](https://img.shields.io/badge/docs-GitHub%20Pages-blue)](https://goblin-proj.github.io/catchment_data_api/html/index.html)
+[![docs](https://img.shields.io/badge/docs-Read%20the%20Docs-blue)](https://catchment-data-api.readthedocs.io/en/latest/)
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 
 API for retrieval of catchment data for land cover and livestock. The data are bundled with the package as one SQLite database (`catchment_data_api_database_<version>.db`), so no network access is needed.
@@ -9,10 +9,10 @@ API for retrieval of catchment data for land cover and livestock. The data are b
 Data sources:
 - land cover: the most recent [National Land Cover Map](https://www.tailte.ie/en/surveying/products/professional-mapping/national-land-cover-map/) (Tailte Éireann; also available from the [EPA](https://www.epa.ie/our-services/monitoring--assessment/assessment/land/national-land-cover-map/));
 - soils: the [Teagasc Soils Map](https://www.teagasc.ie/environment/soil/soil-maps/) (also available from the EPA);
-- crops: the [LUCAS land use and land cover survey](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=LUCAS_-_Land_use_and_land_cover_survey) (Eurostat; LUCAS data are also distributed by the [JRC ESDAC](https://esdac.jrc.ec.europa.eu/projects/lucas));
+- crops: the [LUCAS land use and land cover survey](https://ec.europa.eu/eurostat/web/lucas/database) (Eurostat; LUCAS data are also distributed by the [JRC ESDAC](https://esdac.jrc.ec.europa.eu/projects/lucas));
 - mean species abundance (MSA): [GLOBIO](https://www.globio.info/relationship_msa_pdf).
 
-Documentation: https://goblin-proj.github.io/catchment_data_api/html/index.html
+Documentation: https://catchment-data-api.readthedocs.io/en/latest/
 
 ## Installation
 
